@@ -1,72 +1,88 @@
 # Project Woof — startup
 
-Generated: 2026-12-15T03:26:18.958Z
+Generated: 2026-12-15T04:19:11.724Z
 
 ## india — latestNews
 
-### Indian Startup Funding Registers $410.2 Million Across 28 Deals in Mid-December 2026
+### India Chamber Inaugurates AI-Powered Nutrition Centre At AIIMS, Unveils Neuro-Nutrition Startup
 
-Indian startup funding saw a significant boost during the second week of December 2026, recording $410.2 million across 28 deals, with fintech leading the sectors through major raises by Navi and slice.
-
-- Published: 2026-12-12
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0vGPrerRYP5KS8KKpZRkefvtQztwFZolmHtW3VbuAsv6GjXWWL5FVHsgyGlELG8uO7CWnGl9kl1rc5PlTy_XLQkV4jU9v-QVZqM7WYD1AK_r9S9UFnWE_dnJsTZpXXt7RIw_BTP9_L5NOUaqD-XzqEgVZ6j9UPz9cd0Fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0vGPrerRYP5KS8KKpZRkefvtQztwFZolmHtW3VbuAsv6GjXWWL5FVHsgyGlELG8uO7CWnGl9kl1rc5PlTy_XLQkV4jU9v-QVZqM7WYD1AK_r9S9UFnWE_dnJsTZpXXt7RIw_BTP9_L5NOUaqD-XzqEgVZ6j9UPz9cd0Fr)
-
-### AI Startup Funding Surges in India Despite Selective Investor Environment
-
-Indian AI startups raised $1.6 billion in the first nine months of 2026, double the previous year's figure, though overall funding rounds and active companies contracted as investors concentrated capital on mega-rounds like Neysa and Sarvam.
-
-- Published: 2026-12-11
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErEt3v05Z48RdqfxZer5yiR84o65JwqblUbcVy6CPN3Bga4cA08ZU8AcTgMSZ9V_NjSH8HGRh1AVao7YKE1GLCEylNwrRWEKYGfJQ6JXuzNjYo48Iv6xL_7zwj6bJD51cO-YXTvt75p3RKTQejOHKKKh9gJyLgItFt-GzzVrL8u6Uw5lk4T9JTJmKeSmC29dg8oiufInwOnkLumv0-0b_cOrCVc67FAOkPjK_qv9oZxQIwjLp1Tg==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErEt3v05Z48RdqfxZer5yiR84o65JwqblUbcVy6CPN3Bga4cA08ZU8AcTgMSZ9V_NjSH8HGRh1AVao7YKE1GLCEylNwrRWEKYGfJQ6JXuzNjYo48Iv6xL_7zwj6bJD51cO-YXTvt75p3RKTQejOHKKKh9gJyLgItFt-GzzVrL8u6Uw5lk4T9JTJmKeSmC29dg8oiufInwOnkLumv0-0b_cOrCVc67FAOkPjK_qv9oZxQIwjLp1Tg==)
-
-### IIT Bombay Hosts E-Summit '26 to Foster Entrepreneurship and Innovation
-
-The Entrepreneurship Cell of IIT Bombay launched its flagship annual conclave, E-Summit '26, on December 12–13, 2026, bringing together student innovators, institutional investors, and prominent business leaders.
-
-- Published: 2026-12-09
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHxnSTYGy4LfmdlGg4jMKb2rIytDdpOJyrGqSGM3mfmoDxxHNie0M270Ppm6poNg5En8zs77LpxPd-wVuW97qDxItGGrlz3ppm9UsWAS7sbpXyIudVtu_rbbLGsL9jwP6HFnwlHvtG8ucUkv2pxKr23TxdVoD6a2xJII0Mv8gLNSFe9c895TYoNaAtfYNwOJtHcm9tqwwrqvynyigznSBLUrSUSCSwA7_xKMGP9Hi3jUgzI1_CGsySaHWvYI6CRo4WEVf6jREv1dg=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHxnSTYGy4LfmdlGg4jMKb2rIytDdpOJyrGqSGM3mfmoDxxHNie0M270Ppm6poNg5En8zs77LpxPd-wVuW97qDxItGGrlz3ppm9UsWAS7sbpXyIudVtu_rbbLGsL9jwP6HFnwlHvtG8ucUkv2pxKr23TxdVoD6a2xJII0Mv8gLNSFe9c895TYoNaAtfYNwOJtHcm9tqwwrqvynyigznSBLUrSUSCSwA7_xKMGP9Hi3jUgzI1_CGsySaHWvYI6CRo4WEVf6jREv1dg=)
-
-### AI's funding boom is hiding a growing investor divide in India
-
-Data from Tracxn highlighted that Indian AI startups raised $1.6 billion in the first nine months of 2026, though funding rounds concentrated heavily on major players like Neysa, Sarvam, Yotta, and Emergent.
-
-- Published: 2026-12-11
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfw7ruTKsd-RC5ZBbHQc4G6fB4b3gLelSpaPMjOAk4rt6n564w3yEQETwar15ij26YsS2WvIp8WZ89Kiqd_V_H0WJFoS7sAKwhk2vjDzolxrzPJUqv_iP49gTQ2kFbx6N2I4d5TMrVTow7ewUAU1oCn4O8gV_GphvWvAN549tUGJVY0I_yqDpUZkALr8omMQ4B0-WkDCuZly5Km-nhq6ePyNlGS3uG79FqyiLioiDMJu79-YJ_u_M=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfw7ruTKsd-RC5ZBbHQc4G6fB4b3gLelSpaPMjOAk4rt6n564w3yEQETwar15ij26YsS2WvIp8WZ89Kiqd_V_H0WJFoS7sAKwhk2vjDzolxrzPJUqv_iP49gTQ2kFbx6N2I4d5TMrVTow7ewUAU1oCn4O8gV_GphvWvAN549tUGJVY0I_yqDpUZkALr8omMQ4B0-WkDCuZly5Km-nhq6ePyNlGS3uG79FqyiLioiDMJu79-YJ_u_M=)
-
-### ixigo to acquire controlling stake in Yatra Online for up to Rs 1,081 crore
-
-Gurugram-based travel tech company ixigo signed a definitive agreement to acquire up to a 62.66% controlling stake in listed online travel platform Yatra Online in a cash transaction.
+The India Chamber inaugurated the ONE Nutrition Intelligence Centre (ONIC) at AIIMS New Delhi as an AI-driven hub for preventive healthcare and startup acceleration, unveiling neuro-nutrition startup CuraVitalis AI.
 
 - Published: 2026-12-15
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTCcQG5JhNc5XPHjsOy82v1nAoGJxzaGDV7p8na2iJHhBlu-LgP9KgWAtwvqA1kNSIPBlDnEuYshLqKqzwGY908K-wy-mlwTxXJic=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTCcQG5JhNc5XPHjsOy82v1nAoGJxzaGDV7p8na2iJHhBlu-LgP9KgWAtwvqA1kNSIPBlDnEuYshLqKqzwGY908K-wy-mlwTxXJic=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETQ6glLU7y0UiKRwTTVs21q8Oagv53id6UErhWKzwBhtI2o03Fq7DEaKnGcP7e3CJNd-auw-eeuTgpfxT72EGXtBr8bwTvSke5QSEA8O3Gzbj_2VHya1TVsdNrq_XudI83sxcQrAms16qjeHY0JicDLaK-tJWi-TwLbM2drTzljQBl_28_R68f8yqI-q6wYPprZpGLZEk6e2FPf5WR0hxRVMKZVtgvp5NeCWBQtQr0AcYkZUFNNN_kYM7pEn22BI50HjCN_04BzTo=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETQ6glLU7y0UiKRwTTVs21q8Oagv53id6UErhWKzwBhtI2o03Fq7DEaKnGcP7e3CJNd-auw-eeuTgpfxT72EGXtBr8bwTvSke5QSEA8O3Gzbj_2VHya1TVsdNrq_XudI83sxcQrAms16qjeHY0JicDLaK-tJWi-TwLbM2drTzljQBl_28_R68f8yqI-q6wYPprZpGLZEk6e2FPf5WR0hxRVMKZVtgvp5NeCWBQtQr0AcYkZUFNNN_kYM7pEn22BI50HjCN_04BzTo=)
 
-### ElevenLabs opens first India office in Bengaluru and backs local startups
+### SBI Pension Funds looks to AIFs to tap India's emerging businesses
 
-Voice AI company ElevenLabs inaugurated its first Indian office in Bengaluru on December 14, 2026, and signed an MoU with the Karnataka government to provide up to 1,000 local startups with free platform access.
+SBI Pension Funds has begun exploring alternative investment funds (AIFs) to channel long-term capital into India's emerging businesses, deeptech, and AI sectors.
 
 - Published: 2026-12-14
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs-qs6wshgjJruGRktTQOkixxeu2r2c4EPqa_51Xyfvm-s0jGDzGsT9IIJpAnzXn-ezgGKxcSJcE8__hH8DL5mC9Ts5lYeAgbR2K4xhwzZKcyv3uf6kTi8DjghOsqldGC9sVHsIS3DYzc8F-sF3pO2ig=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs-qs6wshgjJruGRktTQOkixxeu2r2c4EPqa_51Xyfvm-s0jGDzGsT9IIJpAnzXn-ezgGKxcSJcE8__hH8DL5mC9Ts5lYeAgbR2K4xhwzZKcyv3uf6kTi8DjghOsqldGC9sVHsIS3DYzc8F-sF3pO2ig=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEPx3rQcBBdh6djaavvzMqzUKVf44F22Y7nJWD2_FhTcdqBYsE7Q4n0yuVuow2O_s1aHrt0cGd6JCzc_28QBO3aBQ9Eofsf07uj2U_JjO4qh-XLAdjFtBX5djvM-fKWLqCMBUmhfZhjA5Ai_vtphaRqAekEbmy9XzM7bBOHPjTNLmaQTDgJiAehW67dhvVD4IkeJSrH6l6EE3wbnpt4VBd13FIRmrAM0xcjVFZGjqmeCbzLoNay1kp5vhbSFMxgjQtkh0=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEPx3rQcBBdh6djaavvzMqzUKVf44F22Y7nJWD2_FhTcdqBYsE7Q4n0yuVuow2O_s1aHrt0cGd6JCzc_28QBO3aBQ9Eofsf07uj2U_JjO4qh-XLAdjFtBX5djvM-fKWLqCMBUmhfZhjA5Ai_vtphaRqAekEbmy9XzM7bBOHPjTNLmaQTDgJiAehW67dhvVD4IkeJSrH6l6EE3wbnpt4VBd13FIRmrAM0xcjVFZGjqmeCbzLoNay1kp5vhbSFMxgjQtkh0=)
 
-### Indian startup funding rebounds sharply with major deals in fintech and deeptech
+### 11 Punjab startups get Rs 55 lakh seed funding
 
-During the second week of December 2026, Indian startups secured over $410 million across multiple transactions, led by large financing rounds for fintech players like Navi and slice.
+Eleven startups from Punjab received seed funding totaling Rs 55 lakh at the IMPunjab Demo Day and Startup Awards 2026 organised by Innovation Mission Punjab and Startup Punjab.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExmiFVJbmfLMNWbzAFNfVfYWVm03CGjz45weQhgyGh02-MwRjFlaHwLfPUXPSH06WeNfNJmKxZLHd92kOG-WfUrBBZ8zdEp32YaKsYF_74thYDFB82qVvVlm3k4AUcKEO-vxDzyJ4QAn6ntb2y2jxp5OVeOcbDDkHUpgWwSZlwwzhry7mNpR0yC8I1oQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExmiFVJbmfLMNWbzAFNfVfYWVm03CGjz45weQhgyGh02-MwRjFlaHwLfPUXPSH06WeNfNJmKxZLHd92kOG-WfUrBBZ8zdEp32YaKsYF_74thYDFB82qVvVlm3k4AUcKEO-vxDzyJ4QAn6ntb2y2jxp5OVeOcbDDkHUpgWwSZlwwzhry7mNpR0yC8I1oQ==)
+
+### India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla
+
+ISRO astronaut Shubhanshu Shukla highlighted that India's growing ecosystem of roughly 450 space startups creates major business opportunities across launch vehicles and satellite technology.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH582DxjC3iRinzk0WefGOCLCpnIn4ElfFScBAy9VzdPw-xil1zSwa_uQytFF--tmz6DCsAIvQURvlnE3jEhl400rWN1HJUV2js8K11qqtBpVWYPPbeSAAvrITrpmOOXUNRdbEN-DTyV2t4c24T_5AXnqsaGnl2Ta2r3Xo07qXio2On2bCIKpYFQr4dcDaU_k3Pmd3UoD8bQFHkwcRaLWf0zDe33EsM6w0wpzA9NCTbNTRvaJKBBQhmpV0NGtrMe-J4Yc3Be2q91PXR6lkOgkC41VWeew==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH582DxjC3iRinzk0WefGOCLCpnIn4ElfFScBAy9VzdPw-xil1zSwa_uQytFF--tmz6DCsAIvQURvlnE3jEhl400rWN1HJUV2js8K11qqtBpVWYPPbeSAAvrITrpmOOXUNRdbEN-DTyV2t4c24T_5AXnqsaGnl2Ta2r3Xo07qXio2On2bCIKpYFQr4dcDaU_k3Pmd3UoD8bQFHkwcRaLWf0zDe33EsM6w0wpzA9NCTbNTRvaJKBBQhmpV0NGtrMe-J4Yc3Be2q91PXR6lkOgkC41VWeew==)
+
+### AI's funding boom is hiding a growing investor divide
+
+Industry analysis highlights that Indian AI startups drew significant capital in 2026, with major investments concentrated in large rounds for infrastructure and application players.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_J6mjRJ6z7dDNchc9CeqL_JuagiS5INVPwK2xed90HadRmIj8iotoJvtj_nxjeALsTebS0wOC31HE2qHanUR0N_0aFE56ri0ft6Eq-RROmppD0QkDxVYzeVmrvoj5L39-if7ZueXD1cSTFVRyqETlZ-WDwxwW1EQ2BmWJHb37QScj-aWIBPUkSWtEBRFvbsrhvlivOIGwYm_WwrszrZz7eeyQk-C0Inw-8aa3NY3TUk5WZ4to7Q==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_J6mjRJ6z7dDNchc9CeqL_JuagiS5INVPwK2xed90HadRmIj8iotoJvtj_nxjeALsTebS0wOC31HE2qHanUR0N_0aFE56ri0ft6Eq-RROmppD0QkDxVYzeVmrvoj5L39-if7ZueXD1cSTFVRyqETlZ-WDwxwW1EQ2BmWJHb37QScj-aWIBPUkSWtEBRFvbsrhvlivOIGwYm_WwrszrZz7eeyQk-C0Inw-8aa3NY3TUk5WZ4to7Q==)
+
+### India Chamber Inaugurates AI-Powered Nutrition Centre At AIIMS, Unveils Neuro-Nutrition Startup
+
+The India Chamber inaugurated the ONE Nutrition Intelligence Centre (ONIC) at AIIMS New Delhi as an AI-driven hub for preventive healthcare, unveiling CuraVitalis AI as its first neuro-nutrition startup.
+
+- Published: 2026-12-15
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhbuPWSRACWIahucD7sYpTosZcG0V1L_JrjVvyJLKeGqAxuyI6WOLjSF9O8Q9_gXc_uSW11JW9_EM81SG23CLOArU-2jmLlTHtCljRlcJB6myG4aT1TKR2BO98gNijgII3k7nyXMG5_Xy5jHC9U_cLMEQ1WeELRShvufRweKSgwGrS2b_CtislrjtGuyd0fx5Uag0zoHQVusl0O5ntxh3t3JsNgcx_Pgj9j3f96eEEBDIfWkyHdW6uyFfMHLQRWqhP9vUv1BOKxo8x](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhbuPWSRACWIahucD7sYpTosZcG0V1L_JrjVvyJLKeGqAxuyI6WOLjSF9O8Q9_gXc_uSW11JW9_EM81SG23CLOArU-2jmLlTHtCljRlcJB6myG4aT1TKR2BO98gNijgII3k7nyXMG5_Xy5jHC9U_cLMEQ1WeELRShvufRweKSgwGrS2b_CtislrjtGuyd0fx5Uag0zoHQVusl0O5ntxh3t3JsNgcx_Pgj9j3f96eEEBDIfWkyHdW6uyFfMHLQRWqhP9vUv1BOKxo8x)
+
+### Indian Startup Funding: 28 Major Deals Worth $410.2 Million Recorded in Second Week of December
+
+Indian startup funding saw a sharp uptick during the second week of December 2026, with startups raising $410.2 million across 28 deals, led heavily by fintech giants like Navi and slice.
 
 - Published: 2026-12-12
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnixOEsKAHV2OAK7LSW8vaZVAd6WNOoyDPinkD3jNDwJnla4Re-PscutZsygOc7dbZPGLc07021Wg1qaDmbNBlaQDoc7QE1pKWAkeJ_pD9ys25fEhtGrQDnj_YEWsfTQBXmEvdyyZ1WZ4avgwiV8Qp_SBO0bSxPa21QgU1rQ=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnixOEsKAHV2OAK7LSW8vaZVAd6WNOoyDPinkD3jNDwJnla4Re-PscutZsygOc7dbZPGLc07021Wg1qaDmbNBlaQDoc7QE1pKWAkeJ_pD9ys25fEhtGrQDnj_YEWsfTQBXmEvdyyZ1WZ4avgwiV8Qp_SBO0bSxPa21QgU1rQ=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEARfPdcvbpkDpGekpOmrf1jkYFvGoBsvmG7afZRXHQvdzvIGSrCJcWesE9URSC8_ayzhxT0MsCou3ZQ1iGEFuhD6Ou_kyWQkB-KWjXf8V4uG_VDscyw1NYcgu62oIHL5BJZ0wcmyG8fVFVnwJxzdJujMMROYkiB3uZppLIfQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEARfPdcvbpkDpGekpOmrf1jkYFvGoBsvmG7afZRXHQvdzvIGSrCJcWesE9URSC8_ayzhxT0MsCou3ZQ1iGEFuhD6Ou_kyWQkB-KWjXf8V4uG_VDscyw1NYcgu62oIHL5BJZ0wcmyG8fVFVnwJxzdJujMMROYkiB3uZppLIfQ==)
 
-### Innovation Mission Punjab awards seed funding to local startups at Demo Day 2026
+### India's 450 Space Startups Present Significant Opportunities for Industry, MSMEs: Astronaut Shubhanshu Shukla
 
-Eleven startups from Punjab received seed funding during the IMPunjab Demo Day and Startup Awards 2026 held in Chandigarh on December 10.
+At the ASSOCHAM foundation day event, ISRO astronaut Shubhanshu Shukla highlighted that India's growing base of roughly 450 space startups creates major business opportunities across launch vehicles and satellite tech.
 
-- Published: 2026-12-14
+- Published: 2026-12-11
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrBerrYA0_SZt3nblXALElYdiuz4iSGOro6Z_s8R04KMhuzVDiUyzl-W4DbpBrJhI8efBTCgApylfWSgZwONlmTyzODDsU7lFQWkR4XE-eEInpGC3Sg9m4PTZHZtYYZM87tDmbs4BGapQGZwAdGZJXYSUtTJJaq03ycK-gg_mHIvUyNtozNk2x1PebMjc=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrBerrYA0_SZt3nblXALElYdiuz4iSGOro6Z_s8R04KMhuzVDiUyzl-W4DbpBrJhI8efBTCgApylfWSgZwONlmTyzODDsU7lFQWkR4XE-eEInpGC3Sg9m4PTZHZtYYZM87tDmbs4BGapQGZwAdGZJXYSUtTJJaq03ycK-gg_mHIvUyNtozNk2x1PebMjc=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9pb2foSv17bbi1PuQes1AgXpI5EKHf8ULKjhPnj0qtQLT2rYlYfeikq4PKtyU-X_V_lCt_W55NIUHQQk_Ldv4EEnmvcrM6sFH8j-rLO3li7of9ZvSe33x9Ukv7cM_0Cu5dLVU2UGV_hRXk3N9AHRzKDQcApXuOtte_ujdRi7SlUPozRKqxzmy9WuuCkG7-0u-Zz2XkYo4C2mKZvwcJkd36vmZPuBuVvIIufF9fBXofqlbsgOo7SxUMIbDrJOQxKyse0DMZGM_WY1rAHfNwjmcbrl0cg4=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9pb2foSv17bbi1PuQes1AgXpI5EKHf8ULKjhPnj0qtQLT2rYlYfeikq4PKtyU-X_V_lCt_W55NIUHQQk_Ldv4EEnmvcrM6sFH8j-rLO3li7of9ZvSe33x9Ukv7cM_0Cu5dLVU2UGV_hRXk3N9AHRzKDQcApXuOtte_ujdRi7SlUPozRKqxzmy9WuuCkG7-0u-Zz2XkYo4C2mKZvwcJkd36vmZPuBuVvIIufF9fBXofqlbsgOo7SxUMIbDrJOQxKyse0DMZGM_WY1rAHfNwjmcbrl0cg4=)
+
+### AI's Funding Boom is Hiding a Growing Investor Divide, Tracxn Data Shows
+
+Data compiled through late 2026 indicates that Indian AI startups raised $1.6 billion in the first nine months of the year, though capital concentrated largely into a few mega-rounds like Neysa and Sarvam.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpP_rspIciENohErwbuB5yqCK5b2zJnOi9b5-I5F_nx4Eg8q5dJKlWZbQNSt4ZaP_dUlEivYhiQKt5glL4OPOhTIDC5KCPI1SZ8VF3w3c7ysCkSaJyjTfle16T2MyUI0-PqzAU-uEVMdKU5vBsbidCtCRWtxk1IbG4nuS3tI5Ky36hhWr3Topxd7E3S4b5plGzT9_r4NK9j9zzovTq49_dwOGMtJ5iPrCOFs7iVFE8P3GqGrDuoVo=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpP_rspIciENohErwbuB5yqCK5b2zJnOi9b5-I5F_nx4Eg8q5dJKlWZbQNSt4ZaP_dUlEivYhiQKt5glL4OPOhTIDC5KCPI1SZ8VF3w3c7ysCkSaJyjTfle16T2MyUI0-PqzAU-uEVMdKU5vBsbidCtCRWtxk1IbG4nuS3tI5Ky36hhWr3Topxd7E3S4b5plGzT9_r4NK9j9zzovTq49_dwOGMtJ5iPrCOFs7iVFE8P3GqGrDuoVo=)
+
+### 11 Punjab Startups Receive Seed Funding at IMPunjab Demo Day and Startup Awards 2026
+
+Innovation Mission Punjab, in collaboration with Startup Punjab, awarded seed funding grants to 11 emerging startups during its annual demo day event in Chandigarh.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXS7ebhmA47SYmDYJRzyicL59EGcjbzrFxMoA17eRkiNZ3O-crXPWz-dGqcA4XrWEBJ74XP0FRs0ogaIy9BMTifH9qdVURONsNgCUicHjOGNrYaDXtOiJ3s4mnA0RdR0d2MzcoA5PeNFfF03F-FbxbolUzwvPl-DzOzJdxkShcR4hByh_mfIF45hD8jA=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXS7ebhmA47SYmDYJRzyicL59EGcjbzrFxMoA17eRkiNZ3O-crXPWz-dGqcA4XrWEBJ74XP0FRs0ogaIy9BMTifH9qdVURONsNgCUicHjOGNrYaDXtOiJ3s4mnA0RdR0d2MzcoA5PeNFfF03F-FbxbolUzwvPl-DzOzJdxkShcR4hByh_mfIF45hD8jA=)
 
 ## india — problems
 
@@ -74,158 +90,246 @@ _No verified items were found._
 
 ## india — businessOpportunities
 
-### Kids' Lifestyle Brand Basil Raises INR 60 Crores in Series A Funding
+### Indian Startup Funding Surges with Major Fintech and AI Rounds in Early December 2026
 
-Bengaluru-based direct-to-consumer kids' lifestyle brand Basil raised INR 60 crores in a Series A funding round led by Vertex Ventures SEA & India, with participation from Prime Venture Partners, to expand its design-led school and daily essentials product portfolio.
+Indian tech startups raised significant capital between December 7 and 13, 2026, driven by prominent rounds including $100 million investments in Navi and slice, alongside Oolka and TBX funding rounds, signalling robust investor confidence in fintech and specialized tech.
 
-- Published: 2026-12-09
+- Published: 2026-12-14
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYbjDdM4vMBdQl3MzAGmKNnWpzvIQF8qCYLkibBGozROpp1SWrMehMJ4SnugrrO0_v_JagBUBKfod3r1YoHR27dfIqmWO8YWAFCGs_MjxNtEbC8Hdkhjab6uxugdBbpdwAFKwps5_flnc3NPdl0zd1vYrKd90PqBFyIKwuQEXnxOy_Vhoa_IwHx88aHO432pPpiGOztOyJJR61aO-_q9qHKdbbn_MIKLlDhcXkSlXdVOy7](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYbjDdM4vMBdQl3MzAGmKNnWpzvIQF8qCYLkibBGozROpp1SWrMehMJ4SnugrrO0_v_JagBUBKfod3r1YoHR27dfIqmWO8YWAFCGs_MjxNtEbC8Hdkhjab6uxugdBbpdwAFKwps5_flnc3NPdl0zd1vYrKd90PqBFyIKwuQEXnxOy_Vhoa_IwHx88aHO432pPpiGOztOyJJR61aO-_q9qHKdbbn_MIKLlDhcXkSlXdVOy7), [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKXyGf7ADr4Ktc6vgdqhyucl7cet_a3RlliC8dilwjKNseUVB6XURnJujPCyi4nOx-Ke7ffokkHjC35AZmJS_0-LKvbepaUy_ilCo1jrEdqimS6XjWK3NzbNBhNIehWD4cHhZexrPj](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKXyGf7ADr4Ktc6vgdqhyucl7cet_a3RlliC8dilwjKNseUVB6XURnJujPCyi4nOx-Ke7ffokkHjC35AZmJS_0-LKvbepaUy_ilCo1jrEdqimS6XjWK3NzbNBhNIehWD4cHhZexrPj)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTASw8zrUS9PeB3UhCD2nA5rSClnKycJv__MGOy0yjBtMiu36-PZ1so8DBRmHdcFunk3GDT4nACI4FB8QIkjvtY8h5NafOfCifdarQORHIaGchW3xmldylxMQS9cAsJKnbTN_6uDbG6o49334Yyt1oxb2IuZYYVmHroHOdJ967c0XrdJt_](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTASw8zrUS9PeB3UhCD2nA5rSClnKycJv__MGOy0yjBtMiu36-PZ1so8DBRmHdcFunk3GDT4nACI4FB8QIkjvtY8h5NafOfCifdarQORHIaGchW3xmldylxMQS9cAsJKnbTN_6uDbG6o49334Yyt1oxb2IuZYYVmHroHOdJ967c0XrdJt_)
 
-### Navi Raises $100 Million in Series B Funding Led by Elevation Capital and Prosus
+### Connect & Heal Secures $50 Million Minority Stake from Novo Holdings
 
-Digital financial services company Navi secured $100 million in a Series B funding round led by Elevation Capital and existing investor Prosus, lifting its total institutional financing to $200 million as it expands its lending, insurance, and UPI payment operations.
+Healthcare platform Connect & Heal secured $50 million from Novo Holdings, the investment arm of the Novo Nordisk Foundation, reflecting expanding cross-border venture interest in India's digital health and care delivery ecosystem.
+
+- Published: 2026-12-12
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzTfjodFTJEQxka-_xB28gysvEbmC-n4pHacLjKp1ni1zd13E7jon74jBUgF4E71j1Ebvwg2diEUt7hCUEb_pp56B9-ijluatxKsv1XiCmH0pTrb-vVOQ6Bl_t3ICoGkddX7Z3HaHtTXdEdF_9IEwRmDP7309mPQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzTfjodFTJEQxka-_xB28gysvEbmC-n4pHacLjKp1ni1zd13E7jon74jBUgF4E71j1Ebvwg2diEUt7hCUEb_pp56B9-ijluatxKsv1XiCmH0pTrb-vVOQ6Bl_t3ICoGkddX7Z3HaHtTXdEdF_9IEwRmDP7309mPQ==)
+
+### Oolka Raises $45 Million in Series B Funding Led by Bessemer Venture Partners to Scale Personal Finance AI Agent
+
+Bengaluru-based fintech startup Oolka secured $45 million in a Series B funding round led by Bessemer Venture Partners and Prosus Ventures, with participation from Accel, Lightspeed, and Z47. The company plans to use the capital to scale its AI-powered personal finance agent, Dhruva, enhance GPU infrastructure in India, and expand bank and NBFC partnerships for automated credit and borrowing advisory.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126121000966_1.html](https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126121000966_1.html), [https://www.entrackr.com/news/oolka-raises-45m-in-series-b-funding](https://www.entrackr.com/news/oolka-raises-45m-in-series-b-funding)
+
+### TBX (Formerly TransBnk) Secures $30 Million in Series C Round Led by Unbound to Expand Corporate Banking Tech Globally
+
+Mumbai-based corporate banking infrastructure startup TBX raised $30 million in a Series C round led by Unbound, alongside existing investors Bessemer Venture Partners, Arkam Ventures, Fundamentum Partnership, and GMO Venture Partners. The funds will be allocated toward scaling trade finance, commercial cards, building AI treasury intelligence tools, and expanding into the Middle East and the United States.
 
 - Published: 2026-12-11
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU9JilDngRKUZF4JP9JP04tLbeBNCkpOQ_p_L42Todgzj8PGHkRmIc2htrhchJL_07rnHmWQcA5p-W0jsfBwzvwa9ANsVmiHkpob1i72E33_WL_lZVGABZjeMgiGoqGW7Gv1vG6C532ASx29_ExY_Sh8_JLPM7kd7GMhSipqKWQmWu0Og6CdPgrrxHN4rPSXkhqMq0lzS-KdwV5HaA](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU9JilDngRKUZF4JP9JP04tLbeBNCkpOQ_p_L42Todgzj8PGHkRmIc2htrhchJL_07rnHmWQcA5p-W0jsfBwzvwa9ANsVmiHkpob1i72E33_WL_lZVGABZjeMgiGoqGW7Gv1vG6C532ASx29_ExY_Sh8_JLPM7kd7GMhSipqKWQmWu0Og6CdPgrrxHN4rPSXkhqMq0lzS-KdwV5HaA), [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvvQOEEbJUsjEiDdXCfrmi62gVTb9L8BLhgyl1WN9L00gCwSBsFoY0Tz201CWnUBPjT70cnFE58-bDPsOGxP5Tfo5KCT4ucCy9VAS3I4MbvMn2Df0U_VhYpGg4DOmwqyYKvS4xMMTXCVbSDtvmg18ZPVh_bGg0G3WHO4iPzg==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvvQOEEbJUsjEiDdXCfrmi62gVTb9L8BLhgyl1WN9L00gCwSBsFoY0Tz201CWnUBPjT70cnFE58-bDPsOGxP5Tfo5KCT4ucCy9VAS3I4MbvMn2Df0U_VhYpGg4DOmwqyYKvS4xMMTXCVbSDtvmg18ZPVh_bGg0G3WHO4iPzg==)
+- Sources: [https://economictimes.indiatimes.com/tech/funding/shravin-mittals-unbound-leads-tbxs-30-m-funding-round/articleshow/116124559.cms](https://economictimes.indiatimes.com/tech/funding/shravin-mittals-unbound-leads-tbxs-30-m-funding-round/articleshow/116124559.cms), [https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-10254067](https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-10254067)
 
-### ARKLE Energy Secures INR 20 Crores in Seed Funding to Scale Flow Batteries
+### slice Small Finance Bank Raises $100 Million in Funding Tranche Led by Goodwater Capital and Neo Group
 
-Hyderabad-based deep-tech climate startup ARKLE Energy raised INR 20 crores in a seed funding round co-led by Gruhas and pi Ventures to scale its vanadium redox flow battery systems designed for long-duration energy storage.
+Bengaluru-headquartered digital financial services platform slice secured $100 million in a funding round led by Goodwater Capital and Neo Group, marking its first major raise following its transition to a small finance bank structure. The capital injection aims to boost its balance-sheet resilience and expand AI-driven digital banking products.
 
 - Published: 2026-12-08
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwMahkFtbg-Po7QxUtr6Oq0EBKvTqeBXdPOz4oNndWb1x3KTSVv6qhCB3BiNTfbOReVpsNj3r4Pl35soPbhLGNU50_yHcqbh5JbSilAk5BrQSdEeW7Sg-QkJ9CUm5jMZu1hS1eqL3HWN8yRoLa0-2nRC30UC8bO3hHcoMpmmLc6QCbgXmjKkk3xS8X7-HDsQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwMahkFtbg-Po7QxUtr6Oq0EBKvTqeBXdPOz4oNndWb1x3KTSVv6qhCB3BiNTfbOReVpsNj3r4Pl35soPbhLGNU50_yHcqbh5JbSilAk5BrQSdEeW7Sg-QkJ9CUm5jMZu1hS1eqL3HWN8yRoLa0-2nRC30UC8bO3hHcoMpmmLc6QCbgXmjKkk3xS8X7-HDsQ==), [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv4ESLuXonvb4DFfAWrahc4GHY6ZdcKDgka8cu28_hnBrK0eZYCPqlqA8RQjB1gcHkve-dsnfPyFuCsGr13OGakeSGVjlS9m3NFaFnucnwQd_Ja1esDVdW0w7YrrZ9VPT_6Nm65EzMiabj3TUnlSwGnsHKw6z__3ATq-XJO_Q-LYVg2b7YVNJMRfKMgoHPtuD3RC66njsw1Fsp6gTvjOnZuJmfTo8ZxIY8qxPGjgs78u7bVSKqiIl8e0p3uSMxzvY=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv4ESLuXonvb4DFfAWrahc4GHY6ZdcKDgka8cu28_hnBrK0eZYCPqlqA8RQjB1gcHkve-dsnfPyFuCsGr13OGakeSGVjlS9m3NFaFnucnwQd_Ja1esDVdW0w7YrrZ9VPT_6Nm65EzMiabj3TUnlSwGnsHKw6z__3ATq-XJO_Q-LYVg2b7YVNJMRfKMgoHPtuD3RC66njsw1Fsp6gTvjOnZuJmfTo8ZxIY8qxPGjgs78u7bVSKqiIl8e0p3uSMxzvY=)
-
-### IIT Bombay Hosts E-Summit 2026 Highlighting Startup Funding and Innovation
-
-The Entrepreneurship Cell at IIT Bombay hosted E-Summit 2026 on December 12-13, featuring startup pitching arenas like 'The Ten Minute Million', Seed Stars, and specialized incubations to bridge early-stage founders with institutional investors.
-
-- Published: 2026-12-09
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa9X1zaw7ZJ3b1nqDvxIx4ZqE2jeUnprKtYAk6PV1BtSvKGIrxf2b3Rt4uzxSu3KrXgoHJCc5JjlAZ5LevG1CwXA2FYRQvgK1Sgcn2PhliFZd-X2f-QNSQt5zHWgFus-p6czrmNEKb3TXK33HV_hrEOAuSAifumB5cDRSGCkHRaireJSAwg3tGIcY-6jb_s2cTprqecZZ78k4p_vZGPP18yY2r4W9o0iC-OSEl1ucdQyqf-9tjPBa3VR_KrexISrOn0pWqUSqHB0RYY8Ilp8sULTRJIyQ6nsLqwbVCBCGbgcJVp_RcB1_oSg==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa9X1zaw7ZJ3b1nqDvxIx4ZqE2jeUnprKtYAk6PV1BtSvKGIrxf2b3Rt4uzxSu3KrXgoHJCc5JjlAZ5LevG1CwXA2FYRQvgK1Sgcn2PhliFZd-X2f-QNSQt5zHWgFus-p6czrmNEKb3TXK33HV_hrEOAuSAifumB5cDRSGCkHRaireJSAwg3tGIcY-6jb_s2cTprqecZZ78k4p_vZGPP18yY2r4W9o0iC-OSEl1ucdQyqf-9tjPBa3VR_KrexISrOn0pWqUSqHB0RYY8Ilp8sULTRJIyQ6nsLqwbVCBCGbgcJVp_RcB1_oSg==), [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBqjYAlSWv9qiGkHpR1f3a8GcjgeeagvSW4xVVBkP_HfaC3GlK5ozXfuQJg6T_BHUVPta4MXl6nLugm-ofs3C38TU4ADisL163Fec3wA7dBezKm28HtmrOnx0_5EZjLw--](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBqjYAlSWv9qiGkHpR1f3a8GcjgeeagvSW4xVVBkP_HfaC3GlK5ozXfuQJg6T_BHUVPta4MXl6nLugm-ofs3C38TU4ADisL163Fec3wA7dBezKm28HtmrOnx0_5EZjLw--)
-
-### Three IITs Launch ₹1,450 Crore Venture Funds To Support India's Deep-Tech Startups
-
-IIT Bombay, IIT Madras, and IIT Kanpur have established dedicated venture capital funds targeting a combined base corpus of ₹1,450 crore to support deep-tech startups and advanced technology development in India.
-
-- Published: 2026-12-14
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9nKJ2kku4TB3qoafHLUEevq84DSrxbR6-CTjnnCFsy2VtVwgiyzqo4AKJhj0Yn6QrbZFPvvrwfIx4YRi5aNox5ZYDAMK8no5-PB7Q0rZHYcTs9zlGefw3dA1ns-LlF4VhhGLjS0HPHhOCTj8ldCeoAWKmncDl170I2CUa](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9nKJ2kku4TB3qoafHLUEevq84DSrxbR6-CTjnnCFsy2VtVwgiyzqo4AKJhj0Yn6QrbZFPvvrwfIx4YRi5aNox5ZYDAMK8no5-PB7Q0rZHYcTs9zlGefw3dA1ns-LlF4VhhGLjS0HPHhOCTj8ldCeoAWKmncDl170I2CUa)
-
-### India's 450 Space Startups Present Significant Opportunities for Industry, MSMEs
-
-Speaking at ASSOCHAM, ISRO astronaut Shubhanshu Shukla highlighted that India's growing space sector of around 450 startups offers massive business opportunities across launch vehicles, satellite tech, and space-based data applications for domestic industries and MSMEs.
-
-- Published: 2026-12-11
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRHsCPRzKJwJ3GY4rOHxrr8usWeOBdDylPR4JPxZSS_rfJchQhbq0I1z5NeX2YYHbi9dt3T2uTc0p7Ge4Vp_-g3Lz5m534SS2WbTQEUHV0Rmy9UFFrD-NbgLKyoHK2A43DuPVnrCBUGMU3VPQDODs6XzTCTh9qwitUVNfjtuvvRzCui4lcf0TJCJBftpgFJ9bEZn3ix3JLpFJj0SJsP7TklDTnoDj9cU65bJgL6vOkSdkkH_H-Y5kXKZuia99BRcFadZoRDASJZewsO2e1cw0D0dqgZ0kvJjngCt-ezAC3TKC4SzOfjWKNrYCzwA==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRHsCPRzKJwJ3GY4rOHxrr8usWeOBdDylPR4JPxZSS_rfJchQhbq0I1z5NeX2YYHbi9dt3T2uTc0p7Ge4Vp_-g3Lz5m534SS2WbTQEUHV0Rmy9UFFrD-NbgLKyoHK2A43DuPVnrCBUGMU3VPQDODs6XzTCTh9qwitUVNfjtuvvRzCui4lcf0TJCJBftpgFJ9bEZn3ix3JLpFJj0SJsP7TklDTnoDj9cU65bJgL6vOkSdkkH_H-Y5kXKZuia99BRcFadZoRDASJZewsO2e1cw0D0dqgZ0kvJjngCt-ezAC3TKC4SzOfjWKNrYCzwA==)
+- Sources: [https://www.business-standard.com/companies/start-ups/slice-small-finance-bank-raises-100-million-in-two-tranches-from-investors-126120800587_1.html](https://www.business-standard.com/companies/start-ups/slice-small-finance-bank-raises-100-million-in-two-tranches-from-investors-126120800587_1.html), [https://www.entrackr.com/news/slice-sfb-raises-100-mn-led-by-goodwater-capital-and-neo-group-10243171](https://www.entrackr.com/news/slice-sfb-raises-100-mn-led-by-goodwater-capital-and-neo-group-10243171)
 
 ## india — governmentSchemes
 
-_No verified items were found._
+### Government Schemes for Startups: What Is Open in December 2026
+
+An analytical overview outlining active government schemes for Indian startups in December 2026, including free DPIIT recognition, collateral-free credit guarantees up to ₹20 crore under CGSS, the 3-year tax holiday under Section 80-IAC, and subsidised AI compute access.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://startupfeed.in/government-schemes-for-startups-what-is-open-in-december-2026/](https://startupfeed.in/government-schemes-for-startups-what-is-open-in-december-2026/)
+
+### Government Schemes for Startups: What Is Open in December 2026
+
+An overview of active government-backed schemes for Indian startups, including collateral-free loan guarantees up to ₹20 Crore, prototype grants, tax exemptions, and compute subsidies available in December 2026.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iLEts1cBx4V-f4xG-WEw9Md1z_i1H1hLEEwoZYCcZo_Waaa6DbAzkk6lKng1w550EF106tYQjfoPkh0Ss5ZQbsX-pDmMiqSs9cr5aBg1YBDabPRuGMEY6NqTMxAKU_71PRKJTMva_GVtFan_NhHc_m4G1FDscBlglTLdPisxbQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iLEts1cBx4V-f4xG-WEw9Md1z_i1H1hLEEwoZYCcZo_Waaa6DbAzkk6lKng1w550EF106tYQjfoPkh0Ss5ZQbsX-pDmMiqSs9cr5aBg1YBDabPRuGMEY6NqTMxAKU_71PRKJTMva_GVtFan_NhHc_m4G1FDscBlglTLdPisxbQ==)
 
 ## global — latestNews
 
-### Perplexity Raises Funding at $35B Valuation with Nvidia Backing
+### Antares Nuclear raises $465M Series D at $4B valuation
 
-AI search and enterprise-focused startup Perplexity closed a new funding round at a $35 billion valuation, featuring substantial participation and backing from Nvidia.
+Fission startup Antares Nuclear announced a $465 million Series D round bringing its total funding to $935 million in under five months, valuing the company at $4 billion post-money to build small modular reactors for AI and defense power needs.
 
 - Published: 2026-12-14
 - Verification: verified
-- Sources: [https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/](https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/)
+- Sources: [https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
 
-### Palantir Alums Hit $1.35B Valuation with Conduct's $100M Funding Round
+### Exa Labs raises $500M Series D at $7B valuation
 
-Enterprise software startup Conduct, founded by former Palantir executives to help large enterprises manage code and software changes via AI, raised $100 million in a round led by Iconiq, valuing the company at $1.35 billion.
+AI search infrastructure startup Exa Labs secured a $500 million Series D round led by Menlo Ventures at a $7 billion valuation to scale its web and data organization APIs for autonomous AI agents.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
+
+### Karman Industries raises $320M to cool data centers
+
+SpaceX-inspired heat pump startup Karman Industries raised $320 million at a $1.6 billion post-money valuation, pivoting its high-powered turbomachinery technology toward cooling high-density AI data centers.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+
+### Palantir alums hit $1.35B valuation with Conduct funding
+
+Enterprise software modernization startup Conduct raised $100 million in a round led by Iconiq, pushing its valuation to $1.35 billion as it leverages AI to help large enterprises update legacy software systems.
 
 - Published: 2026-12-10
 - Verification: verified
 - Sources: [https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
 
-### Kara Raises $8.2M Seed Round to Build In-House Diamond Heat Spreaders for AI Data Centers
+### Concept emerges from stealth with $18M seed led by a16z
 
-San Francisco-based hardware startup Kara secured an $8.2 million seed round led by Initialized Capital to manufacture diamond heat spreaders designed to cool high-density AI data center chips.
+Applied AI research company Concept launched out of stealth with $18 million in seed funding led by Andreessen Horowitz to develop AI agents capable of onboarding as workplace coworkers.
 
-- Published: 2026-12-14
+- Published: 2026-12-08
 - Verification: verified
-- Sources: [https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/](https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/)
+- Sources: [https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
 
-### Rogo Secures $400 Million Series E at $3.75 Billion Valuation
+### Formal secures $35M Series A from a16z and Thrive
 
-AI platform Rogo, built for financial services and Wall Street workflows, secured $400 million in Series E funding at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst, passing the $100 million ARR milestone.
+AI cybersecurity startup Formal raised a $35 million Series A round led by Andreessen Horowitz to deliver network-layer least-privilege security controls for AI agent communications.
 
-- Published: 2026-12-11
+- Published: 2026-12-08
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6wNyICsL6RLAnMyyH5dZazjyaoCiH3oE7U8lyaIcm9XG-qzOkYPp8m8gHaDrKjf24GYylPM1dNCbN_abKxWQa3sKFeyTvO14fj9eQ1t6zDw32m_A0S_RGG_1Ix_ybq3Daw_fwy4rIBezrRae1W6cO-QIysmGjXOyVxar2ybdAiKaYyDr_xshaqCA=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6wNyICsL6RLAnMyyH5dZazjyaoCiH3oE7U8lyaIcm9XG-qzOkYPp8m8gHaDrKjf24GYylPM1dNCbN_abKxWQa3sKFeyTvO14fj9eQ1t6zDw32m_A0S_RGG_1Ix_ybq3Daw_fwy4rIBezrRae1W6cO-QIysmGjXOyVxar2ybdAiKaYyDr_xshaqCA=)
+- Sources: [https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
 
-### Auterion Raises $150 Million Series C to Scale Military Drone Software
+### Rogo Raises $400 Million Series E at a $3.75 Billion Valuation
 
-Defense software provider Auterion closed an oversubscribed $150 million Series C funding round led by Valor Equity Partners, valuing the company at $1.75 billion post-money.
+New York-based financial AI platform Rogo announced a $400 million Series E funding round co-led by Bessemer Venture Partners and General Catalyst, bringing its valuation to $3.75 billion and crossing $100 million in annual recurring revenue.
 
 - Published: 2026-12-10
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUGEjDH9rzmusiHYKanA-JJANkETDEh05503WjntOZMtnnGDdgZ4CuhLSQ1PsA5MWVs2ee_CRLpsfuzzLksMYBemfUtdEsL6TEgJexj7z1Yg792v5pD7UlOpj9HzW7UzIt3KEJlq0NFR6CTnA9](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUGEjDH9rzmusiHYKanA-JJANkETDEh05503WjntOZMtnnGDdgZ4CuhLSQ1PsA5MWVs2ee_CRLpsfuzzLksMYBemfUtdEsL6TEgJexj7z1Yg792v5pD7UlOpj9HzW7UzIt3KEJlq0NFR6CTnA9)
+- Sources: [https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302328659.html](https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302328659.html)
+
+### Auterion Secures $150 Million Series C to Scale Military Drone Software
+
+Defense software provider Auterion closed an oversubscribed $150 million Series C funding round led by Valor Equity Partners at a $1.75 billion post-money valuation, aiming to expand vendor-neutral autonomous drone management platforms.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://www.axios.com/2026/12/10/auterion-raises-150-million-military-drone-software](https://www.axios.com/2026/12/10/auterion-raises-150-million-military-drone-software)
 
 ## global — problems
 
-### Biggest Funding Rounds of December 2026
-
-A review of December 2026 venture funding highlighting extreme capital concentration, where massive AI and developer tool mega-rounds dominate total global deployment while early-stage ventures face continuous headwinds.
-
-- Published: 2026-12-09
-- Verification: verified
-- Sources: [https://leadwave.com/](https://leadwave.com/)
+_No verified items were found._
 
 ## global — businessOpportunities
 
-### Atom Computing Raises $355 Million Series D at a $5.9 Billion Valuation
+### Blue Origin Secures $10 Billion Financing in Space Tech Megadeal
 
-Atom Computing secured $355 million in Series D funding led by USIT to accelerate the development, manufacturing, and commercial deployment of its on-premises fault-tolerant quantum computers.
+Space technology and defense sectors continued to dominate large-scale venture rounds, highlighted by a massive $10 billion financing round for Blue Origin in early December 2026.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://news.crunchbase.com/](https://news.crunchbase.com/)
+
+### Defense Tech Startup Funding Triples in 2026
+
+Venture capital investment into military, national security, and law enforcement technology categories reached a staggering $38.6 billion in 2026, more than tripling the previous record set a year earlier. This surge highlights a massive market expansion and emerging business opportunities for dual-use technologies and government compliance integration.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://news.crunchbase.com/venture/defense-tech-startup-funding-triples-in-2026/](https://news.crunchbase.com/venture/defense-tech-startup-funding-triples-in-2026/)
+
+### AgentPhone Launches AI and Telecommunications APIs for AI Agents
+
+San Francisco-based startup AgentPhone launched phone numbers, SMS messaging, and voice calling APIs explicitly designed for autonomous AI agents, raising $5 million in total funding to capture the emerging agentic communication infrastructure market.
+
+- Published: 2026-12-12
+- Verification: verified
+- Sources: [https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/](https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/)
+
+### Curium Launches Marketing Platform to Optimize Visibility on AI Search Engines
+
+San Francisco-based Curium emerged with a specialized marketing analytics platform built to help global brands measure, improve, and monetize their organic visibility across AI-powered search engines and generative discovery tools.
+
+- Published: 2026-12-12
+- Verification: verified
+- Sources: [https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/](https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/)
+
+### Lenora Health Secures $7.5M to Manage Employer Health Benefits
+
+New York-based startup Lenora Health raised $7.5 million to run health benefits for mid-sized employers (250 to 3,000 workers) utilizing a performance-based revenue model where the company only collects fees if it successfully generates healthcare cost savings.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://news.crunchbase.com/health-wellness-biotech/lenora-health-employer-plans-funding/](https://news.crunchbase.com/health-wellness-biotech/lenora-health-employer-plans-funding/)
+
+### Zo Computer Launches Shared Cloud for Humans and AI Agents
+
+Zo Computer secured $20 million in Series A funding to launch a pioneering cloud architecture that places people and autonomous AI agents in one shared, collaborative digital workspace environment.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://alleywatch.com/2026/12/zo-computer-raises-20m-to-put-people-and-ai-agents-in-one-shared-cloud/](https://alleywatch.com/2026/12/zo-computer-raises-20m-to-put-people-and-ai-agents-in-one-shared-cloud/)
+
+### radEmploy Launches AI Workforce Platform Connecting Hospitals with Imaging Professionals
+
+radEmploy raised $2 million to scale its healthcare workforce platform, leveraging AI to connect hospitals and medical facilities with over 50,000 certified imaging and radiology professionals on-demand.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://alleywatch.com/2026/12/rademploy-raises-2m-to-connect-hospitals-with-50000-imaging-professionals-through-ai/](https://alleywatch.com/2026/12/rademploy-raises-2m-to-connect-hospitals-with-50000-imaging-professionals-through-ai/)
+
+### Bevado Raises $10M to Automate Resident Operations for Rental Portfolios
+
+Bevado secured $10 million in funding to commercialize its property-tech software that automates resident operations, maintenance requests, and retention analytics across multi-family residential rental portfolios.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://alleywatch.com/2026/12/bevado-raises-10m-to-automate-resident-operations-across-rental-portfolios/](https://alleywatch.com/2026/12/bevado-raises-10m-to-automate-resident-operations-across-rental-portfolios/)
+
+### VNYRD Launches Virtual Sommelier Platform to Revolutionize Wine Discovery
+
+VNYRD launched a consumer engagement platform featuring a virtual sommelier and interactive winery storytelling tools designed to make wine selection and wine-country tourism less intimidating for casual consumers.
 
 - Published: 2026-12-08
 - Verification: verified
-- Sources: [https://www.businesswire.com/news/home/20261208853186/en/Atom-Computing-Raises-355-Million-Series-D-at-a-6-Billion-Post-Money-Valuation-Following-Record-Year-of-Commercial-and-Technical-Milestones](https://www.businesswire.com/news/home/20261208853186/en/Atom-Computing-Raises-355-Million-Series-D-at-a-6-Billion-Post-Money-Valuation-Following-Record-Year-of-Commercial-and-Technical-Milestones)
-
-### Auterion Secures $150 Million Series C to Scale Open Drone Software Infrastructure
-
-Defense software company Auterion closed a $150 million Series C round led by Valor Equity Partners at a $1.75 billion valuation, providing vendor-neutral operating systems and avionics to combat vendor lock-in for allied military drones.
-
-- Published: 2026-12-10
-- Verification: verified
-- Sources: [https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems](https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems)
-
-### Auterion Raises $150 Million Series C to Scale Drone Software Infrastructure
-
-Auterion closed an oversubscribed $150 million Series C funding round led by Valor Equity Partners, with participation from 137 Ventures and existing investors, bringing its valuation to $1.75 billion. The company provides open software and avionics infrastructure for military and commercial autonomous drones, enabling allied forces to manage mixed-vendor fleets as an integrated force.
-
-- Published: 2026-12-10
-- Verification: verified
-- Sources: [https://www.axios.com/2026/12/10/auterion-raises-150-million-to-make-military-drone-software](https://www.axios.com/2026/12/10/auterion-raises-150-million-to-make-military-drone-software), [https://www.trendingtopics.eu/auterion-becomes-a-unicorn-with-150-million-for-drone-software/](https://www.trendingtopics.eu/auterion-becomes-a-unicorn-with-150-million-for-drone-software/)
+- Sources: [https://alleywatch.com/2026/12/vnyrd-launches-with-a-virtual-sommelier-and-winery-stories-to-make-wine-less-intimidating/](https://alleywatch.com/2026/12/vnyrd-launches-with-a-virtual-sommelier-and-winery-stories-to-make-wine-less-intimidating/)
 
 ## global — governmentSchemes
 
-### Startup Grants & Funding for Profit-Stage Startups: Global and Regional Calls Update
+### develoPPP Ventures December 2026 Funding Call
 
-An analysis of active global funding programs, cross-border R&D funding calls, and non-dilutive award mechanisms targeted at growth and profit-stage ventures looking for international expansion capital.
-
-- Published: 2026-12-08
-- Verification: verified
-- Sources: [https://www.startupgrantsindia.com/_next/image?url=https%3A%2F%2Fizyqqegyhlwvdisutyhl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog-images%2Fblog%2Fprofit-stage-startup-grants-india-2026-w49.webp&w=3840&q=75](https://www.startupgrantsindia.com/_next/image?url=https%3A%2F%2Fizyqqegyhlwvdisutyhl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog-images%2Fblog%2Fprofit-stage-startup-grants-india-2026-w49.webp&w=3840&q=75)
-
-### SusHi Tech Challenge 2027 by Tokyo Metropolitan Government
-
-The Tokyo Metropolitan Government opened applications for the SusHi Tech Challenge 2027 global startup pitch contest, targeting tech startups solving urban challenges with a JPY 10 million grand prize.
-
-- Published: 2026-12-13
-- Verification: verified
-- Sources: [https://sushitech-startup.metro.tokyo.lg.jp/images/booth/400036-f1984b55-840c-41cf-8ee0-9dadf81d3352.jpg](https://sushitech-startup.metro.tokyo.lg.jp/images/booth/400036-f1984b55-840c-41cf-8ee0-9dadf81d3352.jpg)
-
-### develoPPP Ventures Open Call for Emerging Markets
-
-develoPPP Ventures announced its active funding call running through December 2026, offering co-financed investments of up to €100,000 requiring matching private capital for scalable early-revenue startups across targeted developing economies.
+The develoPPP Ventures funding call closes on December 31, 2026, targeting startups with initial revenue and scalable business models in select developing markets, offering a €100,000 matching grant model.
 
 - Published: 2026-12-08
 - Verification: verified
-- Sources: [https://startupsmap.co.in/StartupsMap.png](https://startupsmap.co.in/StartupsMap.png)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDWrVq2kNvuCruXn6vZbsajfZxft-o95zKUqOgpHMEoph6dpoapquUuM6gBIW3EKhSmSzEpq5iWFSPnQbGr64VK3Kn_KRszTtKp7exYPK8T5Y_TxYJ0OPA4tT2bExfu4DKkpQ-2c_mNU1-gmJoOMSNonM_CDterIJSb2pEHGFD](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDWrVq2kNvuCruXn6vZbsajfZxft-o95zKUqOgpHMEoph6dpoapquUuM6gBIW3EKhSmSzEpq5iWFSPnQbGr64VK3Kn_KRszTtKp7exYPK8T5Y_TxYJ0OPA4tT2bExfu4DKkpQ-2c_mNU1-gmJoOMSNonM_CDterIJSb2pEHGFD)
+
+### Sharjah Advanced Industrial AI Accelerator 2027 Open Call
+
+Organized by the Sharjah Research Technology and Innovation Park in the UAE, this global open call targets industrial AI tech companies looking for validation and market expansion, offering a $100,000 cash prize pool.
+
+- Published: 2026-12-08
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTpMX3d3Lu0ErFicPUyLwagmwmWjEopt9jvYKvVetgltw7jPYPbX2CAxTAJeY9Xo6pcjFDLW2EHYMxxmyxbmIYmGoi-U-qfliQwLurwMULLIMiWgo5ItNhKhp1Nr6sUhgCf9gxwAjSYEibTgm9Wva736we2-lH5z1tPT0hui4Btz4CDWleg3jR](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTpMX3d3Lu0ErFicPUyLwagmwmWjEopt9jvYKvVetgltw7jPYPbX2CAxTAJeY9Xo6pcjFDLW2EHYMxxmyxbmIYmGoi-U-qfliQwLurwMULLIMiWgo5ItNhKhp1Nr6sUhgCf9gxwAjSYEibTgm9Wva736we2-lH5z1tPT0hui4Btz4CDWleg3jR)
+
+### DIGIT - Digital Investment Grants for Innovation and Transformation
+
+Ards and North Down Borough Council launched digital transformation capital grants ranging from £5,000 to £20,000 (covering up to 70% of costs) for local businesses to adopt emerging technologies such as IoT, automation, and big data analytics.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://www.ardsandnorthdown.gov.uk/business/business-support/digit](https://www.ardsandnorthdown.gov.uk/business/business-support/digit)
+
+### Sharjah Advanced Industrial AI Accelerator 2027
+
+Organized by the Sharjah Research Technology and Innovation Park in the UAE, this global open call targets businesses with industrial AI technology seeking commercial validation and growth, offering a total cash prize pool of $100,000.
+
+- Published: 2026-12-08
+- Verification: verified
+- Sources: [https://startupfunds.in/startup-grants-for-profit-stage-startups-india](https://startupfunds.in/startup-grants-for-profit-stage-startups-india)
+
+### Space Clusters Infrastructure Fund - Call for Outline Proposals
+
+The UK Space Agency updated its call for outline proposals under the Space Clusters Infrastructure Fund, providing a total of £37 million in match-funded grants for regional research, innovation, and infrastructure development.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://www.gov.uk/government/collections/apply-for-funding-space-related-rd-innovation-and-education](https://www.gov.uk/government/collections/apply-for-funding-space-related-rd-innovation-and-education)

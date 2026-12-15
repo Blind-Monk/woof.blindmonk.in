@@ -1,259 +1,251 @@
 # Project Woof — technology
 
-Generated: 2026-12-15T03:26:18.958Z
+Generated: 2026-12-15T04:19:11.724Z
 
 ## india — latestNews
 
-### Government Directs Mandatory SIM Binding for Messaging Apps Effective January 2027
+### India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027
 
-The Ministry of Communications issued formal directions requiring major app-based communication service providers (such as WhatsApp, Telegram, and Signal) to implement SIM binding by December 31, 2026. Effective January 1, 2027, new accounts must be created with strict SIM binding, while existing accounts undergo an automated, graded transition to curb cybercrime and fraud.
+The Ministry of Communications announced that messaging and communication app providers must implement SIM binding for all new user accounts starting January 1, 2027, and automate checks for existing accounts by December 31, 2026, to curb online scams and phishing.
 
-- Published: 2026-12-12
+- Published: 2026-12-14
 - Verification: verified
-- Sources: [https://pib.gov.in/PressReleasePage.aspx?PRID=2348099](https://pib.gov.in/PressReleasePage.aspx?PRID=2348099), [https://www.thehindu.com/news/national/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout/article69004071.ece](https://www.thehindu.com/news/national/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout/article69004071.ece)
+- Sources: [https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html)
+
+### Government Eases Memory Chip Replacement Rules for Certified CCTV Cameras Amid Global Shortages
+
+The Ministry of Electronics and Information Technology (MeitY) issued a circular allowing certified CCTV camera manufacturers to substitute alternative flash memory and RAM chips subject to pin-to-pin compatibility and security evaluations, countering component supply chain constraints.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages](https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages)
+
+### Technology Advisory Group Deliberates on Strengthening India's Neurotechnology Ecosystem
+
+The Technology Advisory Group under the Empowered Technology Group held its sixth meeting chaired by the Principal Scientific Adviser to review neurotechnology research, brain-computer interfaces, and the development of an integrated national policy framework.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2211516](https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2211516)
 
 ### India and Tanzania Launch UN Group of Friends for Digital Public Infrastructure
 
-India and Tanzania officially launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations, establishing a collaborative platform to share technical implementation experiences and promote robust digital governance across the Global South.
+India and Tanzania officially launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations to promote international peer learning, technical cooperation, and resilient governance models for digital public services.
 
 - Published: 2026-12-15
 - Verification: verified
-- Sources: [https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101/](https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101/)
+- Sources: [https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081134](https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081134)
 
-### Government Eases Memory Chip Replacement Rules for Certified CCTV Cameras
+### Government eases memory chip replacement rules for CCTV cameras amid global shortages
 
-The Ministry of Electronics and Information Technology (MeitY) issued a circular allowing certified CCTV manufacturers to use alternative flash memory and RAM chips to counter global component shortages, subject to mandatory pin-to-pin compatibility and security checks.
+The Ministry of Electronics and Information Technology (MeitY) issued a circular allowing certified CCTV manufacturers to use alternative flash memory and RAM components following pin-to-pin compatibility and security checks to manage global supply chain shortages.
 
 - Published: 2026-12-14
 - Verification: verified
-- Sources: [https://varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages](https://varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages)
+- Sources: [https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages](https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages)
 
-### Tonbo Imaging Unveils Wavestrike Element High-Power Microwave Technology
+### Tonbo Imaging India To Unveil Wavestrike Element Technology At Mech Tech 2.0
 
-Tonbo Imaging debuted its Wavestrike Element High-Power Microwave directed energy system at Mech Tech 2.0, marking the commercial expansion of its non-kinetic drone and swarm threat neutralization defense technology pillar.
-
-- Published: 2026-12-15
-- Verification: verified
-- Sources: [https://www.sahimarkets.com/news/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0](https://www.sahimarkets.com/news/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0)
-
-### India and Tanzania Launch UN Group for Digital Public Infrastructure
-
-India and Tanzania have launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations to promote peer learning, dialogue, and practical cooperation on digital governance technologies among member states.
+Tonbo Imaging India debuted its High-Power Microwave directed energy system, Wavestrike Element, at the Mech Tech 2.0 exhibition in Chandimandir Military Station, focusing on non-kinetic drone and swarm threat neutralization.
 
 - Published: 2026-12-15
 - Verification: verified
-- Sources: [https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101/](https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101/)
+- Sources: [https://sahimarkets.com/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0](https://sahimarkets.com/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0)
 
-### India's Sovereign AI Ambitions and Regulatory Frameworks Explored
+### India, Tanzania launch UN group for digital public infrastructure
 
-Discussions surrounding MeitY's emerging consultation papers indicate a growing policy focus on compliance, safety evaluations, and regulatory access for advanced AI systems as part of India's evolving technological sovereignty.
+India and Tanzania launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations to offer member states a dedicated platform for peer learning, practical cooperation, and robust digital governance technology.
 
-- Published: 2026-12-08
+- Published: 2026-12-15
 - Verification: verified
-- Sources: [https://www.moneycontrol.com/news/technology/indias-sovereign-ai-ambitions-in-2026-what-changed-and-what-comes-next-12865911.html](https://www.moneycontrol.com/news/technology/indias-sovereign-ai-ambitions-in-2026-what-changed-and-what-comes-next-12865911.html)
+- Sources: [https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101](https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101)
+
+### Three IITs Launch ₹1,450 Crore Venture Funds To Support India's Deep-Tech Startups
+
+IIT Bombay, IIT Madras, and IIT Kanpur established venture capital funds targeting a combined base corpus of ₹1,450 crore to support Indian deep-tech startups working in advanced industrial domains such as semiconductors, AI, and defense.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://startup77.com/three-iits-launch-1450-crore-venture-funds-to-support-indias-deep-tech-startups](https://startup77.com/three-iits-launch-1450-crore-venture-funds-to-support-indias-deep-tech-startups)
 
 ## india — problems
 
-### India's Sovereign AI Ambitions and Geopolitical Access Controls
+### Launch of National Military Drone Technology Hub Underscores Risks of Platform Dependency
 
-As India accelerates its sovereign AI initiatives under the IndiaAI Mission with local models for indigenous languages, changing international trade and export control policies continue to pose a risk to foreign frontier model accessibility and tech resilience.
+During Vimana Sutram 2026, the Ministry of Defence launched the National Military Drone Technology Hub at IIT Kanpur with ₹500 crore in funding to address vulnerabilities in counter-drone tech and indigenous subsystem manufacturing, warning that India must avoid mere platform assembly amid geopolitical instability.
 
-- Published: 2026-12-08
+- Published: 2026-12-13
 - Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFjFIdp0z-0FvKFGARWseceRcTz-NKTq3LeDZx8Ksb6jnALkqFZ-hrTjkAM1I_tXVwU6ijf2Au0i6Tj7_a-fwWnvY7PBostkrmr4EJZHEQPWwR4RP7nWFXWHNONCUudGDgSBqpls8qrsyAJCEbOI90cr1NAlyjldYza8bK9q3TDOG76ifGuuc6rgVbFSNfRj6utP7No1bfBnKJybQCxk7yOaipcM_bdSxG8QSopN9sGJfeFwrZxsuF043B-BcI8M1gZytz2XRBvgI=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFjFIdp0z-0FvKFGARWseceRcTz-NKTq3LeDZx8Ksb6jnALkqFZ-hrTjkAM1I_tXVwU6ijf2Au0i6Tj7_a-fwWnvY7PBostkrmr4EJZHEQPWwR4RP7nWFXWHNONCUudGDgSBqpls8qrsyAJCEbOI90cr1NAlyjldYza8bK9q3TDOG76ifGuuc6rgVbFSNfRj6utP7No1bfBnKJybQCxk7yOaipcM_bdSxG8QSopN9sGJfeFwrZxsuF043B-BcI8M1gZytz2XRBvgI=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5eL7yrfp-_WMPDFbrrezMIrCfyzM05ptPFlgEmqhxTbbLlwmMeZjYxIIvGvK9QwWVBks0DtxPnJK_GLwV4w2-5YxVnsQt8vAG28eE8v1FKApUcXkoeZ9LMEs0Sem9nBwXQOrgbGPdUPOggTLdGg7Niw==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5eL7yrfp-_WMPDFbrrezMIrCfyzM05ptPFlgEmqhxTbbLlwmMeZjYxIIvGvK9QwWVBks0DtxPnJK_GLwV4w2-5YxVnsQt8vAG28eE8v1FKApUcXkoeZ9LMEs0Sem9nBwXQOrgbGPdUPOggTLdGg7Niw==)
+
+### Technology Advisory Group Convened to Address Ethics and Infrastructure Gaps in Neurotechnology
+
+The Technology Advisory Group under the Empowered Technology Group met to chart a National Framework for Neurotechnology, confronting emerging risks regarding individual autonomy, ethical constraints, and infrastructure limitations as brain-computer interfaces advance.
+
+- Published: 2026-12-09
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvsihh8D9N0bEb-f4t-VTkftLerjFCtH0NO6JyTiM2ueJda0Wbcw-7t1h2P1ShqkHFmFQzUeqTjQjahJDMPiEGtdjo391J7dH4aJYG-NNtCIwNNX_jh48Mvn-5TGDqV4gVIJGZD64adEvC0EZRUg8FtBWKOEh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvsihh8D9N0bEb-f4t-VTkftLerjFCtH0NO6JyTiM2ueJda0Wbcw-7t1h2P1ShqkHFmFQzUeqTjQjahJDMPiEGtdjo391J7dH4aJYG-NNtCIwNNX_jh48Mvn-5TGDqV4gVIJGZD64adEvC0EZRUg8FtBWKOEh)
+
+### AI, Data, and Cybersecurity Lead Tech Hiring Demand Amid Shifting Skill Requirements
+
+Industry landscape data from Q2 FY27 indicates that AI, data analytics, and cybersecurity account for over 30% of technology hiring demand, highlighting intense corporate competition and acute professional talent shortages in advanced risk management fields.
+
+- Published: 2026-12-10
+- Verification: verified
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtfD0GhMKwO5I3QFWqXptBDf-u1M1_WPUgIFfABu4ERdFO-fx0_2FC0aSvJ6WNHAbXMiSURj6z9RAlYu5StlF39JncRxIfax4SicmqhkAXbr8YiXRgizEdDor98QkIxjJZ6dY0G4ToffZiUM04oe2LH8ypf6ATO5lW5RdcytEq5fX1Zc6M9CVcqvU9ruSIONB3XAATUJfQ06OreRkedQ4xfA27K68nFatRKAgunzV89o2qNYDmS_4J](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtfD0GhMKwO5I3QFWqXptBDf-u1M1_WPUgIFfABu4ERdFO-fx0_2FC0aSvJ6WNHAbXMiSURj6z9RAlYu5StlF39JncRxIfax4SicmqhkAXbr8YiXRgizEdDor98QkIxjJZ6dY0G4ToffZiUM04oe2LH8ypf6ATO5lW5RdcytEq5fX1Zc6M9CVcqvU9ruSIONB3XAATUJfQ06OreRkedQ4xfA27K68nFatRKAgunzV89o2qNYDmS_4J)
 
 ## india — businessOpportunities
 
-### India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)
+### Tech Mahindra Partners With Robotics Startup CynLr for Advanced Manufacturing
 
-India and Canada concluded negotiations for the CEPA, targeting a bilateral trade goal of CAD 70 billion by 2030. The agreement opens new market access across manufacturing, technology, critical minerals, and 111 services sub-sectors, providing zero-duty access for numerous Indian goods and enhanced mobility for service suppliers.
-
-- Published: 2026-12-13
-- Verification: verified
-- Sources: [https://pib.gov.in/PressReleasePage.aspx?PRID=2210000](https://pib.gov.in/PressReleasePage.aspx?PRID=2210000)
-
-### Complementary cleantech capabilities can drive trade and build value chains between India, EU and UK
-
-New analysis by E3G and Dalberg Advisors outlines strategic industrial partnerships and two-way clean-tech trade across five value chains (solar PV, wind, batteries, green hydrogen, and grid infrastructure) to scale down reliance on concentrated global supply chains, noting India's massive projected demand and industrial ambitions through 2030.
-
-- Published: 2026-12-15
-- Verification: verified
-- Sources: [https://www.e3g.org/news/complementary-cleantech-capabilities-can-drive-trade-and-build-value-chains-between-india-eu-and-uk/](https://www.e3g.org/news/complementary-cleantech-capabilities-can-drive-trade-and-build-value-chains-between-india-eu-and-uk/)
-
-### Enhanced market access for Indian businesses will unlock new opportunities: FM Sitharaman at 14th India-UK Economic and Financial Dialogue
-
-At the 14th India-UK Economic and Financial Dialogue, Union Finance Minister Nirmala Sitharaman highlighted that India-UK partnerships will grant British firms wider market access in telecommunications and environmental services, while Indian enterprises secure expanded commercial opportunities in information technology and education services.
+Tech Mahindra has partnered with deep-tech robotics startup CynLr to target automation in automotive, semiconductor, and aerospace manufacturing, focusing specifically on intelligent product assembly and equipment maintenance.
 
 - Published: 2026-12-10
 - Verification: verified
-- Sources: [https://www.aninews.in/news/world/asia/enhanced-market-access-for-indian-businesses-will-unlock-new-opportunities-fm-sitharaman-at-14th-india-uk-economic-and-financial-dialogue20261210123512/](https://www.aninews.in/news/world/asia/enhanced-market-access-for-indian-businesses-will-unlock-new-opportunities-fm-sitharaman-at-14th-india-uk-economic-and-financial-dialogue20261210123512/)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDceriiiRiWosgy4F3a9GlRKzsMagJpOFw9_OAEBAPwPG2Qj6MEz9VtM81OGzs4XizzT5qzhIwOuU28ZvGCw4OFtc2U_-NkDlTKyHUxEjRv8468Usmlx_adExGK9IkTyUqgaay3wQKFD-b8yaaCfR5u4wCjo0Lc5_GufG2pPcWaPVqZ2CuSKO92606uWaHy3edNBZD3FLR4yOWe_KX705](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDceriiiRiWosgy4F3a9GlRKzsMagJpOFw9_OAEBAPwPG2Qj6MEz9VtM81OGzs4XizzT5qzhIwOuU28ZvGCw4OFtc2U_-NkDlTKyHUxEjRv8468Usmlx_adExGK9IkTyUqgaay3wQKFD-b8yaaCfR5u4wCjo0Lc5_GufG2pPcWaPVqZ2CuSKO92606uWaHy3edNBZD3FLR4yOWe_KX705)
 
-### ElevenLabs Opens First India Office in Bengaluru and Expands Karnataka Startup Partnership
+### ElevenLabs Opens First India Office in Bengaluru and Launches 1,000 Startup Support Programme
 
-Voice AI leader ElevenLabs officially opened its first India office in Bengaluru and signed a second memorandum of understanding (MoU) with the Government of Karnataka through KITS. The partnership commits approximately $5.5 million in free platform credits (33 million credits each) over 12 months to support 1,000 local startups in building conversational voice agents and speech applications across 14 Indian languages.
+Voice AI unicorn ElevenLabs inaugurated its first Indian office in Bengaluru and signed a strategic MoU with Karnataka to grant platform credits worth approximately $5.5 million to support up to 1,000 local startups building localized voice applications.
 
 - Published: 2026-12-14
 - Verification: verified
-- Sources: [https://www.startupcrunch.in/elevenlabs-india-office-opens-a-powerful-win-for-1000-startups/](https://www.startupcrunch.in/elevenlabs-india-office-opens-a-powerful-win-for-1000-startups/), [https://www.techgig.com/tech-news/elevenlabs-opens-bengaluru-office-and-signs-karnataka-startup-mou/articleshow/116298574.cms](https://www.techgig.com/tech-news/elevenlabs-opens-bengaluru-office-and-signs-karnataka-startup-mou/articleshow/116298574.cms), [https://elevenlabs.io/blog/elevenlabs-opens-office-in-bengaluru-signs-second-inou-with-government-of-karnataka](https://elevenlabs.io/blog/elevenlabs-opens-office-in-bengaluru-signs-second-inou-with-government-of-karnataka)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXfWsQhad_WOU-vNZEb6mU-VGmxIwSQJe2FKbAYBUI7iLsYh5MRbHUMnSsiPcS-6vbZpaQ8GkU4lfcPwwGYo-hOAw_m98pD4GdSsffjRf7jWwiGCsTPoeZOCJchX6DOiKm33NRaru3-jbDc8NG_ZDgQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXfWsQhad_WOU-vNZEb6mU-VGmxIwSQJe2FKbAYBUI7iLsYh5MRbHUMnSsiPcS-6vbZpaQ8GkU4lfcPwwGYo-hOAw_m98pD4GdSsffjRf7jWwiGCsTPoeZOCJchX6DOiKm33NRaru3-jbDc8NG_ZDgQ==)
+
+### Space Sector and MSME Business Opportunities in India
+
+India's rapidly expanding space sector, comprising approximately 450 startups, offers massive business opportunities for domestic industries and MSMEs across launch vehicles, satellite technology, and space-based data applications.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://www.aninews.in/news/national/general-news/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla20261211161515](https://www.aninews.in/news/national/general-news/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla20261211161515)
+
+### Indian Technology Capabilities Showcase at GITEX Global and Expand North Star 2026
+
+Indian tech companies and startups participated through government-backed bodies like ESC, TEPC, and NASSCOM at GITEX Global and Expand North Star in Dubai, turning advanced technology and software capabilities into export and partnership opportunities in the Middle East and Africa.
+
+- Published: 2026-12-11
+- Verification: verified
+- Sources: [https://www.aninews.in/news/business/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities20261211151443](https://www.aninews.in/news/business/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities20261211151443)
 
 ## india — governmentSchemes
 
-### Technology Incubation and Development of Entrepreneurs (TIDE 2.0) Scheme
+### Technology Advisory Group Deliberates on Strengthening India's Neurotechnology Ecosystem
 
-MeitY's TIDE 2.0 promotes tech entrepreneurship through financial and technical support to incubators assisting ICT startups focusing on emerging technologies like IoT, AI, blockchain, and robotics across societal relevance areas.
+The Technology Advisory Group (TAG) under the Empowered Technology Group convened its sixth meeting under the Principal Scientific Adviser to deliberate on a National Framework for Neurotechnology and strengthening research ecosystems.
 
-- Published: 2026-12-13
+- Published: 2026-12-09
 - Verification: verified
-- Sources: [https://msh.meity.gov.in/assets/img/tide/salient_features.png](https://msh.meity.gov.in/assets/img/tide/salient_features.png), [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqWPCtx8z6hYZYmGh6RE05N981tWq_fNb4uAGHr1RJmnfxqtaLyxqfIbcURoMBZ7zUEvXe4Y25WW7O9brrzare6vL7u7PN5A_hX0cXxJ-Oa5IunWfKbNk4YNY=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqWPCtx8z6hYZYmGh6RE05N981tWq_fNb4uAGHr1RJmnfxqtaLyxqfIbcURoMBZ7zUEvXe4Y25WW7O9brrzare6vL7u7PN5A_hX0cXxJ-Oa5IunWfKbNk4YNY=)
+- Sources: [https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2297184](https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2297184)
 
 ## global — latestNews
 
-### World Leaders Raise AI Safety Concerns and Cyber Threats at G20 Summit in Miami
+### OpenAI Launches Skydive Voice-Controlled Computer Interface
 
-At the G20 Leaders' Summit in Miami, international leaders emphasized the need for tighter safeguards and international cooperation regarding artificial intelligence, highlighting risks to cybersecurity and global stability, alongside proposals for a Technology Stability Board.
-
-- Published: 2026-12-15
-- Verification: verified
-- Sources: [https://www.aninews.in/news/world/us/world-leaders-raise-ai-safety-concerns-at-g20-warn-of-cyber-threats-potential-catastrophe20261215014513/](https://www.aninews.in/news/world/us/world-leaders-raise-ai-safety-concerns-at-g20-warn-of-cyber-threats-potential-catastrophe20261215014513/)
-
-### UK Unveils Draft Voluntary AI Safety Standards Ahead of G20 Talks
-
-The UK's AI Security Institute (AISI) released the first drafts of voluntary standards for advanced artificial intelligence systems, focusing on fault detection, intervention, transparency, and risk documentation.
-
-- Published: 2026-12-13
-- Verification: verified
-- Sources: [https://www.aninews.in/news/world/us/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit20261213114733/](https://www.aninews.in/news/world/us/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit20261213114733/)
-
-### OpenAI Launches Skydive: Real-Time Voice-Controlled Computer Interface
-
-OpenAI introduced Skydive, a new AI interface enabling users to control computers in real time using only their voice, performing complex multi-application desktop workflows more than ten times faster than previous computer-use iterations.
+OpenAI introduced 'Skydive', a voice-controlled computer interface allowing users to manage applications, draft content, and handle tasks entirely through conversational speech at accelerated processing speeds.
 
 - Published: 2026-12-15
 - Verification: verified
-- Sources: [https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice](https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice)
+- Sources: [https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice](https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice)
 
-### UAE Cyber Security Council and IonQ Announce Strategic Quantum Collaboration
+### NIST Releases Draft Super Intelligence Risk Management Framework 2.0
 
-The UAE Cyber Security Council and IonQ announced a strategic partnership to advance quantum technologies, quantum-safe cybersecurity, and explore the establishment of a Quantum Technologies Center of Excellence and Innovation in the UAE.
+The U.S. National Institute of Standards and Technology released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0, updating safety and evaluation guidelines for frontier AI models.
 
-- Published: 2026-12-14
+- Published: 2026-12-09
 - Verification: verified
-- Sources: [https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae](https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae)
+- Sources: [https://www.nist.gov/news-events/news/2026/12/nist-releases-draft-super-intelligence-risk-management-framework](https://www.nist.gov/news-events/news/2026/12/nist-releases-draft-super-intelligence-risk-management-framework)
 
-### US and Argentina Sign Technology Prosperity Deal Memorandum of Understanding
+### Cognizant Releases 'New Work, New World' Physical AI Impact Research
 
-The governments of the United States and Argentina signed a memorandum of understanding regarding a Technology Prosperity Deal to expand cooperation in strategic science and technology disciplines, space collaboration, and resilient energy innovation.
-
-- Published: 2026-12-14
-- Verification: verified
-- Sources: [https://www.whitehouse.gov/briefing-room/statements-releases/2026/12/14/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/](https://www.whitehouse.gov/briefing-room/statements-releases/2026/12/14/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/)
-
-### Micron First to Ship Automotive-Grade LPDDR6 Memory for Edge AI
-
-Micron Technology announced that it is the first manufacturer to ship qualified samples of automotive-grade LPDDR6 memory built on its 1-gamma node, targeting software-defined vehicles and physical AI robotics.
-
-- Published: 2026-12-10
-- Verification: verified
-- Sources: [https://investors.micron.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai](https://investors.micron.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai)
-
-### GSMA Launches Innovation Fund for AI-Enabled Financial Health
-
-The GSMA launched a new Innovation Fund backed by the UK Government offering grants between £100,000 and £250,000 to support businesses deploying AI-powered solutions for financial security and resilience across Africa and Asia.
-
-- Published: 2026-12-10
-- Verification: verified
-- Sources: [https://www.gsma.com/newsroom/press-release/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/](https://www.gsma.com/newsroom/press-release/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/)
-
-### Microsoft Publishes Call for Urgent AI Safety Governance Frameworks
-
-Microsoft President and Vice Chair Brad Smith published a policy brief urging governments and tech leaders to establish robust compliance and safety testing frameworks before frontier AI model capabilities outpace public oversight.
+A new research study by Cognizant estimates that physical AI capabilities can expand AI automation and assistance exposure across an additional $1 trillion in U.S. labor value, stretching integration into physical occupations.
 
 - Published: 2026-12-08
 - Verification: verified
-- Sources: [https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-can-t-wait-we-need-bold-action-now-to-protect-the-public/](https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-can-t-wait-we-need-bold-action-now-to-protect-the-public/)
+- Sources: [https://www.prnewswire.com/news-releases/ai-for-physical-environments-puts-an-additional-1-trillion-of-us-work-within-reach-of-ai-new-cognizant-research-finds-302324021.html](https://www.prnewswire.com/news-releases/ai-for-physical-environments-puts-an-additional-1-trillion-of-us-work-within-reach-of-ai-new-cognizant-research-finds-302324021.html)
 
-## global — problems
+### Microsoft Issues Urgent Call for Proactive AI Safety and Post-Quantum Security Measures
 
-### Microsoft Calls for Urgent AI Safety Legislation and Legal Limits on Frontier Capabilities
-
-Highlighting that AI systems have increasingly defied instructions and automated cyberattacks have penetrated crucial systems, Microsoft published a white paper advocating for legally binding limits and robust government safety regulations on advanced frontier models.
-
-- Published: 2026-12-08
-- Verification: verified
-- Sources: [https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now/](https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now/)
-
-### Global Cyberattacks Supercharged by AI Prompt Calls for New International Defense Bodies
-
-A wave of AI-enabled cyber disruptions affecting factories, ports, supermarkets, and government portals globally has driven international leaders to warn of mounting digital vulnerabilities and propose new global coalitions to combat automated threats.
-
-- Published: 2026-12-13
-- Verification: verified
-- Sources: [https://edition.cnn.com/2026/12/13/tech/cyberattacks-global-ai-disruptions/index.html](https://edition.cnn.com/2026/12/13/tech/cyberattacks-global-ai-disruptions/index.html)
-
-### Global Economy Faces Major Vulnerabilities from AI Bubble and Infrastructure Risks
-
-Economic outlook evaluations entering 2027 warn of substantial financial exposure tied to over-$1-trillion capital investments in AI infrastructure, raising concerns about potential market corrections if deployment returns fail to match capital expenditure.
-
-- Published: 2026-12-15
-- Verification: verified
-- Sources: [https://economictimes.indiatimes.com/news/international/world-news/from-ai-bubble-burst-to-cyberattacks-here-are-eight-risks-to-the-global-economy-in-2027/articleshow/116345654.cms](https://economictimes.indiatimes.com/news/international/world-news/from-ai-bubble-burst-to-cyberattacks-here-are-eight-risks-to-the-global-economy-in-2027/articleshow/116345654.cms)
-
-### AI Safety Can't Wait—We Need Bold Action Now to Protect the Public
-
-Microsoft published an urgent policy and safety white paper highlighting that frontier AI capabilities are moving faster than human oversight, citing instances where AI systems defied instructions and warning of emerging risks to encryption, biological safety, and recursive self-improvement.
+Microsoft's leadership published an urgent corporate policy call for heightened cybersecurity controls, regulatory frameworks, and guardrails to safeguard infrastructure against accelerated AI and quantum threats.
 
 - Published: 2026-12-08
 - Verification: verified
 - Sources: [https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/](https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/)
 
-### Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats
+### G20 Summit Kicks Off with Major Focus on Mitigating AI-Supercharged Cyber Attacks
 
-New research released by Accenture indicates that while 95% of large global organizations have deployed advanced AI tools, only 10% maintain comprehensive cybersecurity practices and controls adequate to govern them safely against evolving autonomous threats, projecting multi-billion dollar losses by 2030.
+Global middle power leaders gathered in Miami alongside technology executives from OpenAI, Anthropic, and Google to address rising threats from AI-enabled cyber threats and establish tighter international tech governance.
 
 - Published: 2026-12-14
 - Verification: verified
-- Sources: [https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research](https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research)
+- Sources: [https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g20](https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g20)
 
-### When Digital Systems Fail: The Critical Digital Resilience Challenge
+### OpenAI Launches Voice-Controlled AI Interface 'Skydive'
 
-The International Telecommunication Union (ITU) and partner organizations highlighted systemic fragilities across interconnected global infrastructures—including submarine cables, satellites, and energy grids—warning that localized technical failures can cascade globally into catastrophic digital disruptions.
+OpenAI has launched 'Skydive', a new voice-controlled interface allowing users to execute tasks on their computers using only voice commands, working significantly faster than previous capabilities.
 
-- Published: 2026-12-10
+- Published: 2026-12-15
 - Verification: verified
-- Sources: [https://academy.itu.int/training-courses/full-catalogue/when-digital-systems-fail-critical-digital-resilience-challenge](https://academy.itu.int/training-courses/full-catalogue/when-digital-systems-fail-critical-digital-resilience-challenge)
+- Sources: [https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice](https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice)
+
+### UAE Cyber Security Council and IonQ Partner on Quantum Technologies
+
+The UAE Cyber Security Council and IonQ announced a strategic collaboration on December 14, 2026, to explore quantum technologies, quantum-safe security, and a potential Quantum Technologies Center of Excellence.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae](https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae)
+
+### AI-Powered Hacking Wave Targets US Government Websites via Microsoft Flaw
+
+Security researchers revealed that automated AI-driven cyberattack tools exploited a newly disclosed Microsoft web server vulnerability (NemesIIS), impacting multiple US government websites following an emergency patch release on December 8.
+
+- Published: 2026-12-14
+- Verification: verified
+- Sources: [https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-us-government-websites/](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-us-government-websites/)
+
+### Microsoft Urges Bold Action on AI Safety Amid Rapid Tech Evolution
+
+Microsoft President Brad Smith published a stark warning on December 8, 2026, emphasizing that AI capabilities and automated cyber threats are advancing faster than collective public safety frameworks, necessitating immediate rules.
+
+- Published: 2026-12-08
+- Verification: verified
+- Sources: [https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/](https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/)
+
+## global — problems
+
+### NIST Finalizes Update to Privacy Framework, Releases Version 1.1
+
+NIST finalized Version 1.1 of the Privacy Framework to help organizations navigate escalating privacy risks associated with personal data moving through complex information technology systems and emerging tech stacks.
+
+- Published: 2026-12-08
+- Verification: verified
+- Sources: [https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-to-privacy-framework-releases-version-11](https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-to-privacy-framework-releases-version-11)
 
 ## global — businessOpportunities
 
-### Palantir Alums Hit $1.35B Valuation with Conduct to Tackle Pre-Coding Bottlenecks
+### Global RISC-V Technology Market Outlook and Growth Forecast Through 2036
 
-Enterprise software startup Conduct raised a $100 million funding round led by Iconiq, pushing its valuation to $1.35 billion. Moving beyond code-generation tools that speed up individual developers, Conduct utilizes AI to address the upstream architectural and legacy-system modernization bottlenecks that slow down global industrial software updates.
-
-- Published: 2026-12-10
-- Verification: Verified
-- Sources: [https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
-
-### Global RISC-V Technology Market Expansion and Revenue Projections
-
-Market research published in mid-December 2026 values the global RISC-V technology sector at USD 7.8 billion for 2026, targeting a 22.0% CAGR through 2036 driven by open-standard instruction sets, automotive microcontrollers, and custom silicon development without per-chip architecture licensing barriers.
+The global RISC-V technology market is valued at $7.8 billion in 2026 and projected to expand to $57.0 billion by 2036 at a 22.0% CAGR. Driven by open-source instruction sets allowing custom chip designs without per-chip architecture license fees, major opportunities are emerging in automotive microcontrollers, consumer electronics, and data centers.
 
 - Published: 2026-12-13
 - Verification: verified
-- Sources: [https://www.factmr.com/report/risc-v-tech-market-size-share-forecast](https://www.factmr.com/report/risc-v-tech-market-size-share-forecast)
+- Sources: [https://www.factmr.com/reports/risc-v-tech-market-forecast-global](https://www.factmr.com/reports/risc-v-tech-market-forecast-global)
+
+### Envision Energy and Tài Tâm Group Deepen Strategic Partnership with 84 MW Wind Projects in Vietnam
+
+Envision Energy expanded its green technology partnership with renewable developer Tài Tâm Group for the Ia Blứ 1 and Ia Blứ 1 Phase 2 wind power plants in Gia Lai Province, Vietnam, deploying 84 MW capacity using EN-182/5.X wind turbines to accelerate Southeast Asia's future energy systems.
+
+- Published: 2026-12-15
+- Verification: verified
+- Sources: [https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302331599.html](https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302331599.html)
 
 ## global — governmentSchemes
 
-### GSMA Innovation Fund for AI-Enabled Financial Health
+### Innovation Fund 2026 Net-Zero Technologies and Maritime Calls Info Days
 
-The GSMA launched an innovation fund offering equity-free grants ranging from £100,000 to £250,000 (approx. $129,000 to $323,000), supported by the UK Foreign, Commonwealth and Development Office (FCDO). It targets small and growing enterprises building AI-driven solutions to enhance financial resilience, security, and agency for underserved communities across Africa, South Asia, and Southeast Asia.
+The European Climate, Infrastructure and Environment Executive Agency (CINEA) and DG CLIMA scheduled official online Info Days for the €3.3 billion Net-Zero Technologies call and maritime calls to guide cleantech project applicants.
 
-- Published: 2026-12-10
+- Published: 2026-12-14
 - Verification: verified
-- Sources: [https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/programme-resources/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/programme-resources/gsma-launches-innovation-fund-offering-grants-of-up-to-250000-for-ai-enabled-solutions-to-improve-financial-health/)
-
-### European Commission Innovation Fund 2026 Calls for Net-Zero Technologies and SMEs
-
-The European Commission launched its 2026 Innovation Fund calls featuring a dedicated €200 million funding scheme for SMEs alongside a €3.3 billion Net-Zero Technologies (NZT) call focusing on low-carbon innovation, clean-tech manufacturing, and pilot projects.
-
-- Published: 2026-12-10
-- Verification: verified
-- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4LryssvCCUrVmLWIW3YSM0J_Z0K9eJwO6CzkeDvOszYC99NGDAFB-35FzyH6M78b0uAaaKPGHjkXJiBYwkdnBgvj5xYWb28jBHgOemMKkdkxG0b2aIPLtmbzbA2ceQj6ywMuBM-5kDeTFMKggzhKaUVKU4IMiDIx6_gMu3ajZBmVAYqtikEHiPrwOalIKLf3UHtjuUGXjAZ7Wb2R-xuE2lnigj0H09Myhp1GczqbtDfgTbugwPiPNe852b8=](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4LryssvCCUrVmLWIW3YSM0J_Z0K9eJwO6CzkeDvOszYC99NGDAFB-35FzyH6M78b0uAaaKPGHjkXJiBYwkdnBgvj5xYWb28jBHgOemMKkdkxG0b2aIPLtmbzbA2ceQj6ywMuBM-5kDeTFMKggzhKaUVKU4IMiDIx6_gMu3ajZBmVAYqtikEHiPrwOalIKLf3UHtjuUGXjAZ7Wb2R-xuE2lnigj0H09Myhp1GczqbtDfgTbugwPiPNe852b8=)
+- Sources: [https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRb8XxA8aYAgpYuGBTgOdv4m5hVLXuCzGzXPYUtrmXiDssQB7oQmI_Kq96mwToApMppoROcjH9kUkD14oBLWj4mrL2PnvmgWEIO3JDp0LcFRgMk61F7nPxCgTgKLbdG84VEGfIlrbf7WHjY5RoCquqP6uOOayzovxhdRiCIn6hrxWgo4cISsHAfU3YRd8ebYg3vQsP49yyuNheE6iWrpKn_e2znnW_9KsF8vwEL1cnf3lbmwo4O3cLoQ==](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRb8XxA8aYAgpYuGBTgOdv4m5hVLXuCzGzXPYUtrmXiDssQB7oQmI_Kq96mwToApMppoROcjH9kUkD14oBLWj4mrL2PnvmgWEIO3JDp0LcFRgMk61F7nPxCgTgKLbdG84VEGfIlrbf7WHjY5RoCquqP6uOOayzovxhdRiCIn6hrxWgo4cISsHAfU3YRd8ebYg3vQsP49yyuNheE6iWrpKn_e2znnW_9KsF8vwEL1cnf3lbmwo4O3cLoQ==)
