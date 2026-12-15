@@ -1,2 +1,2 @@
-# woof.blindmonk.in
-this is where all the woof updates are posted.
+# Jobhunter.blindmonk.in
+Jobhunter.blindmonk.in where all the latest job is posted.
