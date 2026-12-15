@@ -17,243 +17,441 @@
   <meta name="twitter:title" content="Project Woof — Startup News">
   <meta name="twitter:description" content="Latest startup news, problems, opportunities, and government schemes for India and globally.">
   
+  
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Woof — Startup News","description":"Latest startup news, problems, opportunities, and government schemes for India and globally.","url":"https://woof.blindmonk.in/startup/"}</script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL747X5V"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7129718359200150" crossorigin="anonymous"></script>
   <style>
-    :root{--bg:#f5f5f7;--surface:#fff;--text:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--border:#d2d2d7}
-    [data-theme=dark]{--bg:#000;--surface:#1c1c1e;--text:#f5f5f7;--muted:#a1a1a6;--accent:#0a84ff;--border:#38383a}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55}
-    a{color:var(--accent)}header{position:sticky;top:0;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-    nav{max-width:1180px;margin:auto;padding:12px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-    nav strong{margin-right:auto;font-size:1.1rem}.container{max-width:1180px;margin:auto;padding:28px 20px 60px}.hero,.card,.ad{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px;margin:18px 0}
-    .hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;border-radius:999px;background:var(--accent);color:#fff;padding:3px 9px;font-size:.75rem;margin-right:6px}
-    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase}
-    .sources{padding-left:20px}.resolution{border-left:4px solid #ff453a;padding-left:18px}
-    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted)}@media(max-width:600px){.container{padding:18px 12px}.hero,.card,.ad{padding:18px}}
+    :root{--bg:#f4f3ef;--surface:#fff;--text:#171717;--muted:#666;--accent:#b91c1c;--border:#dedbd4;--ink:#111}
+    [data-theme=dark]{--bg:#101010;--surface:#181818;--text:#f5f5f5;--muted:#aaa;--accent:#ff4d4d;--border:#333}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+    .page-shell{opacity:0;transform:translateY(12px)}.page-ready .page-shell{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+    .woof-loader{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;background:#111;color:#fff;transition:opacity .45s ease,visibility .45s ease}
+    .woof-loader.loader-finished{opacity:0;visibility:hidden}.loader-mark{position:relative;width:92px;height:92px;display:grid;place-items:center}
+    .loader-letter{font-family:Arial,sans-serif;font-size:2.7rem;font-weight:900;letter-spacing:-.08em;animation:loader-pulse 1.2s ease-in-out infinite}
+    .loader-ring{position:absolute;inset:0;border:2px solid rgba(255,255,255,.18);border-top-color:#ff4d4d;border-radius:50%;animation:loader-spin 1s linear infinite}
+    .woof-loader p{margin:18px 0 2px;font-family:Arial,sans-serif;font-size:1.15rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .loader-caption{color:#aaa;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+    @keyframes loader-spin{to{transform:rotate(360deg)}}@keyframes loader-pulse{50%{transform:scale(.88);opacity:.72}}
+    a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}.news-header{background:var(--surface);border-bottom:1px solid var(--border)}
+    .news-header nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-family:Arial,sans-serif}
+    .news-header nav strong{margin-right:auto;font-family:Georgia,serif;font-size:1.8rem;letter-spacing:-.04em}.news-header a{font-size:.82rem;font-weight:700;text-transform:uppercase;transition:color .25s ease,transform .25s ease}
+    .news-header a:hover{color:var(--accent);transform:translateY(-2px)}
+    .container{max-width:1180px;margin:auto;padding:26px 20px 60px}.news-masthead{border-bottom:4px solid var(--ink);padding-bottom:18px;margin-bottom:22px}
+    .news-masthead h1{font-size:clamp(2.4rem,6vw,5rem);line-height:.95;margin:.15em 0;letter-spacing:-.055em}.kicker{font-family:Arial,sans-serif;color:var(--accent);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+    .hero,.card,.ad{background:var(--surface);border:1px solid var(--border);padding:22px;margin:18px 0}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}
+    .muted{color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}.grid,.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;color:var(--accent);font-family:Arial,sans-serif;font-size:.69rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-right:8px}
+    .news-card{background:var(--surface);border-top:3px solid var(--ink);padding:16px 0 20px;transition:transform .35s ease,box-shadow .35s ease}.news-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.09)}.news-card h3{font-size:1.35rem;line-height:1.2;margin:.7em 0}.news-card p{margin:.5em 0}
+    .article-image{margin:0;overflow:hidden;background:#e5e1d8}.article-image img{display:block;width:100%;height:220px;object-fit:cover;transition:transform .7s ease}.article-image:hover img{transform:scale(1.035)}.article-image.lead-image img{height:440px}.article-image.side-image img{height:180px}.article-image.article-lead-image img{height:470px}
+    .article-image figcaption{padding:8px 10px;color:var(--muted);font-family:Arial,sans-serif;font-size:.72rem}.image-placeholder{display:none;min-height:220px;place-items:center;padding:30px;text-align:center;color:var(--muted);font-family:Arial,sans-serif}
+    .article-image.image-failed .image-placeholder{display:grid}.article-image.image-failed img{display:none}.article-image:not(:has(img)) .image-placeholder{display:grid}
+    .lead-story{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.8fr);background:var(--surface);border-top:5px solid var(--accent);margin:22px 0;animation:reveal-up .65s ease both}.lead-story .story-copy{padding:24px}.lead-story h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.03;margin:.35em 0}.side-story{display:grid;grid-template-columns:180px 1fr;background:var(--surface);border-top:2px solid var(--border);padding:16px 0}
+    .topic-update-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}.topic-update-card{background:var(--surface);border-top:4px solid var(--ink);padding:22px;animation:reveal-up .65s ease both}.topic-update-card:nth-child(2){animation-delay:.08s}.topic-update-card:nth-child(3){animation-delay:.16s}.topic-update-card h2{font-size:1.65rem;line-height:1.15;margin:.35em 0}.update-list{padding-left:20px}.update-list li{margin:10px 0;padding-left:4px}
+    .article-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);background:var(--surface);border-top:5px solid var(--accent);margin-bottom:22px;animation:reveal-up .65s ease both}.article-heading{padding:28px}.article-heading h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1;margin:.35em 0}.article-heading p{font-size:1.12rem}
+    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-family:Arial,sans-serif;font-size:.7rem;text-transform:uppercase}
+    .sources{padding-left:20px}.resolution{border-left:4px solid var(--accent);padding-left:18px}.ai-summary{border-left:4px solid var(--ink)}
+    .blindmonk-help{border-left:4px solid #0f766e}.blindmonk-help ul{padding-left:20px}.blindmonk-help li{margin:8px 0}
+    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}
+    @keyframes reveal-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-shell,.lead-story,.topic-update-card,.article-hero{transition:none!important;animation:none!important}.woof-loader{display:none}.news-card,.article-image img,.news-header a{transition:none!important}}
+    @media(max-width:760px){.lead-story,.article-hero{grid-template-columns:1fr}.article-image.lead-image img,.article-image.article-lead-image img{height:300px}.article-heading{padding:20px}.side-story{grid-template-columns:130px 1fr}.news-header nav strong{width:100%}.container{padding:18px 12px}.topic-update-grid{grid-template-columns:1fr}}
   </style>
 </head><body>
-<header><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container"><section class="hero"><h1>Project Woof — Startup News</h1><p>Updated 2026-12-15T04:19:11.724Z. India and global searches are kept separate.</p></section>
-<section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
+<div id="woof-loader" class="woof-loader" role="status" aria-live="polite" aria-label="Loading Project Woof">
+    <div class="loader-mark" aria-hidden="true">
+      <span class="loader-letter">W</span>
+      <span class="loader-ring"></span>
+    </div>
+    <p>Project Woof</p>
+    <span class="loader-caption">Gathering today’s intelligence</span>
+  </div>
+<div class="page-shell">
+<header class="news-header"><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container">
+  <section class="news-masthead"><p class="kicker">startup desk</p><h1>Project Woof — Startup News</h1><p>Updated 2026-12-15T05:30:57.660Z. India and global searches are kept separate.</p></section>
+  <section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
     <h2>AI-readable summary</h2>
     <p>Latest startup news, problems, opportunities, and government schemes for India and globally.</p>
-  </section><aside class="ad" aria-label="Top display ad">
+  </section>
+  <aside class="ad" aria-label="Top display ad">
     <span>Sponsored</span>
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7129718359200150"
       data-ad-slot="9431588609" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside><section class="card"><h2>india · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/india-chamber-inaugurates-ai-powered-nutrition-centre-at-aiims-unveils-neuro-nut.html">India Chamber Inaugurates AI-Powered Nutrition Centre At AIIMS, Unveils Neuro-Nutrition Startup</a></h3>
-    <p>The India Chamber inaugurated the ONE Nutrition Intelligence Centre (ONIC) at AIIMS New Delhi as an AI-driven hub for preventive healthcare and startup acceleration, unveiling neuro-nutrition startup CuraVitalis AI.</p>
+  </aside>
+  <article class="lead-story">
+    <figure class="article-image lead-image">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://entrepreneur.indiatimes.com/news/mains-hive-raises-1-2-mn-bridge-funding-to-take-bionic-hands-global/123456" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <div class="story-copy">
+      <span class="tag">startup</span><span class="tag">india</span>
+      <h2><a href="/startup/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global.html">Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global</a></h2>
+      <p>Hyderabad-based deeptech startup Makers Hive secured $1.2 million in bridge funding ahead of its Series A round to fuel its international expansion across Europe, the GCC, and Africa.</p>
+      <p class="muted">2026-12-15 · verified</p>
+    </div>
+  </article>
+  <section class="card"><h2>india · latestNews</h2>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://entrepreneur.indiatimes.com/news/mains-hive-raises-1-2-mn-bridge-funding-to-take-bionic-hands-global/123456" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global.html">Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global</a></h3>
+    <p>Hyderabad-based deeptech startup Makers Hive secured $1.2 million in bridge funding ahead of its Series A round to fuel its international expansion across Europe, the GCC, and Africa.</p>
     <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETQ6glLU7y0UiKRwTTVs21q8Oagv53id6UErhWKzwBhtI2o03Fq7DEaKnGcP7e3CJNd-auw-eeuTgpfxT72EGXtBr8bwTvSke5QSEA8O3Gzbj_2VHya1TVsdNrq_XudI83sxcQrAms16qjeHY0JicDLaK-tJWi-TwLbM2drTzljQBl_28_R68f8yqI-q6wYPprZpGLZEk6e2FPf5WR0hxRVMKZVtgvp5NeCWBQtQr0AcYkZUFNNN_kYM7pEn22BI50HjCN_04BzTo=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETQ6glLU7y0UiKRwTTVs21q8Oagv53id6UErhWKzwBhtI2o03Fq7DEaKnGcP7e3CJNd-auw-eeuTgpfxT72EGXtBr8bwTvSke5QSEA8O3Gzbj_2VHya1TVsdNrq_XudI83sxcQrAms16qjeHY0JicDLaK-tJWi-TwLbM2drTzljQBl_28_R68f8yqI-q6wYPprZpGLZEk6e2FPf5WR0hxRVMKZVtgvp5NeCWBQtQr0AcYkZUFNNN_kYM7pEn22BI50HjCN_04BzTo=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/sbi-pension-funds-looks-to-aifs-to-tap-india-s-emerging-businesses.html">SBI Pension Funds looks to AIFs to tap India&#39;s emerging businesses</a></h3>
-    <p>SBI Pension Funds has begun exploring alternative investment funds (AIFs) to channel long-term capital into India&#39;s emerging businesses, deeptech, and AI sectors.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEPx3rQcBBdh6djaavvzMqzUKVf44F22Y7nJWD2_FhTcdqBYsE7Q4n0yuVuow2O_s1aHrt0cGd6JCzc_28QBO3aBQ9Eofsf07uj2U_JjO4qh-XLAdjFtBX5djvM-fKWLqCMBUmhfZhjA5Ai_vtphaRqAekEbmy9XzM7bBOHPjTNLmaQTDgJiAehW67dhvVD4IkeJSrH6l6EE3wbnpt4VBd13FIRmrAM0xcjVFZGjqmeCbzLoNay1kp5vhbSFMxgjQtkh0=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEPx3rQcBBdh6djaavvzMqzUKVf44F22Y7nJWD2_FhTcdqBYsE7Q4n0yuVuow2O_s1aHrt0cGd6JCzc_28QBO3aBQ9Eofsf07uj2U_JjO4qh-XLAdjFtBX5djvM-fKWLqCMBUmhfZhjA5Ai_vtphaRqAekEbmy9XzM7bBOHPjTNLmaQTDgJiAehW67dhvVD4IkeJSrH6l6EE3wbnpt4VBd13FIRmrAM0xcjVFZGjqmeCbzLoNay1kp5vhbSFMxgjQtkh0=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/11-punjab-startups-get-rs-55-lakh-seed-funding.html">11 Punjab startups get Rs 55 lakh seed funding</a></h3>
-    <p>Eleven startups from Punjab received seed funding totaling Rs 55 lakh at the IMPunjab Demo Day and Startup Awards 2026 organised by Innovation Mission Punjab and Startup Punjab.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExmiFVJbmfLMNWbzAFNfVfYWVm03CGjz45weQhgyGh02-MwRjFlaHwLfPUXPSH06WeNfNJmKxZLHd92kOG-WfUrBBZ8zdEp32YaKsYF_74thYDFB82qVvVlm3k4AUcKEO-vxDzyJ4QAn6ntb2y2jxp5OVeOcbDDkHUpgWwSZlwwzhry7mNpR0yC8I1oQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExmiFVJbmfLMNWbzAFNfVfYWVm03CGjz45weQhgyGh02-MwRjFlaHwLfPUXPSH06WeNfNJmKxZLHd92kOG-WfUrBBZ8zdEp32YaKsYF_74thYDFB82qVvVlm3k4AUcKEO-vxDzyJ4QAn6ntb2y2jxp5OVeOcbDDkHUpgWwSZlwwzhry7mNpR0yC8I1oQ==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/india-s-450-space-startups-present-significant-opportunities-for-industry-msmes-.html">India&#39;s 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukla</a></h3>
-    <p>ISRO astronaut Shubhanshu Shukla highlighted that India&#39;s growing ecosystem of roughly 450 space startups creates major business opportunities across launch vehicles and satellite technology.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH582DxjC3iRinzk0WefGOCLCpnIn4ElfFScBAy9VzdPw-xil1zSwa_uQytFF--tmz6DCsAIvQURvlnE3jEhl400rWN1HJUV2js8K11qqtBpVWYPPbeSAAvrITrpmOOXUNRdbEN-DTyV2t4c24T_5AXnqsaGnl2Ta2r3Xo07qXio2On2bCIKpYFQr4dcDaU_k3Pmd3UoD8bQFHkwcRaLWf0zDe33EsM6w0wpzA9NCTbNTRvaJKBBQhmpV0NGtrMe-J4Yc3Be2q91PXR6lkOgkC41VWeew==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH582DxjC3iRinzk0WefGOCLCpnIn4ElfFScBAy9VzdPw-xil1zSwa_uQytFF--tmz6DCsAIvQURvlnE3jEhl400rWN1HJUV2js8K11qqtBpVWYPPbeSAAvrITrpmOOXUNRdbEN-DTyV2t4c24T_5AXnqsaGnl2Ta2r3Xo07qXio2On2bCIKpYFQr4dcDaU_k3Pmd3UoD8bQFHkwcRaLWf0zDe33EsM6w0wpzA9NCTbNTRvaJKBBQhmpV0NGtrMe-J4Yc3Be2q91PXR6lkOgkC41VWeew==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/ai-s-funding-boom-is-hiding-a-growing-investor-divide.html">AI&#39;s funding boom is hiding a growing investor divide</a></h3>
-    <p>Industry analysis highlights that Indian AI startups drew significant capital in 2026, with major investments concentrated in large rounds for infrastructure and application players.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_J6mjRJ6z7dDNchc9CeqL_JuagiS5INVPwK2xed90HadRmIj8iotoJvtj_nxjeALsTebS0wOC31HE2qHanUR0N_0aFE56ri0ft6Eq-RROmppD0QkDxVYzeVmrvoj5L39-if7ZueXD1cSTFVRyqETlZ-WDwxwW1EQ2BmWJHb37QScj-aWIBPUkSWtEBRFvbsrhvlivOIGwYm_WwrszrZz7eeyQk-C0Inw-8aa3NY3TUk5WZ4to7Q==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_J6mjRJ6z7dDNchc9CeqL_JuagiS5INVPwK2xed90HadRmIj8iotoJvtj_nxjeALsTebS0wOC31HE2qHanUR0N_0aFE56ri0ft6Eq-RROmppD0QkDxVYzeVmrvoj5L39-if7ZueXD1cSTFVRyqETlZ-WDwxwW1EQ2BmWJHb37QScj-aWIBPUkSWtEBRFvbsrhvlivOIGwYm_WwrszrZz7eeyQk-C0Inw-8aa3NY3TUk5WZ4to7Q==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/india-chamber-inaugurates-ai-powered-nutrition-centre-at-aiims-unveils-neuro-nut.html">India Chamber Inaugurates AI-Powered Nutrition Centre At AIIMS, Unveils Neuro-Nutrition Startup</a></h3>
-    <p>The India Chamber inaugurated the ONE Nutrition Intelligence Centre (ONIC) at AIIMS New Delhi as an AI-driven hub for preventive healthcare, unveiling CuraVitalis AI as its first neuro-nutrition startup.</p>
+    <ul class="sources"><li><a href="https://entrepreneur.indiatimes.com/news/mains-hive-raises-1-2-mn-bridge-funding-to-take-bionic-hands-global/123456" target="_blank" rel="noopener noreferrer">https://entrepreneur.indiatimes.com/news/mains-hive-raises-1-2-mn-bridge-funding-to-take-bionic-hands-global/123456</a></li><li><a href="https://www.makerhive.com/" target="_blank" rel="noopener noreferrer">https://www.makerhive.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/photo/136724909.cms?mod=20730252" alt="SBI Pension Funds looks to AIFs to tap India&#39;s emerging businesses"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">SBI Pension Funds looks to AIFs to tap India&#39;s emerging businesses</div>
+    <figcaption>Institutional capital deployment discussion in the Indian startup landscape — <a href="https://economictimes.indiatimes.com/tech/startups/epfo-insurance-money-for-startups-new-report-proposes-unlocking-domestic-institutional-capital/articleshow/136724909.cms" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/epfo-insurance-money-for-startups-new-report-proposes-unlocking-domestic-institu.html">EPFO, insurance money for startups? New report proposes unlocking domestic institutional capital</a></h3>
+    <p>A new industry report by Change Engine proposes anchoring a startup fund-of-funds with EPFO and insurance funds, backed by government first-loss guarantees to resolve growth-stage capital shortages.</p>
     <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhbuPWSRACWIahucD7sYpTosZcG0V1L_JrjVvyJLKeGqAxuyI6WOLjSF9O8Q9_gXc_uSW11JW9_EM81SG23CLOArU-2jmLlTHtCljRlcJB6myG4aT1TKR2BO98gNijgII3k7nyXMG5_Xy5jHC9U_cLMEQ1WeELRShvufRweKSgwGrS2b_CtislrjtGuyd0fx5Uag0zoHQVusl0O5ntxh3t3JsNgcx_Pgj9j3f96eEEBDIfWkyHdW6uyFfMHLQRWqhP9vUv1BOKxo8x" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhbuPWSRACWIahucD7sYpTosZcG0V1L_JrjVvyJLKeGqAxuyI6WOLjSF9O8Q9_gXc_uSW11JW9_EM81SG23CLOArU-2jmLlTHtCljRlcJB6myG4aT1TKR2BO98gNijgII3k7nyXMG5_Xy5jHC9U_cLMEQ1WeELRShvufRweKSgwGrS2b_CtislrjtGuyd0fx5Uag0zoHQVusl0O5ntxh3t3JsNgcx_Pgj9j3f96eEEBDIfWkyHdW6uyFfMHLQRWqhP9vUv1BOKxo8x</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/indian-startup-funding-28-major-deals-worth-410-2-million-recorded-in-second-wee.html">Indian Startup Funding: 28 Major Deals Worth $410.2 Million Recorded in Second Week of December</a></h3>
-    <p>Indian startup funding saw a sharp uptick during the second week of December 2026, with startups raising $410.2 million across 28 deals, led heavily by fintech giants like Navi and slice.</p>
+    <ul class="sources"><li><a href="https://economictimes.indiatimes.com/tech/startups/epfo-insurance-money-for-startups-new-report-proposes-unlocking-domestic-institutional-capital/articleshow/136724909.cms" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/tech/startups/epfo-insurance-money-for-startups-new-report-proposes-unlocking-domestic-institutional-capital/articleshow/136724909.cms</a></li><li><a href="https://www.pib.gov.in/" target="_blank" rel="noopener noreferrer">https://www.pib.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://startupcrunch.in/wp-content/uploads/2026/12/Startup-Funding-3-3.png" alt="ElevenLabs India office opening in Bengaluru"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">ElevenLabs India office opening in Bengaluru</div>
+    <figcaption>ElevenLabs launches its Bengaluru office and startup program — <a href="https://startupcrunch.in/elevenlabs-india-office-opens-bengaluru-5-5-million-push/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/elevenlabs-india-opens-first-office-in-bengaluru-a-big-win-for-1-000-karnataka-s.html">ElevenLabs India Opens First Office in Bengaluru, a Big Win for 1,000 Karnataka Startups</a></h3>
+    <p>Voice AI leader ElevenLabs inaugurated its first India office in Bengaluru alongside a strategic MoU with the Karnataka government to distribute $5.5 million worth of platform credits to local startups.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://startupcrunch.in/elevenlabs-india-office-opens-bengaluru-5-5-million-push/" target="_blank" rel="noopener noreferrer">https://startupcrunch.in/elevenlabs-india-office-opens-bengaluru-5-5-million-push/</a></li><li><a href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer">https://elevenlabs.io/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pawan-goenka-said-anand-mahindra-had-given-him-considerable-freedom-to-build-the-companys-rd-capab-120012484-16x9.jpeg?VersionId=_c1m3E21aVO8id5vTv9GWc86I93tTtRl&amp;size=690:388" alt="Pawan Goenka speaking at BT MindRush 2026"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Pawan Goenka speaking at BT MindRush 2026</div>
+    <figcaption>IN-SPACe Chief Pawan Goenka discusses the rise of India&#39;s space startups — <a href="https://www.indiatoday.in/science/story/india-has-450-space-startups-5-new-unicorns-in-the-making-in-space-chief-2648500-2026-12-12" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/india-has-450-space-startups-5-new-unicorns-in-the-making-in-space-chief.html">India has 450 space startups, 5 new unicorns in the making: IN-SPACe chief</a></h3>
+    <p>At BT MindRush 2026, IN-SPACe Chairman Pawan Goenka highlighted that India&#39;s private space sector hosts 450 startups and is nurturing potential future unicorns following major space reforms.</p>
     <p class="muted">2026-12-12 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEARfPdcvbpkDpGekpOmrf1jkYFvGoBsvmG7afZRXHQvdzvIGSrCJcWesE9URSC8_ayzhxT0MsCou3ZQ1iGEFuhD6Ou_kyWQkB-KWjXf8V4uG_VDscyw1NYcgu62oIHL5BJZ0wcmyG8fVFVnwJxzdJujMMROYkiB3uZppLIfQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEARfPdcvbpkDpGekpOmrf1jkYFvGoBsvmG7afZRXHQvdzvIGSrCJcWesE9URSC8_ayzhxT0MsCou3ZQ1iGEFuhD6Ou_kyWQkB-KWjXf8V4uG_VDscyw1NYcgu62oIHL5BJZ0wcmyG8fVFVnwJxzdJujMMROYkiB3uZppLIfQ==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/india-s-450-space-startups-present-significant-opportunities-for-industry-msmes-.html">India&#39;s 450 Space Startups Present Significant Opportunities for Industry, MSMEs: Astronaut Shubhanshu Shukla</a></h3>
-    <p>At the ASSOCHAM foundation day event, ISRO astronaut Shubhanshu Shukla highlighted that India&#39;s growing base of roughly 450 space startups creates major business opportunities across launch vehicles and satellite tech.</p>
+    <ul class="sources"><li><a href="https://www.indiatoday.in/science/story/india-has-450-space-startups-5-new-unicorns-in-the-making-in-space-chief-2648500-2026-12-12" target="_blank" rel="noopener noreferrer">https://www.indiatoday.in/science/story/india-has-450-space-startups-5-new-unicorns-in-the-making-in-space-chief-2648500-2026-12-12</a></li><li><a href="https://www.inspace.gov.in/" target="_blank" rel="noopener noreferrer">https://www.inspace.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://startupfeed.in/wp-content/uploads/2026/12/indian-startup-funding-7-12-december-2026.jpg" alt="Weekly Indian startup funding overview chart"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Weekly Indian startup funding overview chart</div>
+    <figcaption>Breakdown of Indian startup funding deals for the second week of December 2026 — <a href="https://startupfeed.in/indian-startup-funding-28-major-deals-worth-410-2-million/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/indian-startup-funding-28-major-deals-worth-410-2-million-recorded-in-second-wee.html">Indian Startup Funding: 28 Major Deals Worth $410.2 Million Recorded in Second Week of December</a></h3>
+    <p>Indian venture funding surged during the week of December 7-11, 2026, recording $410.2 million across 28 deals, heavily dominated by large fintech rounds including Navi and Slice.</p>
+    <p class="muted">2026-12-12 · verified · high</p>
+    <ul class="sources"><li><a href="https://startupfeed.in/indian-startup-funding-28-major-deals-worth-410-2-million/" target="_blank" rel="noopener noreferrer">https://startupfeed.in/indian-startup-funding-28-major-deals-worth-410-2-million/</a></li><li><a href="https://startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://startupindia.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJZWdV0EGBZLUHhXuxJcBnJPU9VTYroki4WEWNMZsar5kIetR3yaXferapdnfgy7DJC3QKWqM7Gpf6Pr0ZH9r3nT7eBX-2x_U-g8jgV2FTl-EnjiObNiRbLFbc_P0-ICUnd2pNUtJBuAUX7PUdkLzjjyMTd_MtI4rcfEcdm55ihGVWw" alt="Makers Hive Founders Pranav Vempati and Chanakya Gone"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Makers Hive Founders Pranav Vempati and Chanakya Gone</div>
+    <figcaption>Makers Hive founders Pranav Vempati and Chanakya Gone driving affordable bionic technology innovations. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJZWdV0EGBZLUHhXuxJcBnJPU9VTYroki4WEWNMZsar5kIetR3yaXferapdnfgy7DJC3QKWqM7Gpf6Pr0ZH9r3nT7eBX-2x_U-g8jgV2FTl-EnjiObNiRbLFbc_P0-ICUnd2pNUtJBuAUX7PUdkLzjjyMTd_MtI4rcfEcdm55ihGVWw" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global.html">Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global</a></h3>
+    <p>Hyderabad-based deeptech startup Makers Hive secured $1.2 million in a bridge round to accelerate international expansion and regulatory compliance for its indigenous bionic hand, KalArm.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJZWdV0EGBZLUHhXuxJcBnJPU9VTYroki4WEWNMZsar5kIetR3yaXferapdnfgy7DJC3QKWqM7Gpf6Pr0ZH9r3nT7eBX-2x_U-g8jgV2FTl-EnjiObNiRbLFbc_P0-ICUnd2pNUtJBuAUX7PUdkLzjjyMTd_MtI4rcfEcdm55ihGVWw" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJZWdV0EGBZLUHhXuxJcBnJPU9VTYroki4WEWNMZsar5kIetR3yaXferapdnfgy7DJC3QKWqM7Gpf6Pr0ZH9r3nT7eBX-2x_U-g8jgV2FTl-EnjiObNiRbLFbc_P0-ICUnd2pNUtJBuAUX7PUdkLzjjyMTd_MtI4rcfEcdm55ihGVWw</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJKL-m_M_FCNF66HylW_3Syh4mU5wrh2AmiOke5MfA==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7AHAKD2GBPcVPytCcOfddXaLY5d75jEyD8mlwbAHH02NnW_phudPOHuuNe0t-gSRR6pLDE2OouQXzF1eIU463Se1dv9yuKB13OhoYQJKL-m_M_FCNF66HylW_3Syh4mU5wrh2AmiOke5MfA==</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/local-samosal/media/media_files/2026/02/05/startup-roundup-55-2026-02-05-23-32-40.png" alt="Startup Roundup banner representing policy updates and ecosystem growth"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startup Roundup banner representing policy updates and ecosystem growth</div>
+    <figcaption>Illustration highlighting startup ecosystem expansions and regional state policy rollouts. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBtgQH8WdSHIEElrJ24hh3O4EIw_Wl_hmiU7ZrBoQ6SnZ26osNNJGkYC9YhD0VvLshaK678ZfqjTYRe0EgJ2AYt2V1klkxtbcEdWdLstFPZaR-3SvNL8b-QXvC56C2mw--b_kJz2K7TI2JOuXar_V2o-h_Op_n6chG5bOmh4XVu_WcxnQo4h3jKZt8Ew==" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ladakh-administration-launches-startup-policy-2026-with-rs-100-crore-fund.html">Ladakh administration launches Startup Policy 2026 with Rs 100-crore fund</a></h3>
+    <p>Ladakh introduced a dedicated five-year startup policy featuring a Rs 100-crore fund aimed at backing over 200 startups annually, prioritizing women-led enterprises.</p>
     <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9pb2foSv17bbi1PuQes1AgXpI5EKHf8ULKjhPnj0qtQLT2rYlYfeikq4PKtyU-X_V_lCt_W55NIUHQQk_Ldv4EEnmvcrM6sFH8j-rLO3li7of9ZvSe33x9Ukv7cM_0Cu5dLVU2UGV_hRXk3N9AHRzKDQcApXuOtte_ujdRi7SlUPozRKqxzmy9WuuCkG7-0u-Zz2XkYo4C2mKZvwcJkd36vmZPuBuVvIIufF9fBXofqlbsgOo7SxUMIbDrJOQxKyse0DMZGM_WY1rAHfNwjmcbrl0cg4=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9pb2foSv17bbi1PuQes1AgXpI5EKHf8ULKjhPnj0qtQLT2rYlYfeikq4PKtyU-X_V_lCt_W55NIUHQQk_Ldv4EEnmvcrM6sFH8j-rLO3li7of9ZvSe33x9Ukv7cM_0Cu5dLVU2UGV_hRXk3N9AHRzKDQcApXuOtte_ujdRi7SlUPozRKqxzmy9WuuCkG7-0u-Zz2XkYo4C2mKZvwcJkd36vmZPuBuVvIIufF9fBXofqlbsgOo7SxUMIbDrJOQxKyse0DMZGM_WY1rAHfNwjmcbrl0cg4=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/ai-s-funding-boom-is-hiding-a-growing-investor-divide-tracxn-data-shows.html">AI&#39;s Funding Boom is Hiding a Growing Investor Divide, Tracxn Data Shows</a></h3>
-    <p>Data compiled through late 2026 indicates that Indian AI startups raised $1.6 billion in the first nine months of the year, though capital concentrated largely into a few mega-rounds like Neysa and Sarvam.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpP_rspIciENohErwbuB5yqCK5b2zJnOi9b5-I5F_nx4Eg8q5dJKlWZbQNSt4ZaP_dUlEivYhiQKt5glL4OPOhTIDC5KCPI1SZ8VF3w3c7ysCkSaJyjTfle16T2MyUI0-PqzAU-uEVMdKU5vBsbidCtCRWtxk1IbG4nuS3tI5Ky36hhWr3Topxd7E3S4b5plGzT9_r4NK9j9zzovTq49_dwOGMtJ5iPrCOFs7iVFE8P3GqGrDuoVo=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpP_rspIciENohErwbuB5yqCK5b2zJnOi9b5-I5F_nx4Eg8q5dJKlWZbQNSt4ZaP_dUlEivYhiQKt5glL4OPOhTIDC5KCPI1SZ8VF3w3c7ysCkSaJyjTfle16T2MyUI0-PqzAU-uEVMdKU5vBsbidCtCRWtxk1IbG4nuS3tI5Ky36hhWr3Topxd7E3S4b5plGzT9_r4NK9j9zzovTq49_dwOGMtJ5iPrCOFs7iVFE8P3GqGrDuoVo=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/11-punjab-startups-receive-seed-funding-at-impunjab-demo-day-and-startup-awards-.html">11 Punjab Startups Receive Seed Funding at IMPunjab Demo Day and Startup Awards 2026</a></h3>
-    <p>Innovation Mission Punjab, in collaboration with Startup Punjab, awarded seed funding grants to 11 emerging startups during its annual demo day event in Chandigarh.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXS7ebhmA47SYmDYJRzyicL59EGcjbzrFxMoA17eRkiNZ3O-crXPWz-dGqcA4XrWEBJ74XP0FRs0ogaIy9BMTifH9qdVURONsNgCUicHjOGNrYaDXtOiJ3s4mnA0RdR0d2MzcoA5PeNFfF03F-FbxbolUzwvPl-DzOzJdxkShcR4hByh_mfIF45hD8jA=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdXS7ebhmA47SYmDYJRzyicL59EGcjbzrFxMoA17eRkiNZ3O-crXPWz-dGqcA4XrWEBJ74XP0FRs0ogaIy9BMTifH9qdVURONsNgCUicHjOGNrYaDXtOiJ3s4mnA0RdR0d2MzcoA5PeNFfF03F-FbxbolUzwvPl-DzOzJdxkShcR4hByh_mfIF45hD8jA=</a></li></ul>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBtgQH8WdSHIEElrJ24hh3O4EIw_Wl_hmiU7ZrBoQ6SnZ26osNNJGkYC9YhD0VvLshaK678ZfqjTYRe0EgJ2AYt2V1klkxtbcEdWdLstFPZaR-3SvNL8b-QXvC56C2mw--b_kJz2K7TI2JOuXar_V2o-h_Op_n6chG5bOmh4XVu_WcxnQo4h3jKZt8Ew==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBtgQH8WdSHIEElrJ24hh3O4EIw_Wl_hmiU7ZrBoQ6SnZ26osNNJGkYC9YhD0VvLshaK678ZfqjTYRe0EgJ2AYt2V1klkxtbcEdWdLstFPZaR-3SvNL8b-QXvC56C2mw--b_kJz2K7TI2JOuXar_V2o-h_Op_n6chG5bOmh4XVu_WcxnQo4h3jKZt8Ew==</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · problems</h2>
-      <p class="muted">No verified items were found in this daily pass.</p>
-    </section><section class="card"><h2>india · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/indian-startup-funding-surges-with-major-fintech-and-ai-rounds-in-early-december.html">Indian Startup Funding Surges with Major Fintech and AI Rounds in Early December 2026</a></h3>
-    <p>Indian tech startups raised significant capital between December 7 and 13, 2026, driven by prominent rounds including $100 million investments in Navi and slice, alongside Oolka and TBX funding rounds, signalling robust investor confidence in fintech and specialized tech.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTASw8zrUS9PeB3UhCD2nA5rSClnKycJv__MGOy0yjBtMiu36-PZ1so8DBRmHdcFunk3GDT4nACI4FB8QIkjvtY8h5NafOfCifdarQORHIaGchW3xmldylxMQS9cAsJKnbTN_6uDbG6o49334Yyt1oxb2IuZYYVmHroHOdJ967c0XrdJt_" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTASw8zrUS9PeB3UhCD2nA5rSClnKycJv__MGOy0yjBtMiu36-PZ1so8DBRmHdcFunk3GDT4nACI4FB8QIkjvtY8h5NafOfCifdarQORHIaGchW3xmldylxMQS9cAsJKnbTN_6uDbG6o49334Yyt1oxb2IuZYYVmHroHOdJ967c0XrdJt_</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/connect-heal-secures-50-million-minority-stake-from-novo-holdings.html">Connect &amp; Heal Secures $50 Million Minority Stake from Novo Holdings</a></h3>
-    <p>Healthcare platform Connect &amp; Heal secured $50 million from Novo Holdings, the investment arm of the Novo Nordisk Foundation, reflecting expanding cross-border venture interest in India&#39;s digital health and care delivery ecosystem.</p>
-    <p class="muted">2026-12-12 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzTfjodFTJEQxka-_xB28gysvEbmC-n4pHacLjKp1ni1zd13E7jon74jBUgF4E71j1Ebvwg2diEUt7hCUEb_pp56B9-ijluatxKsv1XiCmH0pTrb-vVOQ6Bl_t3ICoGkddX7Z3HaHtTXdEdF_9IEwRmDP7309mPQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzTfjodFTJEQxka-_xB28gysvEbmC-n4pHacLjKp1ni1zd13E7jon74jBUgF4E71j1Ebvwg2diEUt7hCUEb_pp56B9-ijluatxKsv1XiCmH0pTrb-vVOQ6Bl_t3ICoGkddX7Z3HaHtTXdEdF_9IEwRmDP7309mPQ==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/oolka-raises-45-million-in-series-b-funding-led-by-bessemer-venture-partners-to-.html">Oolka Raises $45 Million in Series B Funding Led by Bessemer Venture Partners to Scale Personal Finance AI Agent</a></h3>
-    <p>Bengaluru-based fintech startup Oolka secured $45 million in a Series B funding round led by Bessemer Venture Partners and Prosus Ventures, with participation from Accel, Lightspeed, and Z47. The company plans to use the capital to scale its AI-powered personal finance agent, Dhruva, enhance GPU infrastructure in India, and expand bank and NBFC partnerships for automated credit and borrowing advisory.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126121000966_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126121000966_1.html</a></li><li><a href="https://www.entrackr.com/news/oolka-raises-45m-in-series-b-funding" target="_blank" rel="noopener noreferrer">https://www.entrackr.com/news/oolka-raises-45m-in-series-b-funding</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/tbx-formerly-transbnk-secures-30-million-in-series-c-round-led-by-unbound-to-exp.html">TBX (Formerly TransBnk) Secures $30 Million in Series C Round Led by Unbound to Expand Corporate Banking Tech Globally</a></h3>
-    <p>Mumbai-based corporate banking infrastructure startup TBX raised $30 million in a Series C round led by Unbound, alongside existing investors Bessemer Venture Partners, Arkam Ventures, Fundamentum Partnership, and GMO Venture Partners. The funds will be allocated toward scaling trade finance, commercial cards, building AI treasury intelligence tools, and expanding into the Middle East and the United States.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcK_qpEJAJTOVzl769Xu4MJ1xnoVhV0F56HgIW352UCoUL4XDMBfGMX7ELzIQGX-qQ2Q5YL9QNa--z8aJQ-oOPW0RXNv6WARtDl4gXFOGepQTugo_WafWi5ZiX9t71utA2GSFoiQBxYOLZ20dsCyei5UVjiz93mivLFugPrPr9DlNyKNs2Tcu0YsR_Co921J08C2o_D0yJFTooo-8Vm6Wc-5qb5envm5SiVGBDkS4SrN_9m6YwHk8=" alt="ET Entrepreneur article visual representing the AI funding boom and investor divide"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">ET Entrepreneur article visual representing the AI funding boom and investor divide</div>
+    <figcaption>Venture capital deployment in Indian tech highlights a widening divide between mega-deals and early-stage funding constraints. — <a href="https://economictimes.indiatimes.com/tech/entrepreneurship/ais-funding-boom-is-hiding-a-growing-investor-divide/articleshow/136585110.cms" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ai-s-funding-boom-hides-a-growing-investor-divide-and-plunging-deal-volumes.html">AI&#39;s Funding Boom Hides a Growing Investor Divide and Plunging Deal Volumes</a></h3>
+    <p>Indian AI startups captured $1.6 billion in the first nine months of 2026, but overall deal volumes plummeted by 43 percent, exposing a deep consolidation divide.</p>
     <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://economictimes.indiatimes.com/tech/funding/shravin-mittals-unbound-leads-tbxs-30-m-funding-round/articleshow/116124559.cms" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/tech/funding/shravin-mittals-unbound-leads-tbxs-30-m-funding-round/articleshow/116124559.cms</a></li><li><a href="https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-10254067" target="_blank" rel="noopener noreferrer">https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-10254067</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/slice-small-finance-bank-raises-100-million-in-funding-tranche-led-by-goodwater-.html">slice Small Finance Bank Raises $100 Million in Funding Tranche Led by Goodwater Capital and Neo Group</a></h3>
-    <p>Bengaluru-headquartered digital financial services platform slice secured $100 million in a funding round led by Goodwater Capital and Neo Group, marking its first major raise following its transition to a small finance bank structure. The capital injection aims to boost its balance-sheet resilience and expand AI-driven digital banking products.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.business-standard.com/companies/start-ups/slice-small-finance-bank-raises-100-million-in-two-tranches-from-investors-126120800587_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/companies/start-ups/slice-small-finance-bank-raises-100-million-in-two-tranches-from-investors-126120800587_1.html</a></li><li><a href="https://www.entrackr.com/news/slice-sfb-raises-100-mn-led-by-goodwater-capital-and-neo-group-10243171" target="_blank" rel="noopener noreferrer">https://www.entrackr.com/news/slice-sfb-raises-100-mn-led-by-goodwater-capital-and-neo-group-10243171</a></li></ul>
+    <ul class="sources"><li><a href="https://economictimes.indiatimes.com/tech/entrepreneurship/ais-funding-boom-is-hiding-a-growing-investor-divide/articleshow/136585110.cms" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/tech/entrepreneurship/ais-funding-boom-is-hiding-a-growing-investor-divide/articleshow/136585110.cms</a></li><li><a href="https://economictimes.indiatimes.com/" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/</a></li></ul>
+  </article></div>
+    </section><section class="card"><h2>india · businessOpportunities</h2>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://static.toiimg.com/thumb/msid-136634755,imgsize-211471,width-400,height-225,resizemode-75/111226-startupsjpg.jpg" alt="Startups pitch smart ideas for food safety, clean air, and mobility at Startup Conclave 2026"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startups pitch smart ideas for food safety, clean air, and mobility at Startup Conclave 2026</div>
+    <figcaption>Entrepreneurs showcase innovative machinery and automation solutions at Startup Conclave 2026 in Gandhinagar. — <a href="https://economictimes.indiatimes.com/tech/startups/gujrats-startup-conclave-2026-generated-280-crore-in-investment-commitments-for-73-startups/articleshow/stories" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/gujarat-s-startup-conclave-2026-generates-280-crore-in-investment-commitments-fo.html">Gujarat&#39;s Startup Conclave 2026 Generates ₹280 Crore in Investment Commitments for 73 Startups</a></h3>
+    <p>The two-day Startup Conclave 2026 at Mahatma Mandir, Gandhinagar concluded with ₹280 crore in investment commitments across 76 deals, spotlighting grassroots innovations ranging from compact dairy automation machinery to clean tech and electric mobility.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://economictimes.indiatimes.com/tech/startups/gujrats-startup-conclave-2026-generated-280-crore-in-investment-commitments-for-73-startups/articleshow/stories" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/tech/startups/gujrats-startup-conclave-2026-generated-280-crore-in-investment-commitments-for-73-startups/articleshow/stories</a></li><li><a href="https://timesofindia.indiatimes.com/city/ahmedabad/startup-conclave-2026-startups-pitch-smart-ideas-for-food-safety-clean-air-mobility/articleshow/111226.cms" target="_blank" rel="noopener noreferrer">https://timesofindia.indiatimes.com/city/ahmedabad/startup-conclave-2026-startups-pitch-smart-ideas-for-food-safety-clean-air-mobility/articleshow/111226.cms</a></li><li><a href="https://www.startupconclavegujarat.com/" target="_blank" rel="noopener noreferrer">https://www.startupconclavegujarat.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.startupwire.in/indian-startup-funding-nears-11-billion-in-2026-venture-outlook.png" alt="Indian Startup Funding Nears $11 Billion in 2026 Venture Outlook"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Indian Startup Funding Nears $11 Billion in 2026 Venture Outlook</div>
+    <figcaption>Chart illustrating the year-over-year shift toward larger ticket sizes and concentrated institutional conviction in Indian tech startups. — <a href="https://www.startupwire.in/business/indian-startup-funding-stands-near-11-billion-in-2026-as-investors-back-conviction-over-volume" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/indian-startup-funding-stands-near-11-billion-in-2026-as-investors-back-convicti.html">Indian Startup Funding Stands Near $11 Billion in 2026 as Investors Back Conviction Over Volume</a></h3>
+    <p>Calendar year 2026 Indian startup funding settled near $11 billion across roughly 1,000 to 1,250 rounds, characterized by a 37% contraction in total deal volume but rising average ticket sizes favoring AI, fintech, and pre-IPO scale-ups.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.startupwire.in/business/indian-startup-funding-stands-near-11-billion-in-2026-as-investors-back-conviction-over-volume" target="_blank" rel="noopener noreferrer">https://www.startupwire.in/business/indian-startup-funding-stands-near-11-billion-in-2026-as-investors-back-conviction-over-volume</a></li><li><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.startupwire.in/india-ai-startups-attract-219m-funding-deeptech-momentum.png" alt="CUMI and Infineon SiC Wafer Fab Plan Under ISM 2.0"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CUMI and Infineon SiC Wafer Fab Plan Under ISM 2.0</div>
+    <figcaption>Industrial layout and engineering schematic highlighting the 200mm Silicon Carbide wafer fabrication roadmap in India. — <a href="https://www.startupwire.in/engineering/cumi-and-infineon-unveil-141m-plan-for-200mm-silicon-carbide-wafer-fab-under-ism-20" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/cumi-and-infineon-unveil-141m-plan-for-200mm-silicon-carbide-wafer-fab-under-ism.html">CUMI and Infineon Unveil $141M Plan for 200mm Silicon Carbide Wafer Fab Under ISM 2.0</a></h3>
+    <p>Murugappa Group&#39;s Carborundum Universal (CUMI) and Infineon Technologies announced a $141 million joint initiative to establish a cutting-edge 200mm Silicon Carbide wafer fabrication facility under India Semiconductor Mission 2.0.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.startupwire.in/engineering/cumi-and-infineon-unveil-141m-plan-for-200mm-silicon-carbide-wafer-fab-under-ism-20" target="_blank" rel="noopener noreferrer">https://www.startupwire.in/engineering/cumi-and-infineon-unveil-141m-plan-for-200mm-silicon-carbide-wafer-fab-under-ism-20</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li><li><a href="https://www.ism.gov.in/" target="_blank" rel="noopener noreferrer">https://www.ism.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.startupwire.in/india-ai-startups-attract-219m-funding-deeptech-momentum.png" alt="Nabhdrishti Aerospace Jet-Engine Plant Bengaluru"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Nabhdrishti Aerospace Jet-Engine Plant Bengaluru</div>
+    <figcaption>Aerospace engineering facility rendering for Nabhdrishti&#39;s indigenous jet-engine manufacturing plant. — <a href="https://www.startupwire.in/engineering/nabhdrishti-aerospace-raises-77-crore-to-build-indigenous-jet-engine-plant-in-bengaluru" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/nabhdrishti-aerospace-raises-77-crore-to-build-indigenous-jet-engine-plant-in-be.html">Nabhdrishti Aerospace Raises ₹77 Crore to Build Indigenous Jet-Engine Plant in Bengaluru</a></h3>
+    <p>Deep-tech aerospace startup Nabhdrishti Aerospace secured ₹77 crore in funding to construct an indigenous jet-engine manufacturing and assembly plant in Bengaluru to support India&#39;s private aerospace sector.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.startupwire.in/engineering/nabhdrishti-aerospace-raises-77-crore-to-build-indigenous-jet-engine-plant-in-bengaluru" target="_blank" rel="noopener noreferrer">https://www.startupwire.in/engineering/nabhdrishti-aerospace-raises-77-crore-to-build-indigenous-jet-engine-plant-in-bengaluru</a></li><li><a href="https://www.makeinindia.com/" target="_blank" rel="noopener noreferrer">https://www.makeinindia.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQwuwblp2LIBcGQaRQ1hy3AJFo05UERZAqNJgLLQtJh1a2WwUSUbkKZp8_LevFL8zGIDCnp_4ujgm3jhDAAH1jT4_VLedx_ISbu1XLx7IjqqTUHAOEKxpqr2_V9YVmWNVbDm63PDj3t8_0oanKpDDcgHRH6cCzBCucUnpUSHdLSXOgoXHsnGDxq5BbyJDAgQP79Ez-MYbI8qDLB2o6SFlsUxtIn0Gg5-nPkhmQZUEhUfwNyxV_o7g2U5lO7HdG5XWp5olcwJ8dXjOF2fufB9iE" alt="Makers Hive Founders Pranav Vempati and Chanakya Gone"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Makers Hive Founders Pranav Vempati and Chanakya Gone</div>
+    <figcaption>Makers Hive founders Pranav Vempati and Chanakya Gone, creators of the Indian-made bionic hand KalArm. — <a href="https://entrepreneur.com/en-in/news-and-trends/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global/442000" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global.html">Makers Hive Raises $1.2 Mn Bridge Funding to Take Indian-Made Bionic Hands Global</a></h3>
+    <p>Hyderabad-based deeptech startup Makers Hive secured a $1.2 million bridge funding round to scale its indigenous bionic hand &#39;KalArm&#39; and expand into global markets including Europe, the GCC, and Africa.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://entrepreneur.com/en-in/news-and-trends/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global/442000" target="_blank" rel="noopener noreferrer">https://entrepreneur.com/en-in/news-and-trends/makers-hive-raises-1-2-mn-bridge-funding-to-take-indian-made-bionic-hands-global/442000</a></li><li><a href="https://makershive.com/" target="_blank" rel="noopener noreferrer">https://makershive.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/local-samosal/media/media_files/2026/02/05/startup-roundup-55-2026-02-05-23-32-40.png" alt="Startup Roundup Ecosystem Graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startup Roundup Ecosystem Graphic</div>
+    <figcaption>Overview of regional policy implementations and venture funding developments across the Indian startup landscape in December 2026. — <a href="https://local-samosa.com/startup-roundup-ecosystem-mergers-acquisitions-and-funding-news-this-week-55" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ladakh-administration-launches-ladakh-startup-policy-2026-with-rs-100-crore-fund.html">Ladakh Administration Launches Ladakh Startup Policy 2026 with Rs 100-Crore Fund</a></h3>
+    <p>The Union Territory of Ladakh introduced a comprehensive five-year startup policy backed by a Rs 100-crore fund to foster over 200 startups annually, targeting regional economic growth and women-led enterprises.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://local-samosa.com/startup-roundup-ecosystem-mergers-acquisitions-and-funding-news-this-week-55" target="_blank" rel="noopener noreferrer">https://local-samosa.com/startup-roundup-ecosystem-mergers-acquisitions-and-funding-news-this-week-55</a></li><li><a href="https://ladakh.nic.in/" target="_blank" rel="noopener noreferrer">https://ladakh.nic.in/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/government-schemes-for-startups-what-is-open-in-december-2026.html">Government Schemes for Startups: What Is Open in December 2026</a></h3>
-    <p>An analytical overview outlining active government schemes for Indian startups in December 2026, including free DPIIT recognition, collateral-free credit guarantees up to ₹20 crore under CGSS, the 3-year tax holiday under Section 80-IAC, and subsidised AI compute access.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://startupfeed.in/government-schemes-for-startups-what-is-open-in-december-2026/" target="_blank" rel="noopener noreferrer">https://startupfeed.in/government-schemes-for-startups-what-is-open-in-december-2026/</a></li><li><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/government-schemes-for-startups-what-is-open-in-december-2026.html">Government Schemes for Startups: What Is Open in December 2026</a></h3>
-    <p>An overview of active government-backed schemes for Indian startups, including collateral-free loan guarantees up to ₹20 Crore, prototype grants, tax exemptions, and compute subsidies available in December 2026.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iLEts1cBx4V-f4xG-WEw9Md1z_i1H1hLEEwoZYCcZo_Waaa6DbAzkk6lKng1w550EF106tYQjfoPkh0Ss5ZQbsX-pDmMiqSs9cr5aBg1YBDabPRuGMEY6NqTMxAKU_71PRKJTMva_GVtFan_NhHc_m4G1FDscBlglTLdPisxbQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iLEts1cBx4V-f4xG-WEw9Md1z_i1H1hLEEwoZYCcZo_Waaa6DbAzkk6lKng1w550EF106tYQjfoPkh0Ss5ZQbsX-pDmMiqSs9cr5aBg1YBDabPRuGMEY6NqTMxAKU_71PRKJTMva_GVtFan_NhHc_m4G1FDscBlglTLdPisxbQ==</a></li><li><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></li></ul>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmYWGSqHaaj3PKXONvwyzxIPQa7jAps2HgFSpI_uyfi-kzRWnpgLii2I-qISfC83TxJ5zck2b9quacIhFHzRFrcQw_JejbFZkCl-CdyG-YRzv4Ci0oF1JLAYUQNB_YkRcne3umaOEJe0ZE24UmQNalZS5MfoZDN6SC0A==" alt="Ladakh Startup Policy 2026 launch illustration"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Ladakh Startup Policy 2026 launch illustration</div>
+    <figcaption>Ladakh Startup Policy 2026 framework overview for regional entrepreneurs — <a href="https://www.corpseed.com/blog/ladakh-startup-policy-2026-fund-eligibility-benefits-how-to-apply" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ladakh-startup-policy-2026-launched-with-rs-100-crore-fund.html">Ladakh Startup Policy 2026 Launched with Rs 100 Crore Fund</a></h3>
+    <p>Ladakh Lieutenant Governor Vinai Kumar Saxena launched the Ladakh Startup Policy 2026 featuring a Rs 100 crore fund to support local entrepreneurs.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.corpseed.com/blog/ladakh-startup-policy-2026-fund-eligibility-benefits-how-to-apply" target="_blank" rel="noopener noreferrer">https://www.corpseed.com/blog/ladakh-startup-policy-2026-fund-eligibility-benefits-how-to-apply</a></li><li><a href="https://ladakh.gov.in/" target="_blank" rel="noopener noreferrer">https://ladakh.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://fuisi.com/images/blogs/1796880480_6b1a3860d3edd.webp" alt="Startup Tax Benefits in India illustration"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startup Tax Benefits in India illustration</div>
+    <figcaption>Overview of tax holiday and profit deduction rules for DPIIT-recognised startups — <a href="https://fuisi.com/startup-tax-benefits-in-india-80-iac-and-more" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/startup-tax-benefits-in-india-section-80-iac-and-income-tax-act-2025-framework.html">Startup Tax Benefits in India: Section 80-IAC and Income Tax Act 2025 Framework</a></h3>
+    <p>Analysis of startup tax benefits under the Income Tax Act, highlighting profit holidays and compliance reforms for DPIIT-recognised entities.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://fuisi.com/startup-tax-benefits-in-india-80-iac-and-more" target="_blank" rel="noopener noreferrer">https://fuisi.com/startup-tax-benefits-in-india-80-iac-and-more</a></li><li><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/photo/136615573.cms?mod=1644223" alt="AI funding boom chart and analysis"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">AI funding boom chart and analysis</div>
+    <figcaption>Venture capital allocation trends across Indian artificial intelligence startups — <a href="https://entrepreneur.com/en-in/news-and-trends/ais-funding-boom-is-hiding-a-growing-investor-divide/484321" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ai-startup-funding-surges-as-investor-divide-widens-in-india.html">AI Startup Funding Surges as Investor Divide Widens in India</a></h3>
+    <p>Indian AI startups attracted massive institutional capital through late 2026, though funding distribution remains concentrated among mega-rounds.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://entrepreneur.com/en-in/news-and-trends/ais-funding-boom-is-hiding-a-growing-investor-divide/484321" target="_blank" rel="noopener noreferrer">https://entrepreneur.com/en-in/news-and-trends/ais-funding-boom-is-hiding-a-growing-investor-divide/484321</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/antares-nuclear-raises-465m-series-d-at-4b-valuation.html">Antares Nuclear raises $465M Series D at $4B valuation</a></h3>
-    <p>Fission startup Antares Nuclear announced a $465 million Series D round bringing its total funding to $935 million in under five months, valuing the company at $4 billion post-money to build small modular reactors for AI and defense power needs.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/exa-labs-raises-500m-series-d-at-7b-valuation.html">Exa Labs raises $500M Series D at $7B valuation</a></h3>
-    <p>AI search infrastructure startup Exa Labs secured a $500 million Series D round led by Menlo Ventures at a $7 billion valuation to scale its web and data organization APIs for autonomous AI agents.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://techfundingnews.com/wp-content/uploads/2026/04/Rogo-co-founders.png" alt="Rogo co-founders"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Rogo co-founders</div>
+    <figcaption>Rogo co-founders — <a href="https://www.reuters.com/technology/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/rogo-raises-400-million-series-e-at-3-75-billion-valuation-as-financial-ai-passe.html">Rogo Raises $400 Million Series E at $3.75 Billion Valuation as Financial AI Passes $100M ARR</a></h3>
+    <p>AI fintech startup Rogo secured $400 million in a Series E round co-led by Bessemer Venture Partners and General Catalyst, hitting a $3.75 billion valuation after annual recurring revenue crossed $100 million.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.reuters.com/technology/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/" target="_blank" rel="noopener noreferrer">https://www.reuters.com/technology/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/</a></li><li><a href="https://rogodata.com/" target="_blank" rel="noopener noreferrer">https://rogodata.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?w=1024" alt="Concept illustration of medicine and money representing biotech venture funding"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Concept illustration of medicine and money representing biotech venture funding</div>
+    <figcaption>Valkai secured a $1.5 billion valuation backed by top-tier venture firms to expand its AI life sciences platform. — <a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-i.html">AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</a></h3>
+    <p>Valkai, an AI startup built for life sciences, closed a Series B funding round led by Index Ventures, pushing its valuation to $1.5 billion with over $250 million raised in total.</p>
     <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/karman-industries-raises-320m-to-cool-data-centers.html">Karman Industries raises $320M to cool data centers</a></h3>
-    <p>SpaceX-inspired heat pump startup Karman Industries raised $320 million at a $1.6 billion post-money valuation, pivoting its high-powered turbomachinery technology toward cooling high-density AI data centers.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/palantir-alums-hit-1-35b-valuation-with-conduct-funding.html">Palantir alums hit $1.35B valuation with Conduct funding</a></h3>
-    <p>Enterprise software modernization startup Conduct raised $100 million in a round led by Iconiq, pushing its valuation to $1.35 billion as it leverages AI to help large enterprises update legacy software systems.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/concept-emerges-from-stealth-with-18m-seed-led-by-a16z.html">Concept emerges from stealth with $18M seed led by a16z</a></h3>
-    <p>Applied AI research company Concept launched out of stealth with $18 million in seed funding led by Andreessen Horowitz to develop AI agents capable of onboarding as workplace coworkers.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/formal-secures-35m-series-a-from-a16z-and-thrive.html">Formal secures $35M Series A from a16z and Thrive</a></h3>
-    <p>AI cybersecurity startup Formal raised a $35 million Series A round led by Andreessen Horowitz to deliver network-layer least-privilege security controls for AI agent communications.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/rogo-raises-400-million-series-e-at-a-3-75-billion-valuation.html">Rogo Raises $400 Million Series E at a $3.75 Billion Valuation</a></h3>
-    <p>New York-based financial AI platform Rogo announced a $400 million Series E funding round co-led by Bessemer Venture Partners and General Catalyst, bringing its valuation to $3.75 billion and crossing $100 million in annual recurring revenue.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302328659.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302328659.html</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/startup/auterion-secures-150-million-series-c-to-scale-military-drone-software.html">Auterion Secures $150 Million Series C to Scale Military Drone Software</a></h3>
-    <p>Defense software provider Auterion closed an oversubscribed $150 million Series C funding round led by Valor Equity Partners at a $1.75 billion post-money valuation, aiming to expand vendor-neutral autonomous drone management platforms.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.axios.com/2026/12/10/auterion-raises-150-million-military-drone-software" target="_blank" rel="noopener noreferrer">https://www.axios.com/2026/12/10/auterion-raises-150-million-military-drone-software</a></li><li><a href="https://auterion.com/" target="_blank" rel="noopener noreferrer">https://auterion.com/</a></li></ul>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · problems</h2>
-      <p class="muted">No verified items were found in this daily pass.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://expandnorthstar.com/Uploads//Posts/events/SocialPost.jpg" alt="Expand North Star 2026 event branding and venue graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Expand North Star 2026 event branding and venue graphic</div>
+    <figcaption>Expand North Star 2026 brought global startups and investors together at Expo City Dubai. — <a href="https://expandnorthstar.com/Uploads//Posts/events/SocialPost.jpg" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/expand-north-star-2026-highlights-deep-market-friction-in-scaling-global-ai-and-.html">Expand North Star 2026 Highlights Deep Market Friction in Scaling Global AI and Hardware Startups</a></h3>
+    <p>The world&#39;s largest startup and investor event in Dubai exposed critical structural barriers for early-stage and growth companies attempting to move past pilot phases into commercial deployment.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://expandnorthstar.com/Uploads//Posts/events/SocialPost.jpg" target="_blank" rel="noopener noreferrer">https://expandnorthstar.com/Uploads//Posts/events/SocialPost.jpg</a></li><li><a href="https://digna.ai/expand-north-star-2026-the-national-pavilions-and-their-startups/" target="_blank" rel="noopener noreferrer">https://digna.ai/expand-north-star-2026-the-national-pavilions-and-their-startups/</a></li><li><a href="https://expandnorthstar.com/" target="_blank" rel="noopener noreferrer">https://expandnorthstar.com/</a></li></ul>
+  </article></div>
     </section><section class="card"><h2>global · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/blue-origin-secures-10-billion-financing-in-space-tech-megadeal.html">Blue Origin Secures $10 Billion Financing in Space Tech Megadeal</a></h3>
-    <p>Space technology and defense sectors continued to dominate large-scale venture rounds, highlighted by a massive $10 billion financing round for Blue Origin in early December 2026.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://automatic-wonder-4bcaab3cfc.media.strapiapp.com/Conduct_eccbab4889.jpeg" alt="Conduct enterprise IT platform interface visualization"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Conduct enterprise IT platform interface visualization</div>
+    <figcaption>Conduct platform mapping out complex enterprise IT software systems. — <a href="https://www.tech-eu.com/2026/12/10/conduct-raises-100m-at-a-1-35bn-valuation-to-accelerate-enterprise-software-transformation" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/conduct-raises-100m-series-b-at-a-1-35b-valuation-to-transform-enterprise-it.html">Conduct Raises $100M Series B at a $1.35B Valuation to Transform Enterprise IT</a></h3>
+    <p>Enterprise AI startup Conduct secured a $100 million Series B round led by ICONIQ at a post-money valuation of $1.35 billion to modernize complex enterprise legacy code and software infrastructure.</p>
     <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://news.crunchbase.com/" target="_blank" rel="noopener noreferrer">https://news.crunchbase.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/defense-tech-startup-funding-triples-in-2026.html">Defense Tech Startup Funding Triples in 2026</a></h3>
-    <p>Venture capital investment into military, national security, and law enforcement technology categories reached a staggering $38.6 billion in 2026, more than tripling the previous record set a year earlier. This surge highlights a massive market expansion and emerging business opportunities for dual-use technologies and government compliance integration.</p>
+    <ul class="sources"><li><a href="https://www.tech-eu.com/2026/12/10/conduct-raises-100m-at-a-1-35bn-valuation-to-accelerate-enterprise-software-transformation" target="_blank" rel="noopener noreferrer">https://www.tech-eu.com/2026/12/10/conduct-raises-100m-at-a-1-35bn-valuation-to-accelerate-enterprise-software-transformation</a></li><li><a href="https://conduct.ai/" target="_blank" rel="noopener noreferrer">https://conduct.ai/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://cdn.wowtale.net/wp-content/uploads/sites/2/2026/12/IMG_0077.jpeg" alt="Runlayer platform dashboard overview for AI agent management"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Runlayer platform dashboard overview for AI agent management</div>
+    <figcaption>Runlayer control center governing enterprise AI agent activities and security parameters. — <a href="https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302328601.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/runlayer-raises-90-million-series-b-to-expand-enterprise-ai-security-and-control.html">Runlayer Raises $90 Million Series B to Expand Enterprise AI Security and Control Layer</a></h3>
+    <p>Runlayer secured a $90 million Series B round led by ICONIQ, with backing from tech leaders like Satya Nadella and Mustafa Suleyman, to govern, secure, and monitor enterprise AI agents.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://news.crunchbase.com/venture/defense-tech-startup-funding-triples-in-2026/" target="_blank" rel="noopener noreferrer">https://news.crunchbase.com/venture/defense-tech-startup-funding-triples-in-2026/</a></li><li><a href="https://news.crunchbase.com/" target="_blank" rel="noopener noreferrer">https://news.crunchbase.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/agentphone-launches-ai-and-telecommunications-apis-for-ai-agents.html">AgentPhone Launches AI and Telecommunications APIs for AI Agents</a></h3>
-    <p>San Francisco-based startup AgentPhone launched phone numbers, SMS messaging, and voice calling APIs explicitly designed for autonomous AI agents, raising $5 million in total funding to capture the emerging agentic communication infrastructure market.</p>
-    <p class="muted">2026-12-12 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/curium-launches-marketing-platform-to-optimize-visibility-on-ai-search-engines.html">Curium Launches Marketing Platform to Optimize Visibility on AI Search Engines</a></h3>
-    <p>San Francisco-based Curium emerged with a specialized marketing analytics platform built to help global brands measure, improve, and monetize their organic visibility across AI-powered search engines and generative discovery tools.</p>
-    <p class="muted">2026-12-12 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/lenora-health-secures-7-5m-to-manage-employer-health-benefits.html">Lenora Health Secures $7.5M to Manage Employer Health Benefits</a></h3>
-    <p>New York-based startup Lenora Health raised $7.5 million to run health benefits for mid-sized employers (250 to 3,000 workers) utilizing a performance-based revenue model where the company only collects fees if it successfully generates healthcare cost savings.</p>
+    <ul class="sources"><li><a href="https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302328601.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302328601.html</a></li><li><a href="https://runlayer.com/" target="_blank" rel="noopener noreferrer">https://runlayer.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?w=1024" alt="Conduct founders posing for a portrait"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Conduct founders posing for a portrait</div>
+    <figcaption>Conduct co-founders pictured following their $100 million funding round led by Iconiq. — <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/palantir-alums-hit-1-35b-valuation-with-conduct-targeting-what-ai-coding-tools-m.html">Palantir Alums Hit $1.35B Valuation With Conduct, Targeting What AI Coding Tools Miss</a></h3>
+    <p>Conduct secured $100 million in a new funding round led by Iconiq, valuing the enterprise software modernization startup at $1.35 billion.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://news.crunchbase.com/health-wellness-biotech/lenora-health-employer-plans-funding/" target="_blank" rel="noopener noreferrer">https://news.crunchbase.com/health-wellness-biotech/lenora-health-employer-plans-funding/</a></li><li><a href="https://news.crunchbase.com/" target="_blank" rel="noopener noreferrer">https://news.crunchbase.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/zo-computer-launches-shared-cloud-for-humans-and-ai-agents.html">Zo Computer Launches Shared Cloud for Humans and AI Agents</a></h3>
-    <p>Zo Computer secured $20 million in Series A funding to launch a pioneering cloud architecture that places people and autonomous AI agents in one shared, collaborative digital workspace environment.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/zo-computer-raises-20m-to-put-people-and-ai-agents-in-one-shared-cloud/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/zo-computer-raises-20m-to-put-people-and-ai-agents-in-one-shared-cloud/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/rademploy-launches-ai-workforce-platform-connecting-hospitals-with-imaging-profe.html">radEmploy Launches AI Workforce Platform Connecting Hospitals with Imaging Professionals</a></h3>
-    <p>radEmploy raised $2 million to scale its healthcare workforce platform, leveraging AI to connect hospitals and medical facilities with over 50,000 certified imaging and radiology professionals on-demand.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/rademploy-raises-2m-to-connect-hospitals-with-50000-imaging-professionals-through-ai/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/rademploy-raises-2m-to-connect-hospitals-with-50000-imaging-professionals-through-ai/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/bevado-raises-10m-to-automate-resident-operations-for-rental-portfolios.html">Bevado Raises $10M to Automate Resident Operations for Rental Portfolios</a></h3>
-    <p>Bevado secured $10 million in funding to commercialize its property-tech software that automates resident operations, maintenance requests, and retention analytics across multi-family residential rental portfolios.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/bevado-raises-10m-to-automate-resident-operations-across-rental-portfolios/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/bevado-raises-10m-to-automate-resident-operations-across-rental-portfolios/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/startup/vnyrd-launches-virtual-sommelier-platform-to-revolutionize-wine-discovery.html">VNYRD Launches Virtual Sommelier Platform to Revolutionize Wine Discovery</a></h3>
-    <p>VNYRD launched a consumer engagement platform featuring a virtual sommelier and interactive winery storytelling tools designed to make wine selection and wine-country tourism less intimidating for casual consumers.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://alleywatch.com/2026/12/vnyrd-launches-with-a-virtual-sommelier-and-winery-stories-to-make-wine-less-intimidating/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/2026/12/vnyrd-launches-with-a-virtual-sommelier-and-winery-stories-to-make-wine-less-intimidating/</a></li><li><a href="https://alleywatch.com/" target="_blank" rel="noopener noreferrer">https://alleywatch.com/</a></li></ul>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg" alt="A person handling a nuclear fuel assembly on a factory floor"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">A person handling a nuclear fuel assembly on a factory floor</div>
+    <figcaption>An industrial assembly view at advanced nuclear startup Antares Nuclear. — <a href="https://techcrunch.com/2026/12/14/antares-nuclear-raises-935m-in-less-than-5-months-as-ai-power-demand-surges/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/antares-nuclear-raises-935m-in-less-than-5-months-as-ai-power-demand-surges.html">Antares Nuclear Raises $935M in Less Than 5 Months as AI Power Demand Surges</a></h3>
+    <p>Fission startup Antares Nuclear announced a $465 million Series D round at a $4 billion valuation to develop small modular reactors.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/antares-nuclear-raises-935m-in-less-than-5-months-as-ai-power-demand-surges/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/antares-nuclear-raises-935m-in-less-than-5-months-as-ai-power-demand-surges/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg" alt="Lab-grown diamond heat spreader components on a dark background"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Lab-grown diamond heat spreader components on a dark background</div>
+    <figcaption>Diamond thermal components developed by Y Combinator startup Kara. — <a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/kara-raises-8-2m-seed-round-to-cool-ai-chips-with-lab-grown-diamonds.html">Kara Raises $8.2M Seed Round to Cool AI Chips with Lab-Grown Diamonds</a></h3>
+    <p>Y Combinator startup Kara secured an $8.2 million seed round led by Initialized Capital to manufacture diamond heat spreaders for AI chips.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024" alt="Aravind Srinivas speaking on stage at a tech conference"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Aravind Srinivas speaking on stage at a tech conference</div>
+    <figcaption>Perplexity CEO Aravind Srinivas during a keynote presentation. — <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/perplexity-closes-new-funding-at-35b-valuation-with-nvidia-participation.html">Perplexity Closes New Funding at $35B Valuation with Nvidia Participation</a></h3>
+    <p>Perplexity CEO Aravind Srinivas announced a new financing round valuing the AI search platform at $35 billion, driven by surging enterprise adoption.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg" alt="Abstract tech visualization graphic representing data timelines"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Abstract tech visualization graphic representing data timelines</div>
+    <figcaption>Data infrastructure developments highlighted in recent tech scaling announcements. — <a href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/clickhouse-raises-500m-series-e-at-25b-valuation-from-goldman-sachs-alternatives.html">ClickHouse Raises $500M Series E at $25B Valuation from Goldman Sachs Alternatives</a></h3>
+    <p>Database provider ClickHouse secured a $500 million Series E round led by Goldman Sachs to scale its data infrastructure for AI agents.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/developpp-ventures-december-2026-funding-call.html">develoPPP Ventures December 2026 Funding Call</a></h3>
-    <p>The develoPPP Ventures funding call closes on December 31, 2026, targeting startups with initial revenue and scalable business models in select developing markets, offering a €100,000 matching grant model.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDWrVq2kNvuCruXn6vZbsajfZxft-o95zKUqOgpHMEoph6dpoapquUuM6gBIW3EKhSmSzEpq5iWFSPnQbGr64VK3Kn_KRszTtKp7exYPK8T5Y_TxYJ0OPA4tT2bExfu4DKkpQ-2c_mNU1-gmJoOMSNonM_CDterIJSb2pEHGFD" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDWrVq2kNvuCruXn6vZbsajfZxft-o95zKUqOgpHMEoph6dpoapquUuM6gBIW3EKhSmSzEpq5iWFSPnQbGr64VK3Kn_KRszTtKp7exYPK8T5Y_TxYJ0OPA4tT2bExfu4DKkpQ-2c_mNU1-gmJoOMSNonM_CDterIJSb2pEHGFD</a></li><li><a href="https://www.developpp.de/" target="_blank" rel="noopener noreferrer">https://www.developpp.de/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/sharjah-advanced-industrial-ai-accelerator-2027-open-call.html">Sharjah Advanced Industrial AI Accelerator 2027 Open Call</a></h3>
-    <p>Organized by the Sharjah Research Technology and Innovation Park in the UAE, this global open call targets industrial AI tech companies looking for validation and market expansion, offering a $100,000 cash prize pool.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTpMX3d3Lu0ErFicPUyLwagmwmWjEopt9jvYKvVetgltw7jPYPbX2CAxTAJeY9Xo6pcjFDLW2EHYMxxmyxbmIYmGoi-U-qfliQwLurwMULLIMiWgo5ItNhKhp1Nr6sUhgCf9gxwAjSYEibTgm9Wva736we2-lH5z1tPT0hui4Btz4CDWleg3jR" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTpMX3d3Lu0ErFicPUyLwagmwmWjEopt9jvYKvVetgltw7jPYPbX2CAxTAJeY9Xo6pcjFDLW2EHYMxxmyxbmIYmGoi-U-qfliQwLurwMULLIMiWgo5ItNhKhp1Nr6sUhgCf9gxwAjSYEibTgm9Wva736we2-lH5z1tPT0hui4Btz4CDWleg3jR</a></li><li><a href="https://srtip.ae/" target="_blank" rel="noopener noreferrer">https://srtip.ae/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/digit-digital-investment-grants-for-innovation-and-transformation.html">DIGIT - Digital Investment Grants for Innovation and Transformation</a></h3>
-    <p>Ards and North Down Borough Council launched digital transformation capital grants ranging from £5,000 to £20,000 (covering up to 70% of costs) for local businesses to adopt emerging technologies such as IoT, automation, and big data analytics.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHXw96PgwZes0cTxT1WbLTdHbumeFUHu6ircPcciyvzRzgQYF_UihBWaMib_llZejS2iO5rVJCuPQjhSkxeehE1hq63TfKPRNJC5uaHiEDTJxx1MzQvviUcuWWe1hPiDTuet1TMpfkKZk6KoiDKrxbfFEDfg==" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/grants-for-start-ups-in-europe-the-uk-us-2026-list.html">Grants for Start-ups in Europe, the UK &amp; US (2026 List)</a></h3>
+    <p>An overview of active equity-free innovation grants and public funding instruments across Europe, the UK, and North America for December 2026.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.ardsandnorthdown.gov.uk/business/business-support/digit" target="_blank" rel="noopener noreferrer">https://www.ardsandnorthdown.gov.uk/business/business-support/digit</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/sharjah-advanced-industrial-ai-accelerator-2027.html">Sharjah Advanced Industrial AI Accelerator 2027</a></h3>
-    <p>Organized by the Sharjah Research Technology and Innovation Park in the UAE, this global open call targets businesses with industrial AI technology seeking commercial validation and growth, offering a total cash prize pool of $100,000.</p>
-    <p class="muted">2026-12-08 · verified · medium</p>
-    <ul class="sources"><li><a href="https://startupfunds.in/startup-grants-for-profit-stage-startups-india" target="_blank" rel="noopener noreferrer">https://startupfunds.in/startup-grants-for-profit-stage-startups-india</a></li><li><a href="https://www.srtip.ae/" target="_blank" rel="noopener noreferrer">https://www.srtip.ae/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/startup/space-clusters-infrastructure-fund-call-for-outline-proposals.html">Space Clusters Infrastructure Fund - Call for Outline Proposals</a></h3>
-    <p>The UK Space Agency updated its call for outline proposals under the Space Clusters Infrastructure Fund, providing a total of £37 million in match-funded grants for regional research, innovation, and infrastructure development.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.gov.uk/government/collections/apply-for-funding-space-related-rd-innovation-and-education" target="_blank" rel="noopener noreferrer">https://www.gov.uk/government/collections/apply-for-funding-space-related-rd-innovation-and-education</a></li></ul>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHXw96PgwZes0cTxT1WbLTdHbumeFUHu6ircPcciyvzRzgQYF_UihBWaMib_llZejS2iO5rVJCuPQjhSkxeehE1hq63TfKPRNJC5uaHiEDTJxx1MzQvviUcuWWe1hPiDTuet1TMpfkKZk6KoiDKrxbfFEDfg==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHXw96PgwZes0cTxT1WbLTdHbumeFUHu6ircPcciyvzRzgQYF_UihBWaMib_llZejS2iO5rVJCuPQjhSkxeehE1hq63TfKPRNJC5uaHiEDTJxx1MzQvviUcuWWe1hPiDTuet1TMpfkKZk6KoiDKrxbfFEDfg==</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHXw96PgwZes0cTxT1WbLTdHbumeFUHu6ircPcciyvzRzgQYF_UihBWaMib_llZejS2iO5rVJCuPQjhSkxeehE1hq63TfKPRNJC5uvWWe1hPiDTuet1TMpfkKZk6KoiDKrxbfFEDfg==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHXw96PgwZes0cTxT1WbLTdHbumeFUHu6ircPcciyvzRzgQYF_UihBWaMib_llZejS2iO5rVJCuPQjhSkxeehE1hq63TfKPRNJC5uvWWe1hPiDTuet1TMpfkKZk6KoiDKrxbfFEDfg==</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" alt="Government schemes for startups with Startup India logo, policy documents and a government building"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Government schemes for startups with Startup India logo, policy documents and a government building</div>
+    <figcaption>Overview of active government schemes, tax benefits, and compliance requirements for startups in December 2026. — <a href="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/startup/government-schemes-for-startups-what-is-open-in-december-2026.html">Government Schemes for Startups: What Is Open in December 2026</a></h3>
+    <p>An exhaustive mapping of active and closed public schemes for startups in December 2026, highlighting open pillars like DPIIT recognition, collateral-free credit guarantees, tax holidays, and prototype grants.</p>
+    <p class="muted">2026-12-09 · verified · high</p>
+    <ul class="sources"><li><a href="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" target="_blank" rel="noopener noreferrer">https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg</a></li><li><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></li></ul>
   </article></div>
     </section><aside class="ad" aria-label="Footer ad">
     <span>Sponsored</span>
@@ -261,4 +459,24 @@
       data-ad-slot="4637205736" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside></main><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer></body></html>
+  </aside>
+</main></div><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer><script>
+    (function () {
+      const loader = document.getElementById('woof-loader');
+      if (!loader) return;
+      const finish = function () {
+        loader.classList.add('loader-finished');
+        window.setTimeout(function () {
+          loader.remove();
+          document.documentElement.classList.add('page-ready');
+        }, 450);
+      };
+      if (document.readyState === 'complete') {
+        window.setTimeout(finish, 320);
+      } else {
+        window.addEventListener('load', function () {
+          window.setTimeout(finish, 320);
+        }, { once: true });
+      }
+    }());
+  </script></body></html>

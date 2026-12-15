@@ -16,269 +16,697 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Project Woof — Security News">
   <meta name="twitter:description" content="Latest security news, problems, opportunities, and government schemes for India and globally.">
+  <meta property="og:image" content="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)">
+  <meta property="og:image:alt" content="Kotak Mahindra Bank corporate building and digital interface representation">
+  <meta name="twitter:image" content="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)">
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Woof — Security News","description":"Latest security news, problems, opportunities, and government schemes for India and globally.","url":"https://woof.blindmonk.in/security/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Woof — Security News","description":"Latest security news, problems, opportunities, and government schemes for India and globally.","url":"https://woof.blindmonk.in/security/","image":"https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)"}</script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL747X5V"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7129718359200150" crossorigin="anonymous"></script>
   <style>
-    :root{--bg:#f5f5f7;--surface:#fff;--text:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--border:#d2d2d7}
-    [data-theme=dark]{--bg:#000;--surface:#1c1c1e;--text:#f5f5f7;--muted:#a1a1a6;--accent:#0a84ff;--border:#38383a}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55}
-    a{color:var(--accent)}header{position:sticky;top:0;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-    nav{max-width:1180px;margin:auto;padding:12px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-    nav strong{margin-right:auto;font-size:1.1rem}.container{max-width:1180px;margin:auto;padding:28px 20px 60px}.hero,.card,.ad{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px;margin:18px 0}
-    .hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;border-radius:999px;background:var(--accent);color:#fff;padding:3px 9px;font-size:.75rem;margin-right:6px}
-    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase}
-    .sources{padding-left:20px}.resolution{border-left:4px solid #ff453a;padding-left:18px}
-    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted)}@media(max-width:600px){.container{padding:18px 12px}.hero,.card,.ad{padding:18px}}
+    :root{--bg:#f4f3ef;--surface:#fff;--text:#171717;--muted:#666;--accent:#b91c1c;--border:#dedbd4;--ink:#111}
+    [data-theme=dark]{--bg:#101010;--surface:#181818;--text:#f5f5f5;--muted:#aaa;--accent:#ff4d4d;--border:#333}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+    .page-shell{opacity:0;transform:translateY(12px)}.page-ready .page-shell{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+    .woof-loader{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;background:#111;color:#fff;transition:opacity .45s ease,visibility .45s ease}
+    .woof-loader.loader-finished{opacity:0;visibility:hidden}.loader-mark{position:relative;width:92px;height:92px;display:grid;place-items:center}
+    .loader-letter{font-family:Arial,sans-serif;font-size:2.7rem;font-weight:900;letter-spacing:-.08em;animation:loader-pulse 1.2s ease-in-out infinite}
+    .loader-ring{position:absolute;inset:0;border:2px solid rgba(255,255,255,.18);border-top-color:#ff4d4d;border-radius:50%;animation:loader-spin 1s linear infinite}
+    .woof-loader p{margin:18px 0 2px;font-family:Arial,sans-serif;font-size:1.15rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .loader-caption{color:#aaa;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+    @keyframes loader-spin{to{transform:rotate(360deg)}}@keyframes loader-pulse{50%{transform:scale(.88);opacity:.72}}
+    a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}.news-header{background:var(--surface);border-bottom:1px solid var(--border)}
+    .news-header nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-family:Arial,sans-serif}
+    .news-header nav strong{margin-right:auto;font-family:Georgia,serif;font-size:1.8rem;letter-spacing:-.04em}.news-header a{font-size:.82rem;font-weight:700;text-transform:uppercase;transition:color .25s ease,transform .25s ease}
+    .news-header a:hover{color:var(--accent);transform:translateY(-2px)}
+    .container{max-width:1180px;margin:auto;padding:26px 20px 60px}.news-masthead{border-bottom:4px solid var(--ink);padding-bottom:18px;margin-bottom:22px}
+    .news-masthead h1{font-size:clamp(2.4rem,6vw,5rem);line-height:.95;margin:.15em 0;letter-spacing:-.055em}.kicker{font-family:Arial,sans-serif;color:var(--accent);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+    .hero,.card,.ad{background:var(--surface);border:1px solid var(--border);padding:22px;margin:18px 0}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}
+    .muted{color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}.grid,.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;color:var(--accent);font-family:Arial,sans-serif;font-size:.69rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-right:8px}
+    .news-card{background:var(--surface);border-top:3px solid var(--ink);padding:16px 0 20px;transition:transform .35s ease,box-shadow .35s ease}.news-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.09)}.news-card h3{font-size:1.35rem;line-height:1.2;margin:.7em 0}.news-card p{margin:.5em 0}
+    .article-image{margin:0;overflow:hidden;background:#e5e1d8}.article-image img{display:block;width:100%;height:220px;object-fit:cover;transition:transform .7s ease}.article-image:hover img{transform:scale(1.035)}.article-image.lead-image img{height:440px}.article-image.side-image img{height:180px}.article-image.article-lead-image img{height:470px}
+    .article-image figcaption{padding:8px 10px;color:var(--muted);font-family:Arial,sans-serif;font-size:.72rem}.image-placeholder{display:none;min-height:220px;place-items:center;padding:30px;text-align:center;color:var(--muted);font-family:Arial,sans-serif}
+    .article-image.image-failed .image-placeholder{display:grid}.article-image.image-failed img{display:none}.article-image:not(:has(img)) .image-placeholder{display:grid}
+    .lead-story{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.8fr);background:var(--surface);border-top:5px solid var(--accent);margin:22px 0;animation:reveal-up .65s ease both}.lead-story .story-copy{padding:24px}.lead-story h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.03;margin:.35em 0}.side-story{display:grid;grid-template-columns:180px 1fr;background:var(--surface);border-top:2px solid var(--border);padding:16px 0}
+    .topic-update-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}.topic-update-card{background:var(--surface);border-top:4px solid var(--ink);padding:22px;animation:reveal-up .65s ease both}.topic-update-card:nth-child(2){animation-delay:.08s}.topic-update-card:nth-child(3){animation-delay:.16s}.topic-update-card h2{font-size:1.65rem;line-height:1.15;margin:.35em 0}.update-list{padding-left:20px}.update-list li{margin:10px 0;padding-left:4px}
+    .article-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);background:var(--surface);border-top:5px solid var(--accent);margin-bottom:22px;animation:reveal-up .65s ease both}.article-heading{padding:28px}.article-heading h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1;margin:.35em 0}.article-heading p{font-size:1.12rem}
+    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-family:Arial,sans-serif;font-size:.7rem;text-transform:uppercase}
+    .sources{padding-left:20px}.resolution{border-left:4px solid var(--accent);padding-left:18px}.ai-summary{border-left:4px solid var(--ink)}
+    .blindmonk-help{border-left:4px solid #0f766e}.blindmonk-help ul{padding-left:20px}.blindmonk-help li{margin:8px 0}
+    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}
+    @keyframes reveal-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-shell,.lead-story,.topic-update-card,.article-hero{transition:none!important;animation:none!important}.woof-loader{display:none}.news-card,.article-image img,.news-header a{transition:none!important}}
+    @media(max-width:760px){.lead-story,.article-hero{grid-template-columns:1fr}.article-image.lead-image img,.article-image.article-lead-image img{height:300px}.article-heading{padding:20px}.side-story{grid-template-columns:130px 1fr}.news-header nav strong{width:100%}.container{padding:18px 12px}.topic-update-grid{grid-template-columns:1fr}}
   </style>
 </head><body>
-<header><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container"><section class="hero"><h1>Project Woof — Security News</h1><p>Updated 2026-12-15T04:19:11.724Z. India and global searches are kept separate.</p></section>
-<section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
+<div id="woof-loader" class="woof-loader" role="status" aria-live="polite" aria-label="Loading Project Woof">
+    <div class="loader-mark" aria-hidden="true">
+      <span class="loader-letter">W</span>
+      <span class="loader-ring"></span>
+    </div>
+    <p>Project Woof</p>
+    <span class="loader-caption">Gathering today’s intelligence</span>
+  </div>
+<div class="page-shell">
+<header class="news-header"><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container">
+  <section class="news-masthead"><p class="kicker">security desk</p><h1>Project Woof — Security News</h1><p>Updated 2026-12-15T05:30:57.660Z. India and global searches are kept separate.</p></section>
+  <section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
     <h2>AI-readable summary</h2>
     <p>Latest security news, problems, opportunities, and government schemes for India and globally.</p>
-  </section><aside class="ad" aria-label="Top display ad">
+  </section>
+  <aside class="ad" aria-label="Top display ad">
     <span>Sponsored</span>
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7129718359200150"
       data-ad-slot="9431588609" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside><section class="card"><h2>india · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/security/mha-s-i4c-and-state-police-conduct-nationwide-crackdown-on-malicious-apk-cybercr.html">MHA&#39;s I4C and State Police Conduct Nationwide Crackdown on Malicious APK Cybercrime Syndicates</a></h3>
-    <p>The Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs, in coordination with state police forces, carried out synchronised raids across 38 locations in 8 states, arresting 49 individuals involved in distributing malicious Android APK files disguised as government service or utility apps, which accounted for over 26,000 complaints and Rs 133 crore in losses in 2026.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2303492" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleasePage.aspx?PRID=2303492</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/security/microsoft-azure-cloud-outages-disrupt-operations-and-force-flight-cancellations-.html">Microsoft Azure Cloud Outages Disrupt Operations and Force Flight Cancellations in India</a></h3>
-    <p>Microsoft&#39;s Azure cloud computing service suffered disruptions that caused operational headwinds in India, leading India&#39;s largest airline, IndiGo, to cancel nearly 300 flights after passenger check-in and scheduling systems were impacted.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.theguardian.com/business/2026/dec/14/microsoft-outages-cancel-flights-in-india-and-disrupt-range-of-services-in-europe" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/business/2026/dec/14/microsoft-outages-cancel-flights-in-india-and-disrupt-range-of-services-in-europe</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/security/tcs-flags-quantum-computing-and-ai-risks-calls-for-enterprise-wide-cyber-resilie.html">TCS Flags Quantum Computing and AI Risks, Calls for Enterprise-Wide Cyber Resilience</a></h3>
-    <p>Tata Consultancy Services (TCS) filed disclosures with stock exchanges urging enterprises to transition toward quantum-safe cryptography and build rigorous cyber resilience capabilities to combat compounding vulnerabilities driven by AI and quantum computing convergence.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://legal.economictimes.indiatimes.com/news/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience/136737289" target="_blank" rel="noopener noreferrer">https://legal.economictimes.indiatimes.com/news/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience/136737289</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/security/india-orders-whatsapp-telegram-and-signal-to-bind-accounts-to-sims-from-january-.html">India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</a></h3>
-    <p>The Ministry of Communications in India has mandated that major instant messaging applications like WhatsApp, Telegram, and Signal implement automated SIM binding for new and existing accounts starting January 1, 2027, to mitigate phishing, scams, and online fraud.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwnvXQd8tahfdFOr1hcAkkYuNKC0lc19hJF5Uo3lsM992bVEyhtA6n3PhFvHHXCXBWZIHDmBKBB3K_d-GJtSuFdQ4zrtP4Yt7f8O_6C6AkqXUlcEV8jh1R6QNDi5EmiXK4P5Cu-4-xMGnaE9gYnQjOPyzoZzGgxul7uQxbGXg=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwnvXQd8tahfdFOr1hcAkkYuNKC0lc19hJF5Uo3lsM992bVEyhtA6n3PhFvHHXCXBWZIHDmBKBB3K_d-GJtSuFdQ4zrtP4Yt7f8O_6C6AkqXUlcEV8jh1R6QNDi5EmiXK4P5Cu-4-xMGnaE9gYnQjOPyzoZzGgxul7uQxbGXg=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
+  </aside>
+  <article class="lead-story">
+    <figure class="article-image lead-image">
+    <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)" alt="Kotak Mahindra Bank corporate building and digital interface representation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Kotak Mahindra Bank corporate building and digital interface representation</div>
+    <figcaption>Kotak Mahindra Bank is doubling its cybersecurity budget allocation to address rising AI-driven threats. — <a href="https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500201_1.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <div class="story-copy">
+      <span class="tag">security</span><span class="tag">india</span>
+      <h2><a href="/security/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-i.html">Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify</a></h2>
+      <p>Kotak Mahindra Bank announced plans to elevate its cybersecurity allocation to 20% of its total technology budget, scaling up protection against sophisticated AI-led threats.</p>
+      <p class="muted">2026-12-15 · verified</p>
+    </div>
+  </article>
+  <section class="card"><h2>india · latestNews</h2>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)" alt="Kotak Mahindra Bank corporate building and digital interface representation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Kotak Mahindra Bank corporate building and digital interface representation</div>
+    <figcaption>Kotak Mahindra Bank is doubling its cybersecurity budget allocation to address rising AI-driven threats. — <a href="https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500201_1.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
     <h3><a href="/security/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-i.html">Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify</a></h3>
-    <p>Kotak Mahindra Bank announced plans to double its cybersecurity allocation from 10% to 20% of its total technology budget to enhance vendor management, cloud security, and defenses against sophisticated AI-driven cyberattacks.</p>
+    <p>Kotak Mahindra Bank announced plans to elevate its cybersecurity allocation to 20% of its total technology budget, scaling up protection against sophisticated AI-led threats.</p>
     <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFqf2CbcA5C6jxj7nRcjFQvD-8SqvpI29Evd10BfymmTuvtgTfaHVsGNw6jXqWomkqI1WLFHi7Shp-nlyGgU6ZBIK3XcSPHw7PaamagX13Qg77MxlimmzRgA0e9Eg4EecVJNWI4CipySBBMHrZfiVq20QSku9beSa2R9utm8UcsNgsrnSBSIOhYbCCeo-h5m3BOi3a0ey4qGOAaa43z5aP4D0WmVCsEmKur0xiXxyGLjsQnceNHPF6-spzYAjEk0O_o3dpuLpso2H8j3-cDSEktCCAS8ZerzOXUqYJGvJlg_o2x_-" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFqf2CbcA5C6jxj7nRcjFQvD-8SqvpI29Evd10BfymmTuvtgTfaHVsGNw6jXqWomkqI1WLFHi7Shp-nlyGgU6ZBIK3XcSPHw7PaamagX13Qg77MxlimmzRgA0e9Eg4EecVJNWI4CipySBBMHrZfiVq20QSku9beSa2R9utm8UcsNgsrnSBSIOhYbCCeo-h5m3BOi3a0ey4qGOAaa43z5aP4D0WmVCsEmKur0xiXxyGLjsQnceNHPF6-spzYAjEk0O_o3dpuLpso2H8j3-cDSEktCCAS8ZerzOXUqYJGvJlg_o2x_-</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <ul class="sources"><li><a href="https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500201_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500201_1.html</a></li><li><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener noreferrer">https://www.cert-in.org.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/thumb/msid-136737289,imgsize-44632,width-1200,height=627,overlay-etlegal,resizemode-75/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience.jpg" alt="TCS corporate briefing and digital security representation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">TCS corporate briefing and digital security representation</div>
+    <figcaption>TCS stresses the urgent necessity of adopting quantum-safe cryptography and enterprise cyber resilience. — <a href="https://legal.economictimes.indiatimes.com/news/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience/136737289" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
     <h3><a href="/security/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resil.html">TCS flags growing quantum computing threat, calls for enterprise-wide cyber resilience</a></h3>
-    <p>Tata Consultancy Services (TCS) filed a presentation with stock exchanges urging enterprises to transition to quantum-safe cryptography and treat cyber resilience as a core business capability amid compounding AI and quantum risks.</p>
+    <p>Tata Consultancy Services urged global enterprises to embrace cryptographic transformation and post-quantum security to guard against impending computational disruptions.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDDxsspw5ejlE6ZWPGefYXBe3FRADHyapxInRcTI6SRgt3ewV9lkPI5BR5mpbl5XEBEoiO40UinUWZrInmY3UPl_TpA3HjnhXCM7SFIeEBlQZm6R77HQMGpv37C63GfYITL4XLX8lGBaWCvoj46HS3ML1IZJw1IIZ9plh9wEJ7I4RkxpaA4Oyt7Qh6d8wMAv0EM3cNFAAQc2p6GMChn4oIcUOX-xPDBHRDhmNlxDs_vQuLK36c-YKBie_GZ0vW_SggYDhs2Q9sMlNqF4NN-Xq0I0ozyh_ZYmk=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDDxsspw5ejlE6ZWPGefYXBe3FRADHyapxInRcTI6SRgt3ewV9lkPI5BR5mpbl5XEBEoiO40UinUWZrInmY3UPl_TpA3HjnhXCM7SFIeEBlQZm6R77HQMGpv37C63GfYITL4XLX8lGBaWCvoj46HS3ML1IZJw1IIZ9plh9wEJ7I4RkxpaA4Oyt7Qh6d8wMAv0EM3cNFAAQc2p6GMChn4oIcUOX-xPDBHRDhmNlxDs_vQuLK36c-YKBie_GZ0vW_SggYDhs2Q9sMlNqF4NN-Xq0I0ozyh_ZYmk=</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/security/cert-in-vulnerability-notes-and-advisories-issued.html">CERT-In Vulnerability Notes and Advisories Issued</a></h3>
-    <p>The Indian Computer Emergency Response Team (CERT-In) issued multiple vulnerability notes and advisories covering cross-site scripting bugs, range extender flaws, and browser vulnerabilities to prompt emergency patching across Indian networks.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl-JosmnK5cHxvtOedd6SOv-Nd1XIvNWrbPMMaGypcTahdtpHTZ4Maz5CxUrBMQJV_llmYEkQQZNaKNPhdwglz4303C5NmQqJw5Tedj1YteA==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl-JosmnK5cHxvtOedd6SOv-Nd1XIvNWrbPMMaGypcTahdtpHTZ4Maz5CxUrBMQJV_llmYEkQQZNaKNPhdwglz4303C5NmQqJw5Tedj1YteA==</a></li><li><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener noreferrer">https://www.cert-in.org.in/</a></li></ul>
+    <ul class="sources"><li><a href="https://legal.economictimes.indiatimes.com/news/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience/136737289" target="_blank" rel="noopener noreferrer">https://legal.economictimes.indiatimes.com/news/corporate-business/tcs-flags-growing-quantum-computing-threat-calls-for-enterprise-wide-cyber-resilience/136737289</a></li><li><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener noreferrer">https://www.cert-in.org.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://cf-images.assettype.com/newindianexpress%2F2026-12-13%2F5jit560m%2Fcyberattack.jpg?rect=0%2C0%2C490%2C276&amp;w=480&amp;auto=format%2Ccompress&amp;fit=max" alt="Representational cybersecurity investigation and digital forensics concept"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Representational cybersecurity investigation and digital forensics concept</div>
+    <figcaption>CBI arrests three suspects in connection with an AI-enabled Rs 26-crore cyberattack on a fintech company. — <a href="https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company-by-cbi.html">3 held in AI-enabled Rs 26-crore cyberattack on fintech company by CBI</a></h3>
+    <p>The Central Bureau of Investigation arrested three individuals across multiple states following a sophisticated AI-enabled cyber fraud resulting in a Rs 26-crore loss.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company" target="_blank" rel="noopener noreferrer">https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company</a></li><li><a href="https://cbi.gov.in/" target="_blank" rel="noopener noreferrer">https://cbi.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://i.guim.co.uk/img/media/dd13f580b047c9fd5eaf6d9f523747e53a1c54b2/0_0_4444_3554/master/4444.jpg?width=465&amp;dpr=1&amp;s=none&amp;crop=none" alt="Business travelers and airline operational desks during a technology outage"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Business travelers and airline operational desks during a technology outage</div>
+    <figcaption>Microsoft Azure cloud disruptions led to massive flight cancellations for IndiGo across India. — <a href="https://www.theguardian.com/world/2026/dec/14/monday-microsoft-outages-cancel-flights-india-europe" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/microsoft-outages-cancel-flights-in-india-and-disrupt-range-of-services-in-europ.html">Microsoft outages cancel flights in India and disrupt range of services in Europe</a></h3>
+    <p>A significant technical disruption impacting Microsoft Azure cloud services forced IndiGo airline to cancel nearly 300 flights across India.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.theguardian.com/world/2026/dec/14/monday-microsoft-outages-cancel-flights-india-europe" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/world/2026/dec/14/monday-microsoft-outages-cancel-flights-india-europe</a></li><li><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener noreferrer">https://www.cert-in.org.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png" alt="Press Information Bureau emblem and government initiative banner"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Press Information Bureau emblem and government initiative banner</div>
+    <figcaption>MHA&#39;s I4C coordinates multi-state raids resulting in 49 arrests for malicious Android APK cyber fraud. — <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2210086" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/mha-s-i4c-cracks-down-on-cybercrime-syndicates-distributing-malicious-android-ap.html">MHA&#39;s I4C cracks down on cybercrime syndicates distributing malicious Android APK files across 8 states</a></h3>
+    <p>The Indian Cyber Crime Coordination Centre executed synchronized raids across eight states, arresting 49 individuals tied to fake government app scams.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2210086" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleasePage.aspx?PRID=2210086</a></li><li><a href="https://pib.gov.in/" target="_blank" rel="noopener noreferrer">https://pib.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797302535-9307.jpg?im=FitAndFill=(826,465)" alt="Kotak Mahindra Bank building"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Kotak Mahindra Bank building</div>
+    <figcaption>Kotak Mahindra Bank scales up its cybersecurity resource allocation. — <a href="https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500350_1.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise.html">Kotak Mahindra Bank to double cybersecurity budget as AI attacks rise</a></h3>
+    <p>Kotak Mahindra Bank announced plans to double its cybersecurity budget allocation to 20 percent of its overall technology budget to counter surging AI-powered threats.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500350_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify-126121500350_1.html</a></li><li><a href="https://www.business-standard.com/" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://d3lzcn6mbbadaf.cloudfront.net/media/details/ANI-20261214123339.jpg" alt="Cybersecurity expert Pavan Duggal discussing cyber laws"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Cybersecurity expert Pavan Duggal discussing cyber laws</div>
+    <figcaption>Cybersecurity expert Pavan Duggal calls for dedicated Indian cyber legislation. — <a href="https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-%20terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031st/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber.html">Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws</a></h3>
+    <p>Cybersecurity expert Pavan Duggal noted that recent prolonged global infrastructure outages may indicate coordinated cyber attacks and called for dedicated Indian cyber terrorism legislation.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-%20terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031st/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-%20terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031st/</a></li><li><a href="https://www.aninews.in/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · problems</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/security/ai-speeds-up-cyberattacks-on-indian-businesses-in-2026.html">AI Speeds Up Cyberattacks On Indian Businesses In 2026</a></h3>
-    <p>Recent analyses show that Indian businesses faced an evolving threat landscape in 2026 where attackers increasingly weaponized artificial intelligence to automate reconnaissance, execute targeted phishing campaigns, and launch autonomous offensive frameworks against corporate payment and operational workflows.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://cf-images.assettype.com/newindianexpress%2F2026-12-13%2F5jit560m%2Fcyberattack.jpg?rect=0%2C0%2C490%2C276&amp;w=480&amp;auto=format%2Ccompress&amp;fit=max" alt="Cyberattack concept representation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Cyberattack concept representation</div>
+    <figcaption>Representational image of a cyberattack investigation. — <a href="https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/cbi-arrests-three-in-rs-26-crore-ai-enabled-cyberattack-on-indian-fintech-compan.html">CBI Arrests Three in Rs 26-Crore AI-Enabled Cyberattack on Indian Fintech Company</a></h3>
+    <p>The Central Bureau of Investigation (CBI) arrested three individuals following an AI-enabled cyberattack targeting an Indian fintech firm that siphoned off over Rs 26 crore.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company" target="_blank" rel="noopener noreferrer">https://www.newindianexpress.com/nation/2026/Dec/13/3-held-in-ai-enabled-rs-26-crore-cyberattack-on-fintech-company</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500224_1.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-driven-threats-surge.html">Kotak Mahindra Bank to Double Cybersecurity Budget as AI-Driven Threats Surge</a></h3>
+    <p>Kotak Mahindra Bank announced plans to double its technology budget allocation for cybersecurity from 10% to 20% to combat rising AI-driven cyber threats.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500224_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500224_1.html</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://d3lzcn6mbbadaf.cloudfront.net/media/details/ANI-20261214123339.jpg" alt="Pavan Duggal cybersecurity expert speaking"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Pavan Duggal cybersecurity expert speaking</div>
+    <figcaption>Cybersecurity expert Pavan Duggal calling for dedicated cyber laws in India. — <a href="https://www.aninews.in/news/world/asia/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214180301/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/prolonged-global-outages-and-ai-threats-spark-calls-for-dedicated-cyber-legislat.html">Prolonged Global Outages and AI Threats Spark Calls for Dedicated Cyber Legislation in India</a></h3>
+    <p>Cybersecurity expert Pavan Duggal warned that recent prolonged digital outages could indicate coordinated cyber terrorism, urging India to enact dedicated cyber resilience and AI laws.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.businessworld.in/article/ai-speeds-up-cyberattacks-on-indian-businesses-in-2026-554477" target="_blank" rel="noopener noreferrer">https://www.businessworld.in/article/ai-speeds-up-cyberattacks-on-indian-businesses-in-2026-554477</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/security/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber.html">Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert</a></h3>
-    <p>Recent major infrastructure and banking disruptions in India have led legal and cybersecurity experts to call for dedicated standalone legislation covering cybersecurity, cyber resilience, and artificial intelligence, pointing out that current frameworks under the 2000 Information Technology Act are inadequate for managing complex cloud and cyber-terror threats.</p>
+    <ul class="sources"><li><a href="https://www.aninews.in/news/world/asia/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214180301/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/world/asia/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214180301/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHrVUwP7EsOupm_M8YMFNq4hu-04g8iLTTi-1ee0YHamfMQSZbwqV0ZlWBaFfrEpoDtO-R5IdDAe7eK0NggUo-LRl847lwFxo8Xy-CxUJQVS7E0GrGeJMSG1RV8pQZL2SpKCL6hSI535wUIK39wmwh8YuEUt_IpI8kSms093S_VAplHmjdkudkWLl49icQjm-AVpkuUbdUab5299WOIZq7ZvHOWXJbxhQPJzHgdVyWDpayZPx4UGQyK3iWD0z9A1Di4RdGAqs=" alt="Digital banking security and cloud infrastructure vulnerability in India"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Digital banking security and cloud infrastructure vulnerability in India</div>
+    <figcaption>Kotak Mahindra Bank fast-tracks defensive spending after cloud infrastructure alerts. — <a href="https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500207_1.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/kotak-mahindra-bank-suspends-services-following-cloud-security-disruption-plans-.html">Kotak Mahindra Bank Suspends Services Following Cloud Security Disruption, Plans to Double Cybersecurity Budget</a></h3>
+    <p>Kotak Mahindra Bank temporarily suspended core digital banking services after suspicious cloud infrastructure activity, prompting a strategic overhaul to double its tech security budget to 20%.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500207_1.html" target="_blank" rel="noopener noreferrer">https://www.business-standard.com/industry/news/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500207_1.html</a></li><li><a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-suspends-banking-services-after-suspected-cyber-breach-restores-operations/articleshow/116174780.cms" target="_blank" rel="noopener noreferrer">https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-suspends-banking-services-after-suspected-cyber-breach-restores-operations/articleshow/116174780.cms</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://d3lzcn6mbbadaf.cloudfront.net/media/details/ANI-20261214123339.jpg" alt="Pavan Duggal discussing cybersecurity and cyber terrorism concerns in India"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Pavan Duggal discussing cybersecurity and cyber terrorism concerns in India</div>
+    <figcaption>Legal experts urge dedicated Indian legislation for cloud resilience and AI governance. — <a href="https://www.aninews.in/news/business/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031-1" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/experts-warn-prolonged-global-cloud-outages-highlight-cyber-terror-risks-and-dem.html">Experts Warn Prolonged Global Cloud Outages Highlight Cyber Terror Risks and Demand Dedicated Indian Cyber Laws</a></h3>
+    <p>Cybersecurity legal experts highlight that prolonged global infrastructure outages affecting cloud storage and communication networks necessitate dedicated cyber legislation and classification of cloud platforms as Critical Information Infrastructure.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214180301" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214180301</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/security/shortage-of-skilled-talent-hinders-ai-adoption-for-cyber-defense-in-india.html">Shortage of Skilled Talent Hinders AI Adoption for Cyber Defense in India</a></h3>
-    <p>According to the Data Security Council of India&#39;s (DSCI) &#39;Indian Cyber Security Services Landscape 2026&#39; report launched at the Annual Information Security Summit 2026, a severe shortage of skilled employees has emerged as the single biggest obstacle to adopting advanced AI models for cyber defense, cited by 84% of surveyed respondents.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://etimg.etb2bimg.com/thumb/msid-136640953,imgsize-1947836,width-1200,height=627,overlay-etciso,resizemode-75/corporate/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27.jpg" target="_blank" rel="noopener noreferrer">https://etimg.etb2bimg.com/thumb/msid-136640953,imgsize-1947836,width-1200,height=627,overlay-etciso,resizemode-75/corporate/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27.jpg</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/security/experts-warn-of-coordinated-cyber-threats-and-urge-dedicated-cyber-resilience-la.html">Experts Warn of Coordinated Cyber Threats and Urge Dedicated Cyber Resilience Laws in India</a></h3>
-    <p>Following recent global infrastructure and cloud disruptions affecting services like Microsoft Azure and Meta platforms, cybersecurity experts in India have warned that prolonged outages point toward potential coordinated attacks by state and non-state actors, highlighting the limitation that current incidents are still addressed primarily under the aging Information Technology Act of 2000 rather than specialized cyber resilience frameworks.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214123339" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/national/general-news/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert20261214123339</a></li></ul>
+    <ul class="sources"><li><a href="https://www.aninews.in/news/business/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031-1" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/business/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert2026121418031-1</a></li><li><a href="https://www.tribuneindia.com/news/business/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert/" target="_blank" rel="noopener noreferrer">https://www.tribuneindia.com/news/business/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/india-s-cyber-security-services-market-to-reach-26-65-billion-in-fy27.html">India&#39;s cyber security services market to reach $26.65 billion in FY27</a></h3>
-    <p>According to a report released by the Data Security Council of India (DSCI) at the 21st Annual Information Security Summit (AISS) 2026, India&#39;s cybersecurity services market is projected to expand to $26.65 billion in FY27 up from $21.29 billion in FY26, driven by rising digital adoption and growing demand for AI security specialists.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpGJrQ9ch_dTvjm8nv1Adb_Z9AH-nbMlhbm0q5gvpMHwFLS5FHNvBNQFPpuk1msJbpSXeNizUDjejviw1U2bM02VEdcxEh3X_gYEcn-iw9AeNs-vjAGg2pvG3hup44iM2nU1giK2cQeMGrNoSzWoZ3f709AbryNIktjvDoP-s98oTfyYT8eMPnKElzUEMZxhHSjtNki34uW8M4ok7yQ4erqNcDN_a1TSdzwCKorPAsbnf5ednkmIKBUVrhEqSb" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpGJrQ9ch_dTvjm8nv1Adb_Z9AH-nbMlhbm0q5gvpMHwFLS5FHNvBNQFPpuk1msJbpSXeNizUDjejviw1U2bM02VEdcxEh3X_gYEcn-iw9AeNs-vjAGg2pvG3hup44iM2nU1giK2cQeMGrNoSzWoZ3f709AbryNIktjvDoP-s98oTfyYT8eMPnKElzUEMZxhHSjtNki34uW8M4ok7yQ4erqNcDN_a1TSdzwCKorPAsbnf5ednkmIKBUVrhEqSb</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/2-cybersecurity-stocks-for-a-rs-1-2-lakh-cr-market-one-eyes-quantum-security-for.html">2 cybersecurity stocks for a Rs 1.2 lakh cr market. One eyes quantum security for banks</a></h3>
-    <p>Emerging growth markets around post-quantum cryptography and specialized security models are creating fresh revenue streams and business opportunities for Indian cybersecurity firms catering to banking infrastructure.</p>
-    <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdh03Mqr_ju6kxValaoLtmEwgMyUGYMTcIsUl58iuTsb30Oh7EBXQeZHghbf0o7VO1AXA122OAa1xyYCgZvKaiRGvIOdvzUkha2YWVdsm1PpRm3lAO4d82o7kfDDW37eypnh6KPIPLU3q6p9Cv5jvl46XFebQtnurISi09gs99eHRuM4AJSeHqiJrC8gJPZgkW7bcOByh1gA1rXpu-rA_coy85x3aoylEITKy9coW3nw9C0cHbMeULDqq-GDZeyXvLNuq7bnC2ewR2yKiQ" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdh03Mqr_ju6kxValaoLtmEwgMyUGYMTcIsUl58iuTsb30Oh7EBXQeZHghbf0o7VO1AXA122OAa1xyYCgZvKaiRGvIOdvzUkha2YWVdsm1PpRm3lAO4d82o7kfDDW37eypnh6KPIPLU3q6p9Cv5jvl46XFebQtnurISi09gs99eHRuM4AJSeHqiJrC8gJPZgkW7bcOByh1gA1rXpu-rA_coy85x3aoylEITKy9coW3nw9C0cHbMeULDqq-GDZeyXvLNuq7bnC2ewR2yKiQ</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/india-s-cyber-security-services-market-projected-to-reach-26-65-billion-in-fy27.html">India&#39;s Cyber Security Services Market Projected to Reach $26.65 Billion in FY27</a></h3>
-    <p>At the 21st Annual Information Security Summit (AISS) 2026, the Data Security Council of India (DSCI) released its latest landscape report estimating the Indian cyber security services market at $21.29 billion in FY2026, heading toward $26.65 billion in FY27. Driven by widespread digital adoption and rising threat vectors, 81 percent of surveyed service providers anticipate escalating demand for specialized artificial intelligence (AI) security talent.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHokfbO0PMmnyxGXVemFW-aeyl9FS9LGjTEr0RZEQrKb6I_p_3nwvDi5cPZNVrorMu0hxp6uk1WCFk3TB-b4NE24evo9xhLm0X47aPHAWIy16WOhLpCI9uebSPFx40FR7tMcv-cjAdWBSa-X304cirHWMIeK5OvU3Htw8Cy9I8VkY5jMmtPdY26PxpKMaf7r3_Qajtc3th8yZiqf3E5FqRrIt3ph-zD7j1yi-R63ENm3CshlXMXUHzzim4AErlD" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHokfbO0PMmnyxGXVemFW-aeyl9FS9LGjTEr0RZEQrKb6I_p_3nwvDi5cPZNVrorMu0hxp6uk1WCFk3TB-b4NE24evo9xhLm0X47aPHAWIy16WOhLpCI9uebSPFx40FR7tMcv-cjAdWBSa-X304cirHWMIeK5OvU3Htw8Cy9I8VkY5jMmtPdY26PxpKMaf7r3_Qajtc3th8yZiqf3E5FqRrIt3ph-zD7j1yi-R63ENm3CshlXMXUHzzim4AErlD</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm6tiAs1xWH8V7WOiW9aJcP5W0FnnSUqx9xy3Nq0bzYVmmlqFfM_avA-FXEerDjNqErJMW-NbwnojlJSyPwNty7-Vu30MmfaX_a9eqbA6OS2BAPJ8E_2KqhlEEIcXZX-ihN3LPgsqONvc-1SPr_6rTCjE87_eEwSeWLdSepgoUefQc0gBIKvfxfG1jyq4RPNkWMOrA-JDoBJDtdFrH3EUI6lsqhOd24jOFdIjdfaUYhTg1XDgwfQ0OespVXsxNTrMBUkggHiWWy3iGkoxA4kZ4FG2YOA1nzxPgLswbUdbjtw==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm6tiAs1xWH8V7WOiW9aJcP5W0FnnSUqx9xy3Nq0bzYVmmlqFfM_avA-FXEerDjNqErJMW-NbwnojlJSyPwNty7-Vu30MmfaX_a9eqbA6OS2BAPJ8E_2KqhlEEIcXZX-ihN3LPgsqONvc-1SPr_6rTCjE87_eEwSeWLdSepgoUefQc0gBIKvfxfG1jyq4RPNkWMOrA-JDoBJDtdFrH3EUI6lsqhOd24jOFdIjdfaUYhTg1XDgwfQ0OespVXsxNTrMBUkggHiWWy3iGkoxA4kZ4FG2YOA1nzxPgLswbUdbjtw==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/chief-of-defence-staff-emphasizes-whole-of-nation-push-for-cyber-resilience-at-a.html">Chief of Defence Staff Emphasizes Whole-of-Nation Push for Cyber Resilience at AISS 2026</a></h3>
-    <p>Speaking at the Data Security Council of India&#39;s AISS 2026 summit in New Delhi, Chief of Defence Staff General N.S. Raja Subramani called for a coordinated national security approach, integrating domestic tech startups, industry suppliers, academia, and military frameworks to harden digital infrastructure, space-based assets, and command-and-control communication systems against state and non-state cyber risks.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg57ekDynRVGHcfIVGLubYWCbkYL6jU-XuekYdMgCx7mRm0N6GbjZLK9hG7cnb2w1esVhUDgMIujxBfLGqOTFMY9NTuMNv8Wx0uVBRyDgd4w1ClYJc9YciZU1LWTKBfpwiyqI6YC8MahMmFDABKFhsJt9CluhpSXFPOjnRuwJI" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/india-orders-whatsapp-telegram-and-signal-to-bind-accounts-to-sims-from-january-.html">India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</a></h3>
+    <p>The Indian government ordered major instant messaging platforms to implement strict SIM-binding mechanisms for all new and existing user accounts starting January 1, 2027, to curb widespread financial fraud, phishing, and criminal exploitation via stolen SIM cards.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg57ekDynRVGHcfIVGLubYWCbkYL6jU-XuekYdMgCx7mRm0N6GbjZLK9hG7cnb2w1esVhUDgMIujxBfLGqOTFMY9NTuMNv8Wx0uVBRyDgd4w1ClYJc9YciZU1LWTKBfpwiyqI6YC8MahMmFDABKFhsJt9CluhpSXFPOjnRuwJI" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg57ekDynRVGHcfIVGLubYWCbkYL6jU-XuekYdMgCx7mRm0N6GbjZLK9hG7cnb2w1esVhUDgMIujxBfLGqOTFMY9NTuMNv8Wx0uVBRyDgd4w1ClYJc9YciZU1LWTKBfpwiyqI6YC8MahMmFDABKFhsJt9CluhpSXFPOjnRuwJI</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg57ekDynRVGHcfIVGHcfIVGLubYWCbkYL6jU-XuekYdMgCx7mRm0N6GbjZLK9hG7cnb2w1esVhUDgMIujxBfLGqOTFMY9NTuMNv8Wx0uVBRyDgd4w1ClYJc9YciZU1LWTKBfpwiyqI6YC8MahMmFDABKFhsJt9CluhpSXFPOjnRuwJI" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg57ekDynRVGHcfIVGHcfIVGLubYWCbkYL6jU-XuekYdMgCx7mRm0N6GbjZLK9hG7cnb2w1esVhUDgMIujxBfLGqOTFMY9NTuMNv8Wx0uVBRyDgd4w1ClYJc9YciZU1LWTKBfpwiyqI6YC8MahMmFDABKFhsJt9CluhpSXFPOjnRuwJI</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png" alt="PIB official emblem and graphic placeholder"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">PIB official emblem and graphic placeholder</div>
+    <figcaption>Press Information Bureau government release graphic regarding cybercrime crackdowns. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdXYLpyVk-Gjx0FtZR5A47Yx05Zzl5GFEjTDXpsu3AgQgeebJ1rnf7Rvx-eu0_naVsPbYvkOV4OtAZJUIdZ-vpLKtEraDJxSSx2wR-9jLUR-VByze0AbjhUipLPR9NXoHm5Kj3IPGw071Cm3T2K5WqwtILKdEZ49Hc7xSk" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/mha-s-i4c-crackdown-across-8-states-dismantles-malicious-apk-cybercrime-syndicat.html">MHA&#39;s I4C Crackdown Across 8 States Dismantles Malicious APK Cybercrime Syndicates</a></h3>
+    <p>The Indian Cyber Crime Coordination Centre (I4C), in a synchronized multi-state operation across 38 locations, arrested 49 individuals involved in distributing fake Android APK files disguised as government utility and messaging services.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmeUIi9x6ZFCUMTZg0ypUDfPW7ryzxDMgUBrQNFTbO4F7ml8xhVs5GWS1nt4pFs9lfa-LxdCv7IZFFg4olerS1C1NVpvK7PElbwmrZlIkW9mbgp4UW2Qj2i-3JL88zqm6_JU0r0KH0PTykkjo-AGOYoWw4fS9xvL_bM3eDR6fvf0ATYFt5mtzNrpwJ166S0D7KK3KcU0auZV6U" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmeUIi9x6ZFCUMTZg0ypUDfPW7ryzxDMgUBrQNFTbO4F7ml8xhVs5GWS1nt4pFs9lfa-LxdCv7IZFFg4olerS1C1NVpvK7PElbwmrZlIkW9mbgp4UW2Qj2i-3JL88zqm6_JU0r0KH0PTykkjo-AGOYoWw4fS9xvL_bM3eDR6fvf0ATYFt5mtzNrpwJ166S0D7KK3KcU0auZV6U</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEcstdexOWBoKRfPaOTowVAmIMHEE82MFzh4c8suH-t8L2jfbH5p4KATJo43WEfR6Kxdg8GVkip1EA_KS7YhULHa4kif7CDB5ERbkPeG-VNBnrl4kS3lw3DCphz5ojXbow3dawe0MtyHlbKgFa4Mcbztpa_QXmFyqp-M3a8jOB1c4R9UWDUeuVqBs3jb0WU0KSxCqcNJUEMJJ9uIH2YmRgb-aLtfAv59LYqegTsY5WwEGK-dcG1pdihPWdmFb0oKRYUtd-nDNGUmP0P8F5jY7QSfKE6H7nLeghbfEyybXbucAR1tZQ" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEcstdexOWBoKRfPaOTowVAmIMHEE82MFzh4c8suH-t8L2jfbH5p4KATJo43WEfR6Kxdg8GVkip1EA_KS7YhULHa4kif7CDB5ERbkPeG-VNBnrl4kS3lw3DCphz5ojXbow3dawe0MtyHlbKgFa4Mcbztpa_QXmFyqp-M3a8jOB1c4R9UWDUeuVqBs3jb0WU0KSxCqcNJUEMJJ9uIH2YmRgb-aLtfAv59LYqegTsY5WwEGK-dcG1pdihPWdmFb0oKRYUtd-nDNGUmP0P8F5jY7QSfKE6H7nLeghbfEyybXbucAR1tZQ</a></li></ul>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdXYLpyVk-Gjx0FtZR5A47Yx05Zzl5GFEjTDXpsu3AgQgeebJ1rnf7Rvx-eu0_naVsPbYvkOV4OtAZJUIdZ-vpLKtEraDJxSSx2wR-9jLUR-VByze0AbjhUipLPR9NXoHm5Kj3IPGw071Cm3T2K5WqwtILKdEZ49Hc7xSk" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdXYLpyVk-Gjx0FtZR5A47Yx05Zzl5GFEjTDXpsu3AgQgeebJ1rnf7Rvx-eu0_naVsPbYvkOV4OtAZJUIdZ-vpLKtEraDJxSSx2wR-9jLUR-VByze0AbjhUipLPR9NXoHm5Kj3IPGw071Cm3T2K5WqwtILKdEZ49Hc7xSk</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdXYLpyVk-Gjx0FtZR5A47Yx05Zzl5GFEjTDXpsu3AgQgeebJ1rnf7Rvx-eu0_naVsPbYvkOV4OtAZJUIdZ-vpLKtEraDJxSSx2wR-9jLUR-VByze0AbjhUipLPR9NXoHf5Kj3IPGw071Cm3T2K5WqwtILKdEZ49Hc7xSk" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdXYLpyVk-Gjx0FtZR5A47Yx05Zzl5GFEjTDXpsu3AgQgeebJ1rnf7Rvx-eu0_naVsPbYvkOV4OtAZJUIdZ-vpLKtEraDJxSSx2wR-9jLUR-VByze0AbjhUipLPR9NXoHf5Kj3IPGw071Cm3T2K5WqwtILKdEZ49Hc7xSk</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/thumb/msid-136640953,imgsize-1947836,width-1200,height=627,overlay-etciso,resizemode-75/corporate/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27.jpg" alt="ET CISO news portal graphic for India&#39;s cybersecurity market report"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">ET CISO news portal graphic for India&#39;s cybersecurity market report</div>
+    <figcaption>ET CISO coverage highlighting DSCI&#39;s 2026 market projection report in India. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqvXWqXYGm9B9Hq7Vg8QFvdc1TzDoOgYRTLJK65JeCCmgP-YMHSF2CdBxtuTogjb-DPM2taRbOkOGFVps8Uhozz6BWDzU8go8TLNnIwFl1D2Aws9vj_yPMwbExluEdlCEmGrpybsGBTE--jotFH9FIk6jBIErmewlWbGGL3cg_R_rclVyRup3iH_XNfV8FTg96d-itGw1rLY3HKSWkJAGB4QQDigV2XBfAVGebyZLZzGDxy2IoqGDbl8N46UwD" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/india-s-cyber-security-services-market-projected-to-reach-26-65-billion-in-fy27.html">India&#39;s Cyber Security Services Market Projected to Reach $26.65 Billion in FY27</a></h3>
+    <p>A report released by the Data Security Council of India (DSCI) at the 21st Annual Information Security Summit projects India&#39;s cyber security services market to grow to $26.65 billion in FY27.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqvXWqXYGm9B9Hq7Vg8QFvdc1TzDoOgYRTLJK65JeCCmgP-YMHSF2CdBxtuTogjb-DPM2taRbOkOGFVps8Uhozz6BWDzU8go8TLNnIwFl1D2Aws9vj_yPMwbExluEdlCEmGrpybsGBTE--jotFH9FIk6jBIErmewlWbGGL3cg_R_rclVyRup3iH_XNfV8FTg96d-itGw1rLY3HKSWkJAGB4QQDigV2XBfAVGebyZLZzGDxy2IoqGDbl8N46UwD" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqvXWqXYGm9B9Hq7Vg8QFvdc1TzDoOgYRTLJK65JeCCmgP-YMHSF2CdBxtuTogjb-DPM2taRbOkOGFVps8Uhozz6BWDzU8go8TLNnIwFl1D2Aws9vj_yPMwbExluEdlCEmGrpybsGBTE--jotFH9FIk6jBIErmewlWbGGL3cg_R_rclVyRup3iH_XNfV8FTg96d-itGw1rLY3HKSWkJAGB4QQDigV2XBfAVGebyZLZzGDxy2IoqGDbl8N46UwD</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.cert-in.org.in/Images/Digital_India_0.jpg" alt="Digital India Initiative Logo"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Digital India Initiative Logo</div>
+    <figcaption>Digital India and National Policy Framework — <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2343917" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/messaging-app-providers-to-ensure-graded-implementation-of-sim-binding.html">Messaging App Providers to Ensure Graded Implementation of SIM Binding</a></h3>
+    <p>The Indian government mandated major messaging platforms like WhatsApp, Telegram, and Signal to implement SIM binding by January 1, 2027, to protect users from cyber scams and unauthorized account usage.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2343917" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleasePage.aspx?PRID=2343917</a></li><li><a href="https://www.aninews.in/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/thumb/msid-136640953,imgsize-1947836,width-1200,height=627,overlay-etciso,resizemode-75/corporate/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27.jpg" alt="DSCI Annual Information Security Summit 2026"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">DSCI Annual Information Security Summit 2026</div>
+    <figcaption>DSCI AISS 2026 Report Launch on India Cyber Security Services — <a href="https://etciso.economictimes.indiatimes.com/news/strategy-and-security/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27/136640953" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/india-s-cyber-security-services-market-projected-to-reach-26-65-billion-in-fy27.html">India&#39;s Cyber Security Services Market Projected to Reach $26.65 Billion in FY27</a></h3>
+    <p>A DSCI report launched at AISS 2026 highlights massive growth in India&#39;s cybersecurity services sector, fueled by surging enterprise demand for specialized AI security and compliance specialists.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://etciso.economictimes.indiatimes.com/news/strategy-and-security/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27/136640953" target="_blank" rel="noopener noreferrer">https://etciso.economictimes.indiatimes.com/news/strategy-and-security/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27/136640953</a></li><li><a href="https://www.dsci.in/" target="_blank" rel="noopener noreferrer">https://www.dsci.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://etimg.etb2bimg.com/thumb/msid-136640953,imgsize-1947836,width-1200,height=627,overlay-etciso,resizemode-75/corporate/indias-cyber-security-services-market-to-reach-26-65-billion-in-fy27.jpg" alt="People Security Review Launch Event"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">People Security Review Launch Event</div>
+    <figcaption>Threatcop People Security Review 2026 India Edition at DSCI AISS — <a href="https://www.aninews.in/news/business/business/threatcop-launches-people-security-review-2026-india-edition-at-dsci-aiss-2026-with-insights-from-from-20-indian-cisos20261214150505/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/threatcop-launches-people-security-review-2026-india-edition-at-dsci-aiss.html">Threatcop Launches People Security Review 2026 India Edition at DSCI AISS</a></h3>
+    <p>Threatcop released its People Security Review 2026 on December 14 at AISS 2026, featuring vital insights from over 20 Indian CISOs on human-centric cyber risks.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.aninews.in/news/business/business/threatcop-launches-people-security-review-2026-india-edition-at-dsci-aiss-2026-with-insights-from-from-20-indian-cisos20261214150505/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/business/business/threatcop-launches-people-security-review-2026-india-edition-at-dsci-aiss-2026-with-insights-from-from-20-indian-cisos20261214150505/</a></li><li><a href="https://www.dsci.in/" target="_blank" rel="noopener noreferrer">https://www.dsci.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1778568310375-vnoh8p.webp" alt="India GCC Hiring Map Analytics"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">India GCC Hiring Map Analytics</div>
+    <figcaption>Analytics India Magazine GCC Hiring Trends Mapping Cloud and Security Growth — <a href="https://analyticsindiamag.com/indias-gcc-hiring-map-2026-cloud-and-security-up-testing-down/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/india-s-gcc-hiring-map-2026-shows-massive-spike-in-cloud-and-security-roles.html">India&#39;s GCC Hiring Map 2026 Shows Massive Spike in Cloud and Security Roles</a></h3>
+    <p>An analysis of over 1.45 lakh job listings across 1,150 Global Capability Centers (GCCs) in India revealed a 73% surge in cybersecurity job postings through late 2026.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://analyticsindiamag.com/indias-gcc-hiring-map-2026-cloud-and-security-up-testing-down/" target="_blank" rel="noopener noreferrer">https://analyticsindiamag.com/indias-gcc-hiring-map-2026-cloud-and-security-up-testing-down/</a></li><li><a href="https://analyticsindiamag.com/" target="_blank" rel="noopener noreferrer">https://analyticsindiamag.com/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/technology-incubation-and-development-of-entrepreneurs-tide-2-0-scheme-updates.html">Technology Incubation and Development of Entrepreneurs (TIDE 2.0) Scheme Updates</a></h3>
-    <p>The MeitY Startup Hub updated its portal regarding the TIDE 2.0 scheme implementation, empowering 51 incubators nationwide to support technology startups, including cybersecurity and emerging ICT ventures.</p>
-    <p class="muted">2026-12-13 · verified · high</p>
-    <ul class="sources"><li><a href="https://msh.meity.gov.in/assets/img/tide/salient_features.png" target="_blank" rel="noopener noreferrer">https://msh.meity.gov.in/assets/img/tide/salient_features.png</a></li><li><a href="https://msh.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://msh.meity.gov.in/</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/meity-startup-hub-portal-and-ecosystem-expansion-status.html">MeitY Startup Hub Portal and Ecosystem Expansion Status</a></h3>
-    <p>Official tracking data from the MeitY Startup Hub highlights continuing support mechanisms, incubators, accelerators, and centers of excellence fostering innovation and tech compliance ecosystems across India.</p>
-    <p class="muted">2026-12-13 · verified · high</p>
-    <ul class="sources"><li><a href="https://msh.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://msh.meity.gov.in/</a></li></ul>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://www.n-coe.in/sites/default/files/2024-09/shape-3_0.webp" alt="NCoE cybersecurity incubation structure"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">NCoE cybersecurity incubation structure</div>
+    <figcaption>NCoE framework for fostering cybersecurity innovation and startups in India. — <a href="https://www.n-coe.in/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/national-centre-of-excellence-for-cybersecurity-technology-development-ncoe-incu.html">National Centre of Excellence for Cybersecurity Technology Development (NCoE) Incubation and Acceleration Support</a></h3>
+    <p>MeitY and DSCI initiative providing acceleration, lab infrastructure, and funding connects for Indian cybersecurity startups.</p>
+    <p class="muted">2026-12-10 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.n-coe.in/" target="_blank" rel="noopener noreferrer">https://www.n-coe.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/DSCI-report-launch-696x392.jpg?compress=true&amp;quality=80&amp;w=376&amp;dpr=2.6" alt="DSCI AISS 2026 Report Launch"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">DSCI AISS 2026 Report Launch</div>
+    <figcaption>Launch of the Indian Cyber Security Services Landscape Report 2026 at the Annual Information Security Summit in New Delhi. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZt4dKnu-texra6gp7GMW3XSB2KTmekeoC8nRYXFsf-ZdqMsuSc5YTnnQ6O2agTjCR7i2zPY4MvNvHuGFv5yGaHKjiBI206C7g1u2Ws7ig7Gfo-CUopAbpzspcpa9F6KHaCuyzV7x2H1ys0D76Zgil44OfZJgwuR9qeWh7EI0l6sYJ_eGxr1DY62sJzzwKHA26YnF443C4RI952pix_mejBjeAelKBcFptUA2TnNF-p18XNjF7Ndww" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/dsci-releases-indian-cyber-security-services-landscape-report-2026-at-aiss-new-d.html">DSCI Releases Indian Cyber Security Services Landscape Report 2026 at AISS New Delhi</a></h3>
+    <p>The Data Security Council of India unveiled its industry report at the 21st Annual Information Security Summit, projecting cybersecurity services to reach $21.29 billion.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZt4dKnu-texra6gp7GMW3XSB2KTmekeoC8nRYXFsf-ZdqMsuSc5YTnnQ6O2agTjCR7i2zPY4MvNvHuGFv5yGaHKjiBI206C7g1u2Ws7ig7Gfo-CUopAbpzspcpa9F6KHaCuyzV7x2H1ys0D76Zgil44OfZJgwuR9qeWh7EI0l6sYJ_eGxr1DY62sJzzwKHA26YnF443C4RI952pix_mejBjeAelKBcFptUA2TnNF-p18XNjF7Ndww" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZt4dKnu-texra6gp7GMW3XSB2KTmekeoC8nRYXFsf-ZdqMsuSc5YTnnQ6O2agTjCR7i2zPY4MvNvHuGFv5yGaHKjiBI206C7g1u2Ws7ig7Gfo-CUopAbpzspcpa9F6KHaCuyzV7x2H1ys0D76Zgil44OfZJgwuR9qeWh7EI0l6sYJ_eGxr1DY62sJzzwKHA26YnF443C4RI952pix_mejBjeAelKBcFptUA2TnNF-p18XNjF7Ndww</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6iRbII8KtVliYpizk0ypoKaBrLKhuARar2HnPdXpD4UZqX8pT2LqP2r6iLBsyqQlEMxKTmVqDo-9smccsm-aP7E5JBftsYvw0SY_p11CXAXTPzErbZct_63_vsb4umZnhVGQPvEf9ofPT8LifZ31egYnxU3h09fBvqiM_G8SBv0vr9tQktdHOqKUrx9v-DO6GZQN3gZwIjoEkbYUS7GPC2YLtyj6ss79RBP6sSw==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6iRbII8KtVliYpizk0ypoKaBrLKhuARar2HnPdXpD4UZqX8pT2LqP2r6iLBsyqQlEMxKTmVqDo-9smccsm-aP7E5JBftsYvw0SY_p11CXAXTPzErbZct_63_vsb4umZnhVGQPvEf9ofPT8LifZ31egYnxU3h09fBvqiM_G8SBv0vr9tQktdHOqKUrx9v-DO6GZQN3gZwIjoEkbYUS7GPC2YLtyj6ss79RBP6sSw==</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/critical-asp-net-and-iis-vulnerabilities-exploitation-mitigation-and-microsoft-g.html">Critical ASP.NET and IIS Vulnerabilities: Exploitation, Mitigation, and Microsoft Guidance</a></h3>
-    <p>Microsoft and CISA issued urgent warnings regarding active exploitation of CVE-2026-142748 (NemesIIS) and CVE-2026-105519 affecting ASP.NET and Internet Information Services (IIS), prompting emergency patches and out-of-band updates.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748" target="_blank" rel="noopener noreferrer">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/cisa-alert-on-critical-vulnerabilities-impacting-asp-net-and-net-framework.html">CISA Alert on Critical Vulnerabilities Impacting ASP.NET and .NET Framework</a></h3>
-    <p>The US Cybersecurity and Infrastructure Security Agency (CISA) added critical remote code execution and access bypass flaws (NemesIIS) to its Known Exploited Vulnerabilities catalog, urging immediate enterprise patching.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/further-critical-vulnerabilities-in-microsoft-web-applications-cyber-gov-au.html">Further critical vulnerabilities in Microsoft web applications - cyber.gov.au</a></h3>
-    <p>Australia&#39;s ASD ACSC issued high-priority alerts regarding multiple vulnerabilities impacting Microsoft IIS and http.sys components, advising immediate mitigation and threat hunting for potential compromise.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.cyber.gov.au/about-us/advisories/further-critical-vulnerabilities-in-microsoft-web-applications" target="_blank" rel="noopener noreferrer">https://www.cyber.gov.au/about-us/advisories/further-critical-vulnerabilities-in-microsoft-web-applications</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/microsoft-releases-december-2026-security-updates.html">Microsoft Releases December 2026 Security Updates</a></h3>
-    <p>NHS England National CSOC published a high-severity cyber alert detailing Microsoft&#39;s December 2026 security updates covering over 1,200 vulnerabilities, including active zero-day exploits in Azure API Management and Exchange Server.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://digital.nhs.uk/cyber-alerts/2026-december-microsoft-security-updates" target="_blank" rel="noopener noreferrer">https://digital.nhs.uk/cyber-alerts/2026-december-microsoft-security-updates</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/akira-ransomware-group-disrupted-in-global-sweeping-crackdown.html">Akira Ransomware Group Disrupted in Global Sweeping Crackdown</a></h3>
-    <p>Law enforcement agencies from Europol and 13 countries executed a coordinated global crackdown against the Akira ransomware group on December 9, 2026, seizing over 300 servers and domains, recovering over $3 million in cryptocurrency, and arresting a key suspect in Romania.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=1400&amp;auto=webp&amp;quality=80&amp;disable=upscale" alt="Digital key concept illustration representing security breaches"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Digital key concept illustration representing security breaches</div>
+    <figcaption>Digital key concept illustrating security vulnerabilities and unauthorized access risks. — <a href="https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-by-ai-driven-nemesiis-attacks" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/us-government-agencies-hit-by-ai-driven-nemesiis-attacks.html">US Government Agencies Hit by AI-Driven NemesIIS Attacks</a></h3>
+    <p>Threat actors leveraging the Artex penetration-testing framework exploited the critical NemesIIS vulnerability (CVE-2026-142748) to breach Web servers across multiple US government agencies.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/735601/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/735601/</a></li><li><a href="https://www.europol.europa.eu/media-press/news/press-releases" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/media-press/news/press-releases</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/critical-asp-net-and-iis-vulnerabilities-nemesiis-require-immediate-patching.html">Critical ASP.NET and IIS Vulnerabilities (NemesIIS) Require Immediate Patching</a></h3>
-    <p>Microsoft and CISA issued urgent advisories and patches for critical remote code execution vulnerabilities—specifically CVE-2026-142748 (NemesIIS) and CVE-2026-105519 affecting ASP.NET Framework and Internet Information Services (IIS)—which are being actively exploited in the wild.</p>
+    <ul class="sources"><li><a href="https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-by-ai-driven-nemesiis-attacks" target="_blank" rel="noopener noreferrer">https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-by-ai-driven-nemesiis-attacks</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1552860f23981290/6b1c340a5d1fbe8010634876/keys-Cavan_Images-Getty-1202277730.jpg?width=1400&amp;auto=webp&amp;quality=80&amp;disable=upscale" alt="Keys concept image representing access security"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Keys concept image representing access security</div>
+    <figcaption>Keys concept image highlighting credential security and asset protection. — <a href="https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/735000/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/akira-ransomware-group-disrupted-in-global-sweeping-crackdown.html">Akira Ransomware Group Disrupted in Global Sweeping Crackdown</a></h3>
+    <p>International law enforcement agencies across 13 countries collaborated in a massive coordinated crackdown to dismantle the infrastructure of the notorious Akira ransomware gang.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/735000/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/735000/</a></li><li><a href="https://www.europol.europa.eu/" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" alt="CISA Seal and Advisory graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CISA Seal and Advisory graphic</div>
+    <figcaption>CISA and global cybersecurity authorities alert organizations to active exploitation of Microsoft IIS and ASP.NET vulnerabilities. — <a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-dotnet-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/critical-vulnerabilities-impacting-asp-net-and-net-framework-require-immediate-p.html">Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching (NemesIIS)</a></h3>
+    <p>CISA and international agencies urge immediate patching of CVE-2026-142748 (NemesIIS) and related IIS flaws actively exploited in the wild for remote code execution.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-dotnet-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-dotnet-framework-require-immediate-patching</a></li><li><a href="https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec" target="_blank" rel="noopener noreferrer">https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/white-house-issues-national-security-presidential-memorandum-19-on-ai-and-cybers.html">White House Issues National Security Presidential Memorandum 19 on AI and Cybersecurity</a></h3>
-    <p>President Trump signed National Security Presidential Memorandum 19 (NSPM-19), &#39;Strengthening American Cybersecurity in the Era of Super Intelligence,&#39; establishing rigorous federal deadlines, vulnerability inventories, and risk-based cybersecurity funding conditions for civilian agencies.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.tenable.com/blog/white-house-memo-nspm-19-federal-requirements-deadlines" target="_blank" rel="noopener noreferrer">https://www.tenable.com/blog/white-house-memo-nspm-19-federal-requirements-deadlines</a></li><li><a href="https://www.whitehouse.gov/" target="_blank" rel="noopener noreferrer">https://www.whitehouse.gov/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/security/uk-government-publishes-national-cyber-action-plan-with-ransomware-ban.html">UK Government Publishes National Cyber Action Plan with Ransomware Ban</a></h3>
-    <p>The UK government launched its National Cyber Action Plan, featuring a generational upgrade to national security including the world&#39;s first ransomware payment ban for the public sector and critical national infrastructure, alongside the establishment of a National Agentic Security Unit.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026" target="_blank" rel="noopener noreferrer">https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026</a></li></ul>
+    <ul class="sources"><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-dotnet-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-dotnet-framework-require-immediate-patching</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://images.contentstack.io/v3/assets/blt38f1f401b66100ad/blt5cf81f37a9b0514d/6ad790c5d080ff1fa84059a9/the-frontlines-logo.jpg?width=372&amp;quality=80&amp;format=auto&amp;cache=true&amp;immutable=true&amp;cache-control=max-age%3D31536000" alt="Cybersecurity operations graphic representing threat tracking"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Cybersecurity operations graphic representing threat tracking</div>
+    <figcaption>Global law enforcement agencies dismantle the infrastructure of the Akira ransomware syndicate. — <a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-crackdown/732581/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/akira-ransomware-group-disrupted-in-global-sweeping-crackdown.html">Akira Ransomware Group Disrupted in Global Sweeping Crackdown</a></h3>
+    <p>Law enforcement agencies across 13 countries disrupted the Akira ransomware operation, seizing 300 domains and servers and arresting key suspects.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-crackdown/732581/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-crackdown/732581/</a></li><li><a href="https://www.europol.europa.eu/" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://blog.qualys.com/wp-content/uploads/2026/12/cropped-1.png" alt="Abstract security and data analytics visualization"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Abstract security and data analytics visualization</div>
+    <figcaption>Accenture research underlines the vast gap between enterprise AI adoption and cybersecurity maturity. — <a href="https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-accenture-research" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threat.html">Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to Accenture Research</a></h3>
+    <p>Accenture&#39;s State of Cybersecurity 2026 report reveals that while 95% of large enterprises deploy AI tools, only 10% maintain comprehensive security controls.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-accenture-research" target="_blank" rel="noopener noreferrer">https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-accenture-research</a></li><li><a href="https://newsroom.accenture.com/" target="_blank" rel="noopener noreferrer">https://newsroom.accenture.com/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://blog.qualys.com/wp-content/uploads/2026/12/cropped-1.png" alt="Qualys blog banner symbolizing federal compliance and IT security"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Qualys blog banner symbolizing federal compliance and IT security</div>
+    <figcaption>The White House mandates stringent cybersecurity reporting and action timelines under NSPM-19. — <a href="https://blog.qualys.com/vulnerabilities-threat-research/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/nspm-19-issued-by-white-house-new-cybersecurity-mandates-for-federal-civil-agenc.html">NSPM-19 Issued by White House: New Cybersecurity Mandates for Federal Civil Agencies</a></h3>
+    <p>The White House issued National Security Presidential Memorandum 19, setting tight compliance and reporting deadlines for federal civilian agencies.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://blog.qualys.com/vulnerabilities-threat-research/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know" target="_blank" rel="noopener noreferrer">https://blog.qualys.com/vulnerabilities-threat-research/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know</a></li><li><a href="https://www.whitehouse.gov/" target="_blank" rel="noopener noreferrer">https://www.whitehouse.gov/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · problems</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/critical-vulnerabilities-impacting-asp-net-and-net-framework-require-immediate-p.html">Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching</a></h3>
-    <p>The Cybersecurity and Infrastructure Security Agency (CISA) strongly urged organizations to immediately patch critical remote code execution vulnerabilities affecting ASP.NET and the Microsoft .NET Framework hosted on IIS, adding them to the Known Exploited Vulnerabilities catalog.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" target="_blank" rel="noopener noreferrer">https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg</a></li><li><a href="https://www.cisa.gov/" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/microsoft-s-december-2026-updates-fix-1-300-flaws.html">Microsoft&#39;s December 2026 Updates Fix 1,300 Flaws</a></h3>
-    <p>Microsoft&#39;s December 2026 Patch Tuesday addressed more than 1,300 vulnerabilities, including zero-day exploits actively targeted in the wild against Microsoft Exchange Server and Azure API Management.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmOoBUheJ5vx4mls_sdxk4mi_EU0vBmsuTM3ElWxeRtH8zgh_jy1-Zp9kFR88ALJ5OZUABtN4VOqbkoEfsKWaIY_237aYnlQZcmxcrgFLYmwUu5XPRy8RGiPpey5ChwYkfFY0-V4nihrEPLAnGDa2afkmx4Mp9LzKa3ucS6SRZZBix15tmwskplkB8d5yur_pp55aGjg4Pzhc93Q==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmOoBUheJ5vx4mls_sdxk4mi_EU0vBmsuTM3ElWxeRtH8zgh_jy1-Zp9kFR88ALJ5OZUABtN4VOqbkoEfsKWaIY_237aYnlQZcmxcrgFLYmwUu5XPRy8RGiPpey5ChwYkfFY0-V4nihrEPLAnGDa2afkmx4Mp9LzKa3ucS6SRZZBix15tmwskplkB8d5yur_pp55aGjg4Pzhc93Q==</a></li><li><a href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer">https://www.microsoft.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/software-vulnerabilities-2026-key-figures-and-priorities.html">Software Vulnerabilities 2026: Key Figures and Priorities</a></h3>
-    <p>Analyses revealed that over 100,000 software vulnerabilities (CVEs) were published globally in 2026—more than double the previous year—largely driven by AI-assisted vulnerability discovery, which created significant alert fatigue and patch management bottlenecks for security teams.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvlP5Ix8yxVOKVthlrDL4lgbVqmwZKazys3Z5u_kCj48VLTGq-bGIVGT8Tiev_xGEN0XETJpbyGASbD2MjITFif2qS5w_dxRirqu-ijotfEa8Lnx4My79sPHJBOkcwlSJLLswKmIAnPon1U8qg_KLSBrTXX5XfPklmAGs=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvlP5Ix8yxVOKVthlrDL4lgbVqmwZKazys3Z5u_kCj48VLTGq-bGIVGT8Tiev_xGEN0XETJpbyGASbD2MjITFif2qS5w_dxRirqu-ijotfEa8Lnx4My79sPHJBOkcwlSJLLswKmIAnPon1U8qg_KLSBrTXX5XfPklmAGs=</a></li><li><a href="https://nvd.nist.gov/" target="_blank" rel="noopener noreferrer">https://nvd.nist.gov/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threat.html">Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research</a></h3>
-    <p>Accenture&#39;s State of Cybersecurity 2026 report reveals that while 95% of large organizations have deployed advanced AI tools, only 10% have comprehensive practices to govern them safely. Furthermore, 96% have observed an increase in AI-enabled cyberattacks, projecting global annual losses to scale significantly if readiness gaps persist.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEySPgjcM16PNKYmBiCE33ULgO5rFiVaHAEf55mvF0QgXflE5XhrJz4oPDS0eKF5cDPwJfvpk4rKyMHLkpw4UJzQ0bwcliIM-GliivIReM2_UBxpt7m3-uYIlzstU7ONgLYT9DdnzZCt3Ogl8Q6yrVTVF5hYYwu63LDTsZvNZVBVAfQF_Yes4mUuRXLVqjqG3_F33ZVQ9CeefpO2-gdfsUEoKQMCrRMEXj7TiPgjKM6TuCVY2gqjDCK2hyCi6DH2NEfMT60HLUGJfxHySGRQy_2DWONXas=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEySPgjcM16PNKYmBiCE33ULgO5rFiVaHAEf55mvF0QgXflE5XhrJz4oPDS0eKF5cDPwJfvpk4rKyMHLkpw4UJzQ0bwcliIM-GliivIReM2_UBxpt7m3-uYIlzstU7ONgLYT9DdnzZCt3Ogl8Q6yrVTVF5hYYwu63LDTsZvNZVBVAfQF_Yes4mUuRXLVqjqG3_F33ZVQ9CeefpO2-gdfsUEoKQMCrRMEXj7TiPgjKM6TuCVY2gqjDCK2hyCi6DH2NEfMT60HLUGJfxHySGRQy_2DWONXas=</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/critical-asp-net-and-iis-vulnerabilities-exploitation-mitigation-and-microsoft-g.html">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a></h3>
-    <p>Microsoft and security vendors reported active exploitation of critical remote code execution vulnerabilities—including CVE-2026-142748 (&#39;NemesIIS&#39;) and CVE-2026-105519 affecting ASP.NET and IIS. Attackers are increasingly leveraging agentic offensive frameworks (AOFs) to automate and accelerate breach workflows.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://watchtowr.com/wp-content/uploads/microsoft-iis-cve-2026-105519-faq.png" alt="Microsoft IIS vulnerability FAQ header graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Microsoft IIS vulnerability FAQ header graphic</div>
+    <figcaption>Advisory visual representation regarding Microsoft IIS security updates. — <a href="https://www.tenable.com/blog/nemesiis-cve-2026-142748-faq-iis-and-asp-net-rce" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/nemesiis-critical-unauthenticated-rce-vulnerability-in-microsoft-iis-and-asp-net.html">NemesIIS: Critical Unauthenticated RCE Vulnerability in Microsoft IIS and ASP.NET (CVE-2026-142748)</a></h3>
+    <p>Microsoft and CISA disclosed and patched a critical unauthenticated remote code execution vulnerability in IIS and ASP.NET known as NemesIIS, which is actively exploited in the wild.</p>
+    <p class="muted">2026-12-08 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.tenable.com/blog/nemesiis-cve-2026-142748-faq-iis-and-asp-net-rce" target="_blank" rel="noopener noreferrer">https://www.tenable.com/blog/nemesiis-cve-2026-142748-faq-iis-and-asp-net-rce</a></li><li><a href="https://watchtowr.com/general/nemesiis-cve-2026-142748-exploited-rce-in-microsoft-iis/" target="_blank" rel="noopener noreferrer">https://watchtowr.com/general/nemesiis-cve-2026-142748-exploited-rce-in-microsoft-iis/</a></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748" target="_blank" rel="noopener noreferrer">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</a></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://imgproxy.divecdn.com/O8a75-Decq2HegpXcvyYdvpmDVL8xqVODk0ppnimU1A/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ha2lyYS1kaXNrupvby1ldXJvcG9sLmpwZWc=.webp" alt="Law enforcement operation visual for Akira ransomware takedown"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Law enforcement operation visual for Akira ransomware takedown</div>
+    <figcaption>Global law enforcement agencies coordinate to take down Akira ransomware infrastructure. — <a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-law-enforcement/735624/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/global-law-enforcement-operation-disrupts-akira-ransomware-infrastructure-and-se.html">Global Law Enforcement Operation Disrupts Akira Ransomware Infrastructure and Seizes Servers</a></h3>
+    <p>An international coalition coordinated by Europol and the U.S. Department of Justice disrupted the Akira ransomware network, seizing over 300 servers and domains and arresting key operators.</p>
+    <p class="muted">2026-12-14 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-law-enforcement/735624/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-global-law-enforcement/735624/</a></li><li><a href="https://www.justice.gov/" target="_blank" rel="noopener noreferrer">https://www.justice.gov/</a></li><li><a href="https://www.europol.europa.eu/" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://www.cisecurity.org/-/jssmedia/project/cisecurity/cisecurity/data/media/img/uploads/2018/10/2.png" alt="CIS security standards graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CIS security standards graphic</div>
+    <figcaption>Identity provider security and multi-factor authentication protection guidance. — <a href="https://www.helpnetsecurity.com/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/llm-assisted-cyberattacks-target-apereo-cas-identity-providers-to-steal-mfa-secr.html">LLM-Assisted Cyberattacks Target Apereo CAS Identity Providers to Steal MFA Secrets</a></h3>
+    <p>CrowdStrike reported sophisticated AI-driven threat actors compromising Apereo Central Authentication Service (CAS) servers to extract multi-factor authentication seeds and cryptographic keys.</p>
+    <p class="muted">2026-12-08 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.helpnetsecurity.com/" target="_blank" rel="noopener noreferrer">https://www.helpnetsecurity.com/</a></li><li><a href="https://www.cyberscoop.com/" target="_blank" rel="noopener noreferrer">https://www.cyberscoop.com/</a></li><li><a href="https://www.cisa.gov/" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" alt="DHS advisory placeholder graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">DHS advisory placeholder graphic</div>
+    <figcaption>Official cybersecurity vulnerability alert and directive indicator. — <a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/critical-vite-code-injection-vulnerability-exploited-in-the-wild-to-deploy-havoc.html">Critical Vite Code Injection Vulnerability Exploited in the Wild to Deploy Havoc Framework (CVE-2026-140097)</a></h3>
+    <p>CISA added a critical Vite improper output encoding vulnerability to its KEV catalog after threat actors exploited it to execute arbitrary code and deploy custom payloads.</p>
+    <p class="muted">2026-12-11 · Verified · High</p>
+    <ul class="sources"><li><a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">https://thehackernews.com/</a></li><li><a href="https://vulncheck.com/" target="_blank" rel="noopener noreferrer">https://vulncheck.com/</a></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></li><li><a href="https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7" target="_blank" rel="noopener noreferrer">https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://socprime.com/wp-content/uploads/CVE-2026-131530-400x234.jpg" alt="SOC Prime threat analysis graphic for Cisco vulnerability"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">SOC Prime threat analysis graphic for Cisco vulnerability</div>
+    <figcaption>Technical threat analysis diagram illustrating CVE-2026-131530 attack vectors. — <a href="https://socprime.com/blog/cve-2026-131530-cisco-secure-email-gateway-vulnerability/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/cisco-secure-email-gateway-anti-spam-engine-vulnerability-actively-exploited-cve.html">Cisco Secure Email Gateway Anti-Spam Engine Vulnerability Actively Exploited (CVE-2026-131530)</a></h3>
+    <p>Cisco released security updates addressing a critical command injection vulnerability in the AsyncOS Anti-Spam engine of Secure Email Gateways that is actively exploited in the wild.</p>
+    <p class="muted">2026-12-09 · Verified · High</p>
+    <ul class="sources"><li><a href="https://socprime.com/blog/cve-2026-131530-cisco-secure-email-gateway-vulnerability/" target="_blank" rel="noopener noreferrer">https://socprime.com/blog/cve-2026-131530-cisco-secure-email-gateway-vulnerability/</a></li><li><a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">https://thehackernews.com/</a></li><li><a href="https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asyncos" target="_blank" rel="noopener noreferrer">https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asyncos</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" alt="CISA Advisory and KEV Catalog Warning Graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CISA Advisory and KEV Catalog Warning Graphic</div>
+    <figcaption>Official advisory notice regarding active exploitation of critical enterprise vulnerabilities. — <a href="https://www.securityweek.com/microsoft-nemesiss-vulnerability-exploited-within-hours-of-disclosure/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/nemesiis-critical-unauthenticated-vulnerabilities-in-microsoft-iis-asp-net-activ.html">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited</a></h3>
+    <p>A critical pre-authentication remote code execution flaw (CVE-2026-142748), termed NemesIIS, affecting ASP.NET on .NET Framework running under Microsoft IIS, is being actively exploited in the wild.</p>
     <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOX1r9YY67OLAesfv9nX0g0IM1k_3dMdMQ3KlbsExNVM86FrZOiWh089MaVid-nBei-vPkigL5bCrc_AVSqgNY6E1P6PzkHXZnUsYMiiQbJSg0XuhzhhMjS8YFWT7w3wNPolC2SZl0CmVo6aXpSYixxaRIMifsTQ_zm9vwDQPTa7P7TfPNGq2AT7yxQwL25hyn4YALkTpb49kwTKR_r9b72fGV4Bn_zeVE1hTnq166FlrFvUxreJO4Y-UJm5j9AzJL-YhIMuzoh_k=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOX1r9YY67OLAesfv9nX0g0IM1k_3dMdMQ3KlbsExNVM86FrZOiWh089MaVid-nBei-vPkigL5bCrc_AVSqgNY6E1P6PzkHXZnUsYMiiQbJSg0XuhzhhMjS8YFWT7w3wNPolC2SZl0CmVo6aXpSYixxaRIMifsTQ_zm9vwDQPTa7P7TfPNGq2AT7yxQwL25hyn4YALkTpb49kwTKR_r9b72fGV4Bn_zeVE1hTnq166FlrFvUxreJO4Y-UJm5j9AzJL-YhIMuzoh_k=</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/critical-vulnerabilities-impacting-asp-net-and-net-framework-require-immediate-p.html">Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching | CISA</a></h3>
-    <p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added critical remote code execution flaws affecting Microsoft .NET Framework and IIS to its Known Exploited Vulnerabilities (KEV) Catalog, strongly urging organizations to apply emergency updates and review mitigation steps.</p>
+    <ul class="sources"><li><a href="https://www.securityweek.com/microsoft-nemesiss-vulnerability-exploited-within-hours-of-disclosure/" target="_blank" rel="noopener noreferrer">https://www.securityweek.com/microsoft-nemesiss-vulnerability-exploited-within-hours-of-disclosure/</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" alt="CISA Advisory Graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CISA Advisory Graphic</div>
+    <figcaption>CISA and vendor warning graphic illustrating urgent mitigation directives for enterprise email appliances. — <a href="https://www.helpnetsecurity.com/2026/12/10/attackers-exploited-cisco-secure-email-gateway-root-access-cve-2026-131530/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/cisco-secure-email-gateway-flaw-enables-root-access-cve-2026-131530.html">Cisco Secure Email Gateway Flaw Enables Root Access (CVE-2026-131530)</a></h3>
+    <p>Cisco patched a critical anti-spam engine flaw (CVE-2026-131530) in its Secure Email Gateway that grants attackers root access, prompting immediate CISA KEV inclusion.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg1yMfJqbKAdH0OGxrzgILVjT59hcAO75AH0jH5qnW5pChEuGSjGQEfxQn07yN20AxvRIitOSHrYaop0XSnQMLbnxv5I3sQlWUIiECcZNo6IHnaA0IQlObQn6_yRFUpWcHO6gUIMVUuk8AhY1_yqJxmiz-81Z6Gjc2S26LdY5ssvTdp5lT2BrkaggNO13ZTdgKrlpAkVru68OXNo3KeC2rTRHaB9J9RxSTH893KSCbQBFG6XP6XE2QIaoc3Pt6dN8=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg1yMfJqbKAdH0OGxrzgILVjT59hcAO75AH0jH5qnW5pChEuGSjGQEfxQn07yN20AxvRIitOSHrYaop0XSnQMLbnxv5I3sQlWUIiECcZNo6IHnaA0IQlObQn6_yRFUpWcHO6gUIMVUuk8AhY1_yqJxmiz-81Z6Gjc2S26LdY5ssvTdp5lT2BrkaggNO13ZTdgKrlpAkVru68OXNo3KeC2rTRHaB9J9RxSTH893KSCbQBFG6XP6XE2QIaoc3Pt6dN8=</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/security/ai-safety-can-t-wait-we-need-bold-action-now-to-protect-the-public.html">AI safety can&#39;t wait—We need bold action now to protect the public</a></h3>
-    <p>Microsoft published a policy white paper warning that frontier AI capabilities and automated cyberattacks are progressing faster than human oversight, calling for urgent international cooperation, legal limits on dangerous AI capabilities, and mandatory cloud provider transparency.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1OWIKFnrY-aYpKfzxWAOY460dFypf9GhvInbh40W2XOMwaluRgXekt86YlbDxkpkNkfWr2G-Br8Kt41GdtVzWBADzfT4CRLLYDkmbvqg3TWFAMCg0ct_WBHLgzdiptl6FJvqR7T1at01RrqjJYYAZTfUn0KPu" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1OWIKFnrY-aYpKfzxWAOY460dFypf9GhvInbh40W2XOMwaluRgXekt86YlbDxkpkNkfWr2G-Br8Kt41GdtVzWBADzfT4CRLLYDkmbvqg3TWFAMCg0ct_WBHLgzdiptl6FJvqR7T1at01RrqjJYYAZTfUn0KPu</a></li></ul>
+    <ul class="sources"><li><a href="https://www.helpnetsecurity.com/2026/12/10/attackers-exploited-cisco-secure-email-gateway-root-access-cve-2026-131530/" target="_blank" rel="noopener noreferrer">https://www.helpnetsecurity.com/2026/12/10/attackers-exploited-cisco-secure-email-gateway-root-access-cve-2026-131530/</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-to-catalog" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-to-catalog</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://www.dhs.gov/xlibrary/graphics/ntas_05_noadvisories.svg" alt="CISA KEV Catalog Alert Graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CISA KEV Catalog Alert Graphic</div>
+    <figcaption>CISA operational directive notice highlighting active multi-vector threat exploitation. — <a href="https://www.helpnetsecurity.com/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/cisa-adds-six-actively-exploited-vulnerabilities-to-kev-catalog.html">CISA Adds Six Actively Exploited Vulnerabilities to KEV Catalog</a></h3>
+    <p>CISA expanded its Known Exploited Vulnerabilities catalog with six critical flaws impacting Meta WhatsApp, Linux Kernel, Cisco, Microsoft, and F5 infrastructure.</p>
+    <p class="muted">2026-12-09 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.helpnetsecurity.com/" target="_blank" rel="noopener noreferrer">https://www.helpnetsecurity.com/</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-to-catalog" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-to-catalog</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/why-ahead-is-doubling-down-on-ai-hacker-startup-tenzai-amid-vulnerability-surge.html">Why Ahead Is Doubling Down On &#39;AI Hacker&#39; Startup Tenzai Amid Vulnerability Surge</a></h3>
-    <p>Autonomous penetration testing startup Tenzai is experiencing rapid commercial traction and expanding channel partnerships, such as with solution provider Ahead, to address an overload of enterprise software vulnerabilities.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.crn.com/news/security/2026/why-ahead-is-doubling-down-on-ai-hacker-startup-tenzai-amid-vulnerability-surge.htm" target="_blank" rel="noopener noreferrer">https://www.crn.com/news/security/2026/why-ahead-is-doubling-down-on-ai-hacker-startup-tenzai-amid-vulnerability-surge.htm</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/10-hottest-new-cybersecurity-products-launched-in-2026.html">10 Hottest New Cybersecurity Products Launched In 2026</a></h3>
-    <p>CRN highlights key security products introduced in December 2026 targeting agentic AI safety, automated security operations, cloud applications, and network/identity protection.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.crn.com/news/security/2026/10-hottest-new-cybersecurity-products-launched-in-2026.htm" target="_blank" rel="noopener noreferrer">https://www.crn.com/news/security/2026/10-hottest-new-cybersecurity-products-launched-in-2026.htm</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/ai-encryption-risks-make-crypto-agility-crucial-amid-post-quantum-shift.html">AI Encryption Risks Make &#39;Crypto Agility&#39; Crucial Amid Post-Quantum Shift</a></h3>
-    <p>Security experts at industry roundtables emphasize that emerging AI-driven cryptographic discoveries require urgent business investment in &#39;crypto agility&#39; ahead of standard post-quantum migration deadlines.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.crn.com/news/security/2026/ai-encryption-risks-make-crypto-agility-crucial-amid-post-quantum-shift.htm" target="_blank" rel="noopener noreferrer">https://www.crn.com/news/security/2026/ai-encryption-risks-make-crypto-agility-crucial-amid-post-quantum-shift.htm</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/palo-alto-networks-promotes-jas-sood-to-chief-partnerships-officer-for-ai-channe.html">Palo Alto Networks Promotes Jas Sood To Chief Partnerships Officer For AI Channel Push</a></h3>
-    <p>Palo Alto Networks elevated industry veteran Jas Sood to Chief Partnerships Officer to accelerate partner profitability and drive joint execution on transformational AI security market opportunities.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.crn.com/news/security/2026/palo-alto-networks-promotes-jas-sood-to-chief-partnerships-officer-for-ai-channel-push.htm" target="_blank" rel="noopener noreferrer">https://www.crn.com/news/security/2026/palo-alto-networks-promotes-jas-sood-to-chief-partnerships-officer-for-ai-channel-push.htm</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/ai-could-make-today-s-encryption-obsolete-what-s-the-risk-and-what-comes-next.html">AI could make today&#39;s encryption obsolete. What&#39;s the risk and what comes next?</a></h3>
-    <p>Explores enterprise opportunities in post-quantum cryptography (PQC) migration, contract risk levers for crypto-agility, and defending against store-now-decrypt-later (SNDL) attacks.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.weforum.org/agenda/2026/12/ai-could-make-todays-encryption-obsolete-what-comes-next/" target="_blank" rel="noopener noreferrer">https://www.weforum.org/agenda/2026/12/ai-could-make-todays-encryption-obsolete-what-comes-next/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/security/how-governments-can-keep-offensive-cyberspace-capabilities-under-control.html">How governments can keep offensive cyberspace capabilities under control</a></h3>
-    <p>Discusses policy and market frameworks needed for managing offensive cyber capabilities and international public-sector cybersecurity cooperation models.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.weforum.org/agenda/2026/12/how-governments-can-keep-offensive-cyberspace-capabilities-under-control/" target="_blank" rel="noopener noreferrer">https://www.weforum.org/agenda/2026/12/how-governments-can-keep-offensive-cyberspace-capabilities-under-control/</a></li></ul>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFseGJG_593F7RhIf6ybAoY-LjVWAC2ftvZlxal17f6gMAxp4zlB24khr7I4fRk9MujhTZmM9_hI6E7B7o9yUBbTKJduk5H0RXoBBNuWPZ-L9ptMX-AJO2F8ImsXHzmdieLNmMTKhGU6zZP2qFX4-P6FnI=" alt="NemesIIS Threat Briefing Header"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">NemesIIS Threat Briefing Header</div>
+    <figcaption>Unit 42 threat brief illustrating the impact and exploitation paths of the NemesIIS vulnerability. — <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/exploitation-of-nemesiis-cve-2026-142748-targets-iis-servers-running-asp-net.html">Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET</a></h3>
+    <p>Huntress and security researchers observed active exploitation of NemesIIS (CVE-2026-142748), a critical pre-authentication remote code execution flaw in ASP.NET on .NET Framework running under IIS, leading to ransomware deployment.</p>
+    <p class="muted">2026-12-11 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener noreferrer">https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</a></li><li><a href="https://www.paloaltonetworks.com/blog/security-advisories/nemesiis-critical-unauthenticated-vulnerabilities-microsoft-iis-aspnet/" target="_blank" rel="noopener noreferrer">https://www.paloaltonetworks.com/blog/security-advisories/nemesiis-critical-unauthenticated-vulnerabilities-microsoft-iis-aspnet/</a></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748" target="_blank" rel="noopener noreferrer">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg" alt="Vite Vulnerability Targeting AI Coding Tools"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Vite Vulnerability Targeting AI Coding Tools</div>
+    <figcaption>The Hacker News report on CVE-2026-140097 impacting AI developer workflows. — <a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-codex.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-.html">Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</a></h3>
+    <p>Threat actors are weaponizing CVE-2026-140097, a critical improper escaping flaw in Vite development servers, to plant backdoors that steal sensitive tokens for AI coding tools like Claude Code and OpenAI Codex.</p>
+    <p class="muted">2026-12-14 · Verified · High</p>
+    <ul class="sources"><li><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-codex.html" target="_blank" rel="noopener noreferrer">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-codex.html</a></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://imgproxy.divecdn.com/O8a75-Decq2HegpXcvyYdvpmDVL8xqVODk0ppnimU1A/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ha2lyYS1kaXNydXB0aW9uLWV1cm9wb2wuanBlZw==.webp" alt="Akira Ransomware Takedown Announcement"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Akira Ransomware Takedown Announcement</div>
+    <figcaption>Cybersecurity Dive coverage of the Europol-led international crackdown on Akira ransomware infrastructure. — <a href="https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/736450/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/akira-ransomware-group-disrupted-in-global-law-enforcement-crackdown-across-13-c.html">Akira Ransomware Group Disrupted in Global Law Enforcement Crackdown Across 13 Countries</a></h3>
+    <p>Law enforcement authorities from Europol, Eurojust, and 13 countries disrupted the Akira ransomware operation, seizing over 300 servers and domains, arresting a key suspect, and recovering millions in cryptocurrency.</p>
+    <p class="muted">2026-12-14 · Verified · High</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/736450/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-group-disrupted-global-crackdown/736450/</a></li><li><a href="https://www.group-ib.com/media-center/press-releases/group-ib-supports-operation-dystopia-against-akira-ransomware/" target="_blank" rel="noopener noreferrer">https://www.group-ib.com/media-center/press-releases/group-ib-supports-operation-dystopia-against-akira-ransomware/</a></li><li><a href="https://www.europol.europa.eu/" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://imgproxy.divecdn.com/RrQs37RmpHvfrlk8SS90ISMxSjc8VuoQUtRM9HGnue8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDIxMDMwODAzLmpwZw==.webp" alt="Microsoft building exterior"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Microsoft building exterior</div>
+    <figcaption>A critical flaw in Microsoft IIS is under widespread attack less than a day after public disclosure. — <a href="https://www.cybersecuritydive.com/news/microsoft-iis-vulnerability-nemesiis-exploited/736932/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/attackers-pounce-on-critical-microsoft-vulnerability-within-hours-of-disclosure.html">Attackers pounce on critical Microsoft vulnerability within hours of disclosure</a></h3>
+    <p>A critical code-injection vulnerability in Microsoft Internet Information Services (IIS) and ASP.NET, dubbed NemesIIS (CVE-2026-142748), was actively exploited by threat actors within 24 hours of public disclosure.</p>
+    <p class="muted">2026-12-09 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/microsoft-iis-vulnerability-nemesiis-exploited/736932/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/microsoft-iis-vulnerability-nemesiis-exploited/736932/</a></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748" target="_blank" rel="noopener noreferrer">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://imgproxy.divecdn.com/O8a75-Decq2HegpXcvyYdvpmDVL8xqVODk0ppnimU1A/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ha2lyYS1kaXNydXB0aW9uLWV1cm9wb2wuanBlZw==.webp" alt="Akira disruption Europol graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Akira disruption Europol graphic</div>
+    <figcaption>Authorities from Europol and 13 countries participated in a globally coordinated crackdown against the Akira ransomware group. — <a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-europol-fbi/737152/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/police-seize-over-300-servers-and-domains-3-million-in-akira-ransomware-takedown.html">Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</a></h3>
+    <p>An international law enforcement operation disrupted the infrastructure of the notorious Akira ransomware group, seizing over 300 servers and domains and arresting key operators.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-europol-fbi/737152/" target="_blank" rel="noopener noreferrer">https://www.cybersecuritydive.com/news/akira-ransomware-disrupted-europol-fbi/737152/</a></li><li><a href="https://www.europol.europa.eu/media-press/newsroom/news/major-ransomware-infrastructure-dismantled-in-global-sweep" target="_blank" rel="noopener noreferrer">https://www.europol.europa.eu/media-press/newsroom/news/major-ransomware-infrastructure-dismantled-in-global-sweep</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threat.html">Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research</a></h3>
+    <p>Accenture&#39;s State of Cybersecurity 2026 report reveals that while 95% of large enterprises deploy AI, only 10% maintain proper security controls to defend against advanced AI-enabled cyberattacks.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research" target="_blank" rel="noopener noreferrer">https://newsroom.accenture.com/news/2026/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/eu-launches-grand-challenge-on-ai-assisted-vulnerability-remediation.html">EU launches Grand Challenge on AI-assisted vulnerability remediation</a></h3>
-    <p>The European Cybersecurity Competence Centre (ECCC) announced the launch of a major Grand Challenge focused on AI-assisted vulnerability remediation, reinforcing European cybersecurity capacities and technological sovereignty under the Digital Europe Programme.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en" target="_blank" rel="noopener noreferrer">https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/g7-cybersecurity-working-group-concludes-its-2026-session-in-paris.html">G7 Cybersecurity Working Group concludes its 2026 session in Paris</a></h3>
-    <p>Hosted by France&#39;s ANSSI, the G7 Cybersecurity Working Group wrapped up its 2026 presidency meetings, addressing AI-driven cyber threats, post-quantum transition preparation, and proportionate cybersecurity incentives for small and medium enterprises.</p>
-    <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris" target="_blank" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/white-house-memo-nspm-19-federal-requirements-and-cyber-risk-assessments.html">White House Memo NSPM-19: Federal Requirements and Cyber Risk Assessments</a></h3>
-    <p>President Trump signed National Security Presidential Memorandum 19 (NSPM-19), directing federal civilian agencies to inventory exposed systems, assess risks, utilize advanced AI tools for cyber defense, and review federal funding to enforce minimum cybersecurity conditions.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-q5_btWZn5pZFjUGygqPEcVjKeAhbDgVMBToMRH_UKEhpwBE_CRXnsahznm8f4104akck3m9NqANhQiTikde5koEgNQYkPBtnrCtRdr2kRV_IkJWlBJUmUFZbwsde1Ww2xF_xALxc6IJKL88GYU9uPVkol7CUgt-QZJM5jac_9thvehhx6sZuawfzZHxcvK5hb8iK8bAArUOKQIs1xIGi9fRZ0Vs=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-q5_btWZn5pZFjUGygqPEcVjKeAhbDgVMBToMRH_UKEhpwBE_CRXnsahznm8f4104akck3m9NqANhQiTikde5koEgNQYkPBtnrCtRdr2kRV_IkJWlBJUmUFZbwsde1Ww2xF_xALxc6IJKL88GYU9uPVkol7CUgt-QZJM5jac_9thvehhx6sZuawfzZHxcvK5hb8iK8bAArUOKQIs1xIGi9fRZ0Vs=</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtXdWsKml7iByXqjLCIyTIU2CbPPrJMEEpkbPbCyToKCMYZAeezjHVQEynfx39Pl55y8WpznChMtWlXrBNppXFbPtOfqA6z-gd0qxr4jzp4SLB39vQh5Y1-0CB3hi10LO5GrBAX0u2G-CbtZGJ8BTzIDqkK2mO20ckMOahQZnOQlcEQCdBLtsfVa8ZAhy-F9ccInvhgXYVFI9jGXMYCkzQINlnNjHUA=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtXdWsKml7iByXqjLCIyTIU2CbPPrJMEEpkbPbCyToKCMYZAeezjHVQEynfx39Pl55y8WpznChMtWlXrBNppXFbPtOfqA6z-gd0qxr4jzp4SLB39vQh5Y1-0CB3hi10LO5GrBAX0u2G-CbtZGJ8BTzIDqkK2mO20ckMOahQZnOQlcEQCdBLtsfVa8ZAhy-F9ccInvhgXYVFI9jGXMYCkzQINlnNjHUA=</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/dcms-cyber-security-newsletter-and-uk-national-cyber-action-plan-funding-updates.html">DCMS Cyber Security Newsletter and UK National Cyber Action Plan Funding Updates</a></h3>
-    <p>The UK Department for Digital, Culture, Media and Sport released its December 2026 newsletter outlining ongoing public sector cyber initiatives, including a 75% government-funded discount on Cyber Essentials certification for SMEs and implementation details from a £500 million budget allocation for AI and cybersecurity resilience.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZPE8VqKyvjzJa9ODbcvOUyfQXJ8kiTxy09frqn6MwwnmBlB-WioYqVFgW7mC8FVgfVGqeF2vI6i6-ZTG-kTHnpcgg3gjs6YdWHzKrMxuDEq7098TRo6qwioPUESq2Ziwru75USFM2Mp-AA2-4y3FIsJWMsqwhsPZbpyv6lT1SsjjpDbXRlP4hvH9Bh4QOlvb5JA90gyCeBRfJPll0v7CoTtTFA-OZCAlmXeou4RRSJwpeXPWDr6V6dc0-" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZPE8VqKyvjzJa9ODbcvOUyfQXJ8kiTxy09frqn6MwwnmBlB-WioYqVFgW7mC8FVgfVGqeF2vI6i6-ZTG-kTHnpcgg3gjs6YdWHzKrMxuDEq7098TRo6qwioPUESq2Ziwru75USFM2Mp-AA2-4y3FIsJWMsqwhsPZbpyv6lT1SsjjpDbXRlP4hvH9Bh4QOlvb5JA90gyCeBRfJPll0v7CoTtTFA-OZCAlmXeou4RRSJwpeXPWDr6V6dc0-</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/security/european-commission-launches-challenge-on-ai-powered-cybersecurity-solutions.html">European Commission Launches Challenge on AI-Powered Cybersecurity Solutions</a></h3>
-    <p>The European Commission launched a new EU Grand Challenge designed to discover, support, and scale European AI-powered cybersecurity solutions as part of ongoing digital resilience programs under EU funding structures.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcij4G3Dr0-uhTEzAN0_MGlxclaaGr6YV-piQ8Z1VGiIDUEQuYQSHgGlby3Adbwg_PoW-MfKaN-gafet-Ogs1awFVE8hz5-9dY9yAjTafHn6a2uhzneYM6dI1eq6LyxWh2waIywUx_2fCC8PVvYt-yzhhMJ9FJuoWceUu3r44=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcij4G3Dr0-uhTEzAN0_MGlxclaaGr6YV-piQ8Z1VGiIDUEQuYQSHgGlby3Adbwg_PoW-MfKaN-gafet-Ogs1awFVE8hz5-9dY9yAjTafHn6a2uhzneYM6dI1eq6LyxWh2waIywUx_2fCC8PVvYt-yzhhMJ9FJuoWceUu3r44=</a></li></ul>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1cwsLgZNHxC1iWKvrMwTWUuZ8-cwWE4y4ZshvLz-m-72_J5_iekt-DMG7-l31z3Ax7bF1aSWIGIcgvun4SUz5ESH9iD4aQrEFfDL2OZL4Ea1EbOLbARnse8oCvLL98YpkRjmNJ6Niu8SXQSgxA4fCFoRyOYFUatwq3x2U1vtOF_fkpmIQD2TlgndqFmtRSEqcOenYwnUhruv48cbToj-VaeMaSmDjSA==" alt="White House Memo NSPM-19 Federal Requirements"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">White House Memo NSPM-19 Federal Requirements</div>
+    <figcaption>Visual representation of White House and CISA cybersecurity directives under NSPM-19. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1cwsLgZNHxC1iWKvrMwTWUuZ8-cwWE4y4ZshvLz-m-72_J5_iekt-DMG7-l31z3Ax7bF1aSWIGIcgvun4SUz5ESH9iD4aQrEFfDL2OZL4Ea1EbOLbARnse8oCvLL98YpkRjmNJ6Niu8SXQSgxA4fCFoRyOYFUatwq3x2U1vtOF_fkpmIQD2TlgndqFmtRSEqcOenYwnUhruv48cbToj-VaeMaSmDjSA==" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/white-house-memo-nspm-19-federal-requirements-and-deadlines-for-cybersecurity-in.html">White House Memo NSPM-19: Federal Requirements and Deadlines for Cybersecurity in the Era of Super Intelligence</a></h3>
+    <p>On December 11, 2026, President Trump signed National Security Presidential Memorandum 19 (NSPM-19), reinforcing American cybersecurity standards and tying federal funding programs to risk-based cybersecurity practices.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1cwsLgZNHxC1iWKvrMwTWUuZ8-cwWE4y4ZshvLz-m-72_J5_iekt-DMG7-l31z3Ax7bF1aSWIGIcgvun4SUz5ESH9iD4aQrEFfDL2OZL4Ea1EbOLbARnse8oCvLL98YpkRjmNJ6Niu8SXQSgxA4fCFoRyOYFUatwq3x2U1vtOF_fkpmIQD2TlgndqFmtRSEqcOenYwnUhruv48cbToj-VaeMaSmDjSA==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1cwsLgZNHxC1iWKvrMwTWUuZ8-cwWE4y4ZshvLz-m-72_J5_iekt-DMG7-l31z3Ax7bF1aSWIGIcgvun4SUz5ESH9iD4aQrEFfDL2OZL4Ea1EbOLbARnse8oCvLL98YpkRjmNJ6Niu8SXQSgxA4fCFoRyOYFUatwq3x2U1vtOF_fkpmIQD2TlgndqFmtRSEqcOenYwnUhruv48cbToj-VaeMaSmDjSA==</a></li><li><a href="https://www.whitehouse.gov/" target="_blank" rel="noopener noreferrer">https://www.whitehouse.gov/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://storage.ghost.io/c/b8/ae/b8aee878-7ddc-40ad-8f68-92a28c560560/content/images/size/w2000/2026/12/azer_cover.png" alt="Azerbaijan Digital Plan Tech Hub"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Azerbaijan Digital Plan Tech Hub</div>
+    <figcaption>Overview of Azerbaijan&#39;s 2026-2028 tech infrastructure and 20-year tax incentive framework. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBpQt3pGMEl1Ab9pVtGEGABSehHJVJhUX3OFF6k_-Y48B5L5yeaJo_ukUG3-9m_Qss-cQAlEXVgsAO978UZJuUvkg2zRrtu8QywSe85GUejmZFtKPZtEOn5DiwmYrGoxJpr9p-2JG3FBl3b-FOOjiWI-nh4j19X8WJd58GIUbmskf3qoPoYsLynaVKF0KK5Qg6ar2MGm7wDwvXLIBjeuU=" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/20-year-tax-breaks-and-agentic-ai-inside-azerbaijan-s-2026-2028-digital-plan.html">20-Year Tax Breaks and Agentic AI: Inside Azerbaijan&#39;s 2026–2028 Digital Plan</a></h3>
+    <p>Azerbaijan launched its Digital Development Acceleration Action Plan, featuring 20-year tax breaks starting January 1, 2027, to attract technology and cybersecurity enterprises.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBpQt3pGMEl1Ab9pVtGEGABSehHJVJhUX3OFF6k_-Y48B5L5yeaJo_ukUG3-9m_Qss-cQAlEXVgsAO978UZJuUvkg2zRrtu8QywSe85GUejmZFtKPZtEOn5DiwmYrGoxJpr9p-2JG3FBl3b-FOOjiWI-nh4j19X8WJd58GIUbmskf3qoPoYsLynaVKF0KK5Qg6ar2MGm7wDwvXLIBjeuU=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBpQt3pGMEl1Ab9pVtGEGABSehHJVJhUX3OFF6k_-Y48B5L5yeaJo_ukUG3-9m_Qss-cQAlEXVgsAO978UZJuUvkg2zRrtu8QywSe85GUejmZFtKPZtEOn5DiwmYrGoxJpr9p-2JG3FBl3b-FOOjiWI-nh4j19X8WJd58GIUbmskf3qoPoYsLynaVKF0KK5Qg6ar2MGm7wDwvXLIBjeuU=</a></li><li><a href="https://portal.gov.az/" target="_blank" rel="noopener noreferrer">https://portal.gov.az/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://www.startupgrantsindia.com/eis-cybersecurity-innovation-grant-2026/opengraph-image" alt="Estonia Cybersecurity Innovation Grant 2026"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Estonia Cybersecurity Innovation Grant 2026</div>
+    <figcaption>Information banner regarding the Estonian EU-backed cybersecurity R&amp;D grant deadline. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2qj87_MIzb6GF-GoXgr_Cmabm49RoaHBnNHLSsvdmYOUPiplKujNu2tAJdgRkPeRCclHRGnnFORrfQpoSGWmAUWgwVuSLmMIKAvM3kx0PYVx9VsI9xWJpOY5xybUBfD-Suw9vH5iMXhI97zWv7K0SbXhzDvUCc8i9wfUKEj4TfA==" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/estonia-cybersecurity-innovation-grant-2026-deadline-and-enterprise-support.html">Estonia Cybersecurity Innovation Grant 2026 Deadline and Enterprise Support</a></h3>
+    <p>Enterprise Estonia (EIS) and the Information System Authority (RIA) reached the final submission window on December 15, 2026, for their €60,000 to €100,000 cybersecurity R&amp;D grants.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2qj87_MIzb6GF-GoXgr_Cmabm49RoaHBnNHLSsvdmYOUPiplKujNu2tAJdgRkPeRCclHRGnnFORrfQpoSGWmAUWgwVuSLmMIKAvM3kx0PYVx9VsI9xWJpOY5xybUBfD-Suw9vH5iMXhI97zWv7K0SbXhzDvUCc8i9wfUKEj4TfA==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2qj87_MIzb6GF-GoXgr_Cmabm49RoaHBnNHLSsvdmYOUPiplKujNu2tAJdgRkPeRCclHRGnnFORrfQpoSGWmAUWgwVuSLmMIKAvM3kx0PYVx9VsI9xWJpOY5xybUBfD-Suw9vH5iMXhI97zWv7K0SbXhzDvUCc8i9wfUKEj4TfA==</a></li><li><a href="https://www.eesti.ee/" target="_blank" rel="noopener noreferrer">https://www.eesti.ee/</a></li><li><a href="https://www.eis.ee/" target="_blank" rel="noopener noreferrer">https://www.eis.ee/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpDLfJMTvQqtqVKDiWuUDUyd1M8wFbN6WY3mz4uMyy6Hhlx1NP-hhF9rOXB9MBmDvK48KDXYwfa3rA5bLAWSq_PebQiF-bvCBADOhm0Tx6Dg8cg7zengWu3uJt-H1oTW1iTRf50w2-IHOkFXqKbua_edIKSZuDilBeIBq7exxA5kepmnGwU7akMaB4yOzOW-jVX0_tNlL0n2qt_n2Q0c=" alt="Common Good Cyber Fund Initiative"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Common Good Cyber Fund Initiative</div>
+    <figcaption>Information graphic on public-interest cybersecurity funding allocations. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpDLfJMTvQqtqVKDiWuUDUyd1M8wFbN6WY3mz4uMyy6Hhlx1NP-hhF9rOXB9MBmDvK48KDXYwfa3rA5bLAWSq_PebQiF-bvCBADOhm0Tx6Dg8cg7zengWu3uJt-H1oTW1iTRf50w2-IHOkFXqKbua_edIKSZuDilBeIBq7exxA5kepmnGwU7akMaB4yOzOW-jVX0_tNlL0n2qt_n2Q0c=" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/common-good-cyber-fund-grant-program-for-public-interest-cybersecurity.html">Common Good Cyber Fund Grant Program for Public-Interest Cybersecurity</a></h3>
+    <p>The Common Good Cyber Fund highlighted active grant streams in December 2026 to support nonprofit entities defending public-interest digital infrastructure and high-risk communities.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpDLfJMTvQqtqVKDiWuUDUyd1M8wFbN6WY3mz4uMyy6Hhlx1NP-hhF9rOXB9MBmDvK48KDXYwfa3rA5bLAWSq_PebQiF-bvCBADOhm0Tx6Dg8cg7zengWu3uJt-H1oTW1iTRf50w2-IHOkFXqKbua_edIKSZuDilBeIBq7exxA5kepmnGwU7akMaB4yOzOW-jVX0_tNlL0n2qt_n2Q0c=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpDLfJMTvQqtqVKDiWuUDUyd1M8wFbN6WY3mz4uMyy6Hhlx1NP-hhF9rOXB9MBmDvK48KDXYwfa3rA5bLAWSq_PebQiF-bvCBADOhm0Tx6Dg8cg7zengWu3uJt-H1oTW1iTRf50w2-IHOkFXqKbua_edIKSZuDilBeIBq7exxA5kepmnGwU7akMaB4yOzOW-jVX0_tNlL0n2qt_n2Q0c=</a></li><li><a href="https://www.commongoodcyber.org/" target="_blank" rel="noopener noreferrer">https://www.commongoodcyber.org/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://secure4sme.eu//images/fsc/839,0/1239,600/1600/600/secure/Home/secure-project.jpg" alt="Secure Project Banner"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Secure Project Banner</div>
+    <figcaption>SECURE project supporting EU MSMEs with Cyber Resilience Act compliance funding. — <a href="https://secure4sme.eu/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/secure-project-extends-second-open-call-deadline-for-eu-smes-to-meet-cyber-resil.html">SECURE Project Extends Second Open Call Deadline for EU SMEs to Meet Cyber Resilience Act Requirements</a></h3>
+    <p>The EU-funded SECURE project extended its deadline to January 29, 2027, offering micro, small, and medium enterprises up to €30,000 in co-financing grants to address Cyber Resilience Act mandates.</p>
+    <p class="muted">2026-12-12 · verified · high</p>
+    <ul class="sources"><li><a href="https://secure4sme.eu/" target="_blank" rel="noopener noreferrer">https://secure4sme.eu/</a></li><li><a href="https://eufundingportal.eu/wp-content/uploads/2025/05/Cybersecurity.webp" target="_blank" rel="noopener noreferrer">https://eufundingportal.eu/wp-content/uploads/2025/05/Cybersecurity.webp</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://fish4news.co.uk/wp-content/uploads/2026/12/mod-defence-cyber-certification-december-2026-1024x576.webp" alt="Defence workshop and cyber security shield illustration"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Defence workshop and cyber security shield illustration</div>
+    <figcaption>MOD urges defence suppliers to hit baseline cyber certification targets. — <a href="https://fish4news.co.uk/wp-content/uploads/2026/12/mod-defence-cyber-certification-december-2026-1024x576.webp" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/uk-ministry-of-defence-urges-defence-suppliers-to-meet-31-december-cyber-certifi.html">UK Ministry of Defence Urges Defence Suppliers to Meet 31 December Cyber Certification Target</a></h3>
+    <p>The UK Ministry of Defence reiterated its urgent call for supply chain partners to achieve Defence Cyber Certification (DCC) Level 0 and Cyber Essentials compliance by the end of December 2026.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://fish4news.co.uk/wp-content/uploads/2026/12/mod-defence-cyber-certification-december-2026-1024x576.webp" target="_blank" rel="noopener noreferrer">https://fish4news.co.uk/wp-content/uploads/2026/12/mod-defence-cyber-certification-december-2026-1024x576.webp</a></li><li><a href="https://www.gov.uk/government/organisations/ministry-of-defence" target="_blank" rel="noopener noreferrer">https://www.gov.uk/government/organisations/ministry-of-defence</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://www.cisa.gov/sites/default/files/styles/large/public/2024-09/WEB%20SLCGP-Cyber-Grants-Program-v2_carousel%20700x394.jpg?itok=d9_p4K50" alt="CISA Cybersecurity Node Graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">CISA Cybersecurity Node Graphic</div>
+    <figcaption>White House issues NSPM-19 to reinforce critical infrastructure cybersecurity. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwv3rtwEjSJqVacLfc7Nmt2UCbFcr0geB0zIZKrVc1MkqbeYoNALToUXIqHC3tNb9wnBe3-yjC8X_mRmhtM_yCKbVsFEZ53YXUL6VPafJiHWhj2D5rP0ie5-tWgmTs-bWzMjp5LRVKFLPeA7IG7Sf8o5nRfY0951TNs-vo5rJuDZ1_GVEg_C9g1TjRVjzmQ65jqGERia8No2UZcxlNcX3yJroVvctS" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/security/white-house-issues-national-security-presidential-memorandum-19-to-accelerate-su.html">White House Issues National Security Presidential Memorandum 19 to Accelerate Super Intelligence Cybersecurity</a></h3>
+    <p>President Trump signed NSPM-19 on December 11, 2026, establishing federal requirements and risk-based cybersecurity practices for critical infrastructure in the era of super intelligence.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwv3rtwEjSJqVacLfc7Nmt2UCbFcr0geB0zIZKrVc1MkqbeYoNALToUXIqHC3tNb9wnBe3-yjC8X_mRmhtM_yCKbVsFEZ53YXUL6VPafJiHWhj2D5rP0ie5-tWgmTs-bWzMjp5LRVKFLPeA7IG7Sf8o5nRfY0951TNs-vo5rJuDZ1_GVEg_C9g1TjRVjzmQ65jqGERia8No2UZcxlNcX3yJroVvctS" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwv3rtwEjSJqVacLfc7Nmt2UCbFcr0geB0zIZKrVc1MkqbeYoNALToUXIqHC3tNb9wnBe3-yjC8X_mRmhtM_yCKbVsFEZ53YXUL6VPafJiHWhj2D5rP0ie5-tWgmTs-bWzMjp5LRVKFLPeA7IG7Sf8o5nRfY0951TNs-vo5rJuDZ1_GVEg_C9g1TjRVjzmQ65jqGERia8No2UZcxlNcX3yJroVvctS</a></li><li><a href="https://www.whitehouse.gov/" target="_blank" rel="noopener noreferrer">https://www.whitehouse.gov/</a></li><li><a href="https://www.cisa.gov/" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/</a></li></ul>
   </article></div>
-    </section><section class="card"><h2>Verified active threats</h2><ul><li><a href="/security/microsoft-windows-iis-improper-resolution-of-path-equivalence-vulnerability.html">Microsoft Windows IIS Improper Resolution of Path Equivalence Vulnerability</a> — <a href="/security/microsoft-windows-iis-improper-resolution-of-path-equivalence-vulnerability-resolution.html">How to resolve</a></li><li><a href="/security/vite-improper-encoding-or-escaping-of-output-vulnerability.html">Vite Improper Encoding or Escaping of Output Vulnerability</a> — <a href="/security/vite-improper-encoding-or-escaping-of-output-vulnerability-resolution.html">How to resolve</a></li><li><a href="/security/palo-alto-networks-pan-os-improper-verification-of-cryptographic-signature-vulne.html">Palo Alto Networks PAN-OS Improper Verification of Cryptographic Signature Vulnerability</a> — <a href="/security/palo-alto-networks-pan-os-improper-verification-of-cryptographic-signature-vulne-resolution.html">How to resolve</a></li><li><a href="/security/jetbrains-teamcity-authorization-bypass-through-user-controlled-key-vulnerabilit.html">JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability</a> — <a href="/security/jetbrains-teamcity-authorization-bypass-through-user-controlled-key-vulnerabilit-resolution.html">How to resolve</a></li><li><a href="/security/fortinet-fortianalyzer-and-fortimanager-improper-authentication-vulnerability.html">Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability</a> — <a href="/security/fortinet-fortianalyzer-and-fortimanager-improper-authentication-vulnerability-resolution.html">How to resolve</a></li></ul></section><aside class="ad" aria-label="Footer ad">
+    </section><section class="card"><h2>Verified active threats</h2><ul><li><a href="/security/microsoft-iis-unauthenticated-access-restriction-bypass-zero-day-cve-2026-105519.html">Microsoft IIS Unauthenticated Access Restriction Bypass Zero-Day (CVE-2026-105519)</a></li><li><a href="/security/microsoft-net-framework-unauthenticated-remote-code-execution-cve-2026-142748.html">Microsoft .NET Framework Unauthenticated Remote Code Execution (CVE-2026-142748)</a></li><li><a href="/security/cisco-secure-email-gateway-anti-spam-engine-code-injection-cve-2026-131530.html">Cisco Secure Email Gateway Anti-Spam Engine Code Injection (CVE-2026-131530)</a></li><li><a href="/security/microsoft-internet-information-services-iis-remote-code-execution-vulnerability-.html">Microsoft Internet Information Services (IIS) Remote Code Execution Vulnerability (CVE-2026-105519)</a></li><li><a href="/security/vite-improper-encoding-or-escaping-of-output-vulnerability-cve-2026-140097.html">Vite Improper Encoding or Escaping of Output Vulnerability (CVE-2026-140097)</a></li></ul></section><aside class="ad" aria-label="Footer ad">
     <span>Sponsored</span>
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7129718359200150"
       data-ad-slot="4637205736" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside></main><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer></body></html>
+  </aside>
+</main></div><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer><script>
+    (function () {
+      const loader = document.getElementById('woof-loader');
+      if (!loader) return;
+      const finish = function () {
+        loader.classList.add('loader-finished');
+        window.setTimeout(function () {
+          loader.remove();
+          document.documentElement.classList.add('page-ready');
+        }, 450);
+      };
+      if (document.readyState === 'complete') {
+        window.setTimeout(finish, 320);
+      } else {
+        window.addEventListener('load', function () {
+          window.setTimeout(finish, 320);
+        }, { once: true });
+      }
+    }());
+  </script></body></html>

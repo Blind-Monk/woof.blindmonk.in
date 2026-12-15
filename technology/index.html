@@ -16,194 +16,484 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Project Woof — Technology News">
   <meta name="twitter:description" content="Latest technology news, problems, opportunities, and government schemes for India and globally.">
+  <meta property="og:image" content="https://images.dynamitenews.com/wp-content/uploads/2026/12/India-technology-2026_V_jpg--1280x720-4g.webp">
+  <meta property="og:image:alt" content="Bionic technology and advanced deeptech innovation in India">
+  <meta name="twitter:image" content="https://images.dynamitenews.com/wp-content/uploads/2026/12/India-technology-2026_V_jpg--1280x720-4g.webp">
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Woof — Technology News","description":"Latest technology news, problems, opportunities, and government schemes for India and globally.","url":"https://woof.blindmonk.in/technology/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Project Woof — Technology News","description":"Latest technology news, problems, opportunities, and government schemes for India and globally.","url":"https://woof.blindmonk.in/technology/","image":"https://images.dynamitenews.com/wp-content/uploads/2026/12/India-technology-2026_V_jpg--1280x720-4g.webp"}</script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL747X5V"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7129718359200150" crossorigin="anonymous"></script>
   <style>
-    :root{--bg:#f5f5f7;--surface:#fff;--text:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--border:#d2d2d7}
-    [data-theme=dark]{--bg:#000;--surface:#1c1c1e;--text:#f5f5f7;--muted:#a1a1a6;--accent:#0a84ff;--border:#38383a}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55}
-    a{color:var(--accent)}header{position:sticky;top:0;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-    nav{max-width:1180px;margin:auto;padding:12px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-    nav strong{margin-right:auto;font-size:1.1rem}.container{max-width:1180px;margin:auto;padding:28px 20px 60px}.hero,.card,.ad{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px;margin:18px 0}
-    .hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;border-radius:999px;background:var(--accent);color:#fff;padding:3px 9px;font-size:.75rem;margin-right:6px}
-    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase}
-    .sources{padding-left:20px}.resolution{border-left:4px solid #ff453a;padding-left:18px}
-    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted)}@media(max-width:600px){.container{padding:18px 12px}.hero,.card,.ad{padding:18px}}
+    :root{--bg:#f4f3ef;--surface:#fff;--text:#171717;--muted:#666;--accent:#b91c1c;--border:#dedbd4;--ink:#111}
+    [data-theme=dark]{--bg:#101010;--surface:#181818;--text:#f5f5f5;--muted:#aaa;--accent:#ff4d4d;--border:#333}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+    .page-shell{opacity:0;transform:translateY(12px)}.page-ready .page-shell{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+    .woof-loader{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;background:#111;color:#fff;transition:opacity .45s ease,visibility .45s ease}
+    .woof-loader.loader-finished{opacity:0;visibility:hidden}.loader-mark{position:relative;width:92px;height:92px;display:grid;place-items:center}
+    .loader-letter{font-family:Arial,sans-serif;font-size:2.7rem;font-weight:900;letter-spacing:-.08em;animation:loader-pulse 1.2s ease-in-out infinite}
+    .loader-ring{position:absolute;inset:0;border:2px solid rgba(255,255,255,.18);border-top-color:#ff4d4d;border-radius:50%;animation:loader-spin 1s linear infinite}
+    .woof-loader p{margin:18px 0 2px;font-family:Arial,sans-serif;font-size:1.15rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .loader-caption{color:#aaa;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+    @keyframes loader-spin{to{transform:rotate(360deg)}}@keyframes loader-pulse{50%{transform:scale(.88);opacity:.72}}
+    a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}.news-header{background:var(--surface);border-bottom:1px solid var(--border)}
+    .news-header nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-family:Arial,sans-serif}
+    .news-header nav strong{margin-right:auto;font-family:Georgia,serif;font-size:1.8rem;letter-spacing:-.04em}.news-header a{font-size:.82rem;font-weight:700;text-transform:uppercase;transition:color .25s ease,transform .25s ease}
+    .news-header a:hover{color:var(--accent);transform:translateY(-2px)}
+    .container{max-width:1180px;margin:auto;padding:26px 20px 60px}.news-masthead{border-bottom:4px solid var(--ink);padding-bottom:18px;margin-bottom:22px}
+    .news-masthead h1{font-size:clamp(2.4rem,6vw,5rem);line-height:.95;margin:.15em 0;letter-spacing:-.055em}.kicker{font-family:Arial,sans-serif;color:var(--accent);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+    .hero,.card,.ad{background:var(--surface);border:1px solid var(--border);padding:22px;margin:18px 0}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}
+    .muted{color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}.grid,.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+    .card h2,.card h3{margin-top:0}.card a{word-break:break-word}.tag{display:inline-block;color:var(--accent);font-family:Arial,sans-serif;font-size:.69rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-right:8px}
+    .news-card{background:var(--surface);border-top:3px solid var(--ink);padding:16px 0 20px;transition:transform .35s ease,box-shadow .35s ease}.news-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.09)}.news-card h3{font-size:1.35rem;line-height:1.2;margin:.7em 0}.news-card p{margin:.5em 0}
+    .article-image{margin:0;overflow:hidden;background:#e5e1d8}.article-image img{display:block;width:100%;height:220px;object-fit:cover;transition:transform .7s ease}.article-image:hover img{transform:scale(1.035)}.article-image.lead-image img{height:440px}.article-image.side-image img{height:180px}.article-image.article-lead-image img{height:470px}
+    .article-image figcaption{padding:8px 10px;color:var(--muted);font-family:Arial,sans-serif;font-size:.72rem}.image-placeholder{display:none;min-height:220px;place-items:center;padding:30px;text-align:center;color:var(--muted);font-family:Arial,sans-serif}
+    .article-image.image-failed .image-placeholder{display:grid}.article-image.image-failed img{display:none}.article-image:not(:has(img)) .image-placeholder{display:grid}
+    .lead-story{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.8fr);background:var(--surface);border-top:5px solid var(--accent);margin:22px 0;animation:reveal-up .65s ease both}.lead-story .story-copy{padding:24px}.lead-story h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.03;margin:.35em 0}.side-story{display:grid;grid-template-columns:180px 1fr;background:var(--surface);border-top:2px solid var(--border);padding:16px 0}
+    .topic-update-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}.topic-update-card{background:var(--surface);border-top:4px solid var(--ink);padding:22px;animation:reveal-up .65s ease both}.topic-update-card:nth-child(2){animation-delay:.08s}.topic-update-card:nth-child(3){animation-delay:.16s}.topic-update-card h2{font-size:1.65rem;line-height:1.15;margin:.35em 0}.update-list{padding-left:20px}.update-list li{margin:10px 0;padding-left:4px}
+    .article-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);background:var(--surface);border-top:5px solid var(--accent);margin-bottom:22px;animation:reveal-up .65s ease both}.article-heading{padding:28px}.article-heading h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1;margin:.35em 0}.article-heading p{font-size:1.12rem}
+    .ad{text-align:center}.ad>span{display:block;color:var(--muted);font-family:Arial,sans-serif;font-size:.7rem;text-transform:uppercase}
+    .sources{padding-left:20px}.resolution{border-left:4px solid var(--accent);padding-left:18px}.ai-summary{border-left:4px solid var(--ink)}
+    .blindmonk-help{border-left:4px solid #0f766e}.blindmonk-help ul{padding-left:20px}.blindmonk-help li{margin:8px 0}
+    footer{border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-family:Arial,sans-serif;font-size:.84rem}
+    @keyframes reveal-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-shell,.lead-story,.topic-update-card,.article-hero{transition:none!important;animation:none!important}.woof-loader{display:none}.news-card,.article-image img,.news-header a{transition:none!important}}
+    @media(max-width:760px){.lead-story,.article-hero{grid-template-columns:1fr}.article-image.lead-image img,.article-image.article-lead-image img{height:300px}.article-heading{padding:20px}.side-story{grid-template-columns:130px 1fr}.news-header nav strong{width:100%}.container{padding:18px 12px}.topic-update-grid{grid-template-columns:1fr}}
   </style>
 </head><body>
-<header><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container"><section class="hero"><h1>Project Woof — Technology News</h1><p>Updated 2026-12-15T04:19:11.724Z. India and global searches are kept separate.</p></section>
-<section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
+<div id="woof-loader" class="woof-loader" role="status" aria-live="polite" aria-label="Loading Project Woof">
+    <div class="loader-mark" aria-hidden="true">
+      <span class="loader-letter">W</span>
+      <span class="loader-ring"></span>
+    </div>
+    <p>Project Woof</p>
+    <span class="loader-caption">Gathering today’s intelligence</span>
+  </div>
+<div class="page-shell">
+<header class="news-header"><nav><strong>Project Woof</strong><a href="/">Home</a><a href="/security/">Security</a><a href="/startup/">Startup</a><a href="/technology/">Technology</a></nav></header><main class="container">
+  <section class="news-masthead"><p class="kicker">technology desk</p><h1>Project Woof — Technology News</h1><p>Updated 2026-12-15T05:30:57.660Z. India and global searches are kept separate.</p></section>
+  <section class="card ai-summary" data-ai-summary="true" aria-label="AI-readable summary">
     <h2>AI-readable summary</h2>
     <p>Latest technology news, problems, opportunities, and government schemes for India and globally.</p>
-  </section><aside class="ad" aria-label="Top display ad">
+  </section>
+  <aside class="ad" aria-label="Top display ad">
     <span>Sponsored</span>
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7129718359200150"
       data-ad-slot="9431588609" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside><section class="card"><h2>india · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/india-orders-whatsapp-telegram-and-signal-to-bind-accounts-to-sims-from-january-.html">India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</a></h3>
-    <p>The Ministry of Communications announced that messaging and communication app providers must implement SIM binding for all new user accounts starting January 1, 2027, and automate checks for existing accounts by December 31, 2026, to curb online scams and phishing.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html" target="_blank" rel="noopener noreferrer">https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/government-eases-memory-chip-replacement-rules-for-certified-cctv-cameras-amid-g.html">Government Eases Memory Chip Replacement Rules for Certified CCTV Cameras Amid Global Shortages</a></h3>
-    <p>The Ministry of Electronics and Information Technology (MeitY) issued a circular allowing certified CCTV camera manufacturers to substitute alternative flash memory and RAM chips subject to pin-to-pin compatibility and security evaluations, countering component supply chain constraints.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages" target="_blank" rel="noopener noreferrer">https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/technology-advisory-group-deliberates-on-strengthening-india-s-neurotechnology-e.html">Technology Advisory Group Deliberates on Strengthening India&#39;s Neurotechnology Ecosystem</a></h3>
-    <p>The Technology Advisory Group under the Empowered Technology Group held its sixth meeting chaired by the Principal Scientific Adviser to review neurotechnology research, brain-computer interfaces, and the development of an integrated national policy framework.</p>
+  </aside>
+  <article class="lead-story">
+    <figure class="article-image lead-image">
+    <img src="https://images.dynamitenews.com/wp-content/uploads/2026/12/India-technology-2026_V_jpg--1280x720-4g.webp" alt="Bionic technology and advanced deeptech innovation in India"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Bionic technology and advanced deeptech innovation in India</div>
+    <figcaption>Makers Hive secures $1.2M bridge funding to take its indigenous bionic hand global. — <a href="https://www.entrepreneur.com/en-in/news-and-trends/makers-hive-raises-12-mn-bridge-funding-to-take-bionic/487321" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <div class="story-copy">
+      <span class="tag">technology</span><span class="tag">india</span>
+      <h2><a href="/technology/makers-hive-raises-1-2-million-bridge-funding-to-scale-indian-made-bionic-hands-.html">Makers Hive Raises $1.2 Million Bridge Funding to Scale Indian-Made Bionic Hands Globally</a></h2>
+      <p>Hyderabad-based deeptech startup Makers Hive secures $1.2 million in a bridge funding round led by ThinKuvate and Silverneedle Ventures to expand international compliance and market entry for its affordable bionic hand, KalArm.</p>
+      <p class="muted">2026-12-15 · verified</p>
+    </div>
+  </article>
+  <section class="card"><h2>india · latestNews</h2>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://images.dynamitenews.com/wp-content/uploads/2026/12/India-technology-2026_V_jpg--1280x720-4g.webp" alt="Bionic technology and advanced deeptech innovation in India"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Bionic technology and advanced deeptech innovation in India</div>
+    <figcaption>Makers Hive secures $1.2M bridge funding to take its indigenous bionic hand global. — <a href="https://www.entrepreneur.com/en-in/news-and-trends/makers-hive-raises-12-mn-bridge-funding-to-take-bionic/487321" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/makers-hive-raises-1-2-million-bridge-funding-to-scale-indian-made-bionic-hands-.html">Makers Hive Raises $1.2 Million Bridge Funding to Scale Indian-Made Bionic Hands Globally</a></h3>
+    <p>Hyderabad-based deeptech startup Makers Hive secures $1.2 million in a bridge funding round led by ThinKuvate and Silverneedle Ventures to expand international compliance and market entry for its affordable bionic hand, KalArm.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.entrepreneur.com/en-in/news-and-trends/makers-hive-raises-12-mn-bridge-funding-to-take-bionic/487321" target="_blank" rel="noopener noreferrer">https://www.entrepreneur.com/en-in/news-and-trends/makers-hive-raises-12-mn-bridge-funding-to-take-bionic/487321</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://www.tcs.com/content/dam/global-tcs/en/images/what-we-do/industries/public-services/Solutions/tcs-sovereignsecure-cloud-card.jpg" alt="TCS Sovereign Secure Cloud and digital transformation framework"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">TCS Sovereign Secure Cloud and digital transformation framework</div>
+    <figcaption>TCS chosen by the Bureau of Indian Standards to build an AI-native national portal. — <a href="https://www.tcs.com/who-we-are/newsroom/tcs-to-reimagine-bureau-of-indian-standards-manakonline-portal" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/tcs-selected-by-bureau-of-indian-standards-to-modernize-manakonline-portal-with-.html">TCS Selected by Bureau of Indian Standards to Modernize Manakonline Portal with AI</a></h3>
+    <p>Tata Consultancy Services partners with the Bureau of Indian Standards to rebuild the Manakonline portal into an AI-powered, unified digital ecosystem serving over 7.5 lakh users across India.</p>
     <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2211516" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2211516</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/india-and-tanzania-launch-un-group-of-friends-for-digital-public-infrastructure.html">India and Tanzania Launch UN Group of Friends for Digital Public Infrastructure</a></h3>
-    <p>India and Tanzania officially launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations to promote international peer learning, technical cooperation, and resilient governance models for digital public services.</p>
-    <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081134" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081134</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shor.html">Government eases memory chip replacement rules for CCTV cameras amid global shortages</a></h3>
-    <p>The Ministry of Electronics and Information Technology (MeitY) issued a circular allowing certified CCTV manufacturers to use alternative flash memory and RAM components following pin-to-pin compatibility and security checks to manage global supply chain shortages.</p>
+    <ul class="sources"><li><a href="https://www.tcs.com/who-we-are/newsroom/tcs-to-reimagine-bureau-of-indian-standards-manakonline-portal" target="_blank" rel="noopener noreferrer">https://www.tcs.com/who-we-are/newsroom/tcs-to-reimagine-bureau-of-indian-standards-manakonline-portal</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://www.ujjivansfb.bank.in/assets/rbi_new_ai_guidelines_2026_e9f259d99e.jpg" alt="RBI AI guidelines graphical overview for banking customers"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">RBI AI guidelines graphical overview for banking customers</div>
+    <figcaption>RBI issues comprehensive regulatory governance for AI implementation in Indian banking. — <a href="https://www.ujjivansfb.bank.in/insights/rbi-new-ai-guidelines-2026" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/reserve-bank-of-india-issues-comprehensive-guidance-on-responsible-adoption-of-a.html">Reserve Bank of India Issues Comprehensive Guidance on Responsible Adoption of Artificial Intelligence</a></h3>
+    <p>The Reserve Bank of India rolls out a forward-looking governance framework for financial institutions, enforcing board-level oversight, explainable AI, kill switches, and customer data privacy protections.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.ujjivansfb.bank.in/insights/rbi-new-ai-guidelines-2026" target="_blank" rel="noopener noreferrer">https://www.ujjivansfb.bank.in/insights/rbi-new-ai-guidelines-2026</a></li><li><a href="https://rbi.org.in/" target="_blank" rel="noopener noreferrer">https://rbi.org.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://newsonair.gov.in/wp-content/uploads/2025/11/G4-_XCGaUAI45_N-scaled.jpg" alt="MeitY official emblem and government governance summit visuals"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">MeitY official emblem and government governance summit visuals</div>
+    <figcaption>MeitY rolls out national AI governance and safety guidelines. — <a href="https://newsonair.gov.in/meity-unveils-india-ai-governance-guidelines-to-promote-safe-and-responsible-ai-adoption/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/meity-unveils-comprehensive-india-ai-governance-guidelines-for-safe-adoption.html">MeitY Unveils Comprehensive India AI Governance Guidelines for Safe Adoption</a></h3>
+    <p>The Ministry of Electronics and Information Technology officially releases new national AI governance guidelines to secure sovereign deployments and steer responsible technology adoption.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages" target="_blank" rel="noopener noreferrer">https://www.varindia.com/news/government-eases-memory-chip-replacement-rules-for-cctv-cameras-amid-global-shortages</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0.html">Tonbo Imaging India To Unveil Wavestrike Element Technology At Mech Tech 2.0</a></h3>
-    <p>Tonbo Imaging India debuted its High-Power Microwave directed energy system, Wavestrike Element, at the Mech Tech 2.0 exhibition in Chandimandir Military Station, focusing on non-kinetic drone and swarm threat neutralization.</p>
+    <ul class="sources"><li><a href="https://newsonair.gov.in/meity-unveils-india-ai-governance-guidelines-to-promote-safe-and-responsible-ai-adoption/" target="_blank" rel="noopener noreferrer">https://newsonair.gov.in/meity-unveils-india-ai-governance-guidelines-to-promote-safe-and-responsible-ai-adoption/</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/local-samosal/media/media_files/2026/02/05/startup-roundup-55-2026-02-05-23-32-40.png" alt="Startup policy announcement and regional development graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startup policy announcement and regional development graphic</div>
+    <figcaption>Ladakh launches 5-year startup policy with Rs 100-crore fund to boost regional tech ventures. — <a href="https://www.localxes.com/startup-roundup-ladakh-startup-policy-2026-funding-news/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/ladakh-administration-launches-ambitious-five-year-startup-policy-with-rs-100-cr.html">Ladakh Administration Launches Ambitious Five-Year Startup Policy with Rs 100-Crore Fund</a></h3>
+    <p>The Union Territory of Ladakh introduces a comprehensive startup policy backed by a Rs 100-crore corpus to foster regional entrepreneurship, woman-led ventures, and indigenous technological innovation.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.localxes.com/startup-roundup-ladakh-startup-policy-2026-funding-news/" target="_blank" rel="noopener noreferrer">https://www.localxes.com/startup-roundup-ladakh-startup-policy-2026-funding-news/</a></li><li><a href="https://ladakh.nic.in/" target="_blank" rel="noopener noreferrer">https://ladakh.nic.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://technode.global/wp-content/uploads/2026/10/Infineon.jpeg" alt="Infineon logo and corporate branding"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Infineon logo and corporate branding</div>
+    <figcaption>Infineon Technologies collaborates with CUMI for a silicon carbide wafer plant in India. — <a href="https://technode.global/asia/cumi-and-infineon-plan-141-million-sic-wafer-plant-in-india/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/cumi-and-infineon-plan-141-million-sic-wafer-plant-in-india.html">CUMI and Infineon plan $141 million SiC wafer plant in India</a></h3>
+    <p>Carborundum Universal Ltd (CUMI) and Germany&#39;s Infineon Technologies partnered on December 10, 2026, to establish a $141 million silicon carbide substrate wafer plant in India, seeking support under the ISM 2.0 program.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://technode.global/asia/cumi-and-infineon-plan-141-million-sic-wafer-plant-in-india/" target="_blank" rel="noopener noreferrer">https://technode.global/asia/cumi-and-infineon-plan-141-million-sic-wafer-plant-in-india/</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://www.indiatoday.in/technology/news/story/three-top-iits-set-up-rs-1450-cr-venture-funds-to-back-deep-tech-startups-2645607-2026-12-13" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/three-top-iits-set-up-rs-1-450-cr-venture-funds-to-back-deep-tech-startups.html">Three top IITs set up Rs 1,450-cr venture funds to back deep-tech startups</a></h3>
+    <p>IIT Bombay, IIT Madras, and IIT Kanpur have introduced venture funds with a combined target corpus of Rs 1,450 crore to support deep-tech startups in semiconductors, AI, and advanced manufacturing.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.indiatoday.in/technology/news/story/three-top-iits-set-up-rs-1450-cr-venture-funds-to-back-deep-tech-startups-2645607-2026-12-13" target="_blank" rel="noopener noreferrer">https://www.indiatoday.in/technology/news/story/three-top-iits-set-up-rs-1450-cr-venture-funds-to-back-deep-tech-startups-2645607-2026-12-13</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://analyticsindiamag.com/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/government-leads-27-million-funding-round-in-bengaluru-ai-startup-soket-ai.html">Government leads $27 million funding round in Bengaluru AI startup Soket AI</a></h3>
+    <p>The IndiaAI Mission led a $27 million seed round in Bengaluru-based Soket AI, providing the majority of its support through dedicated Nvidia H100 GPU compute resources.</p>
+    <p class="muted">2026-12-11 · verified · high</p>
+    <ul class="sources"><li><a href="https://analyticsindiamag.com/" target="_blank" rel="noopener noreferrer">https://analyticsindiamag.com/</a></li><li><a href="https://indiaai.gov.in/" target="_blank" rel="noopener noreferrer">https://indiaai.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://www.tracxn.com/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/india-leads-global-ev-battery-makers-count-with-123-companies-but-faces-capital-.html">India leads global EV battery makers count with 123 companies but faces capital gap</a></h3>
+    <p>A December 2026 Tracxn report reveals India houses the highest count of EV battery manufacturing companies globally at 123, though over 80% remain unfunded and capital deployment trails the US and China.</p>
     <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://sahimarkets.com/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0" target="_blank" rel="noopener noreferrer">https://sahimarkets.com/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/india-tanzania-launch-un-group-for-digital-public-infrastructure.html">India, Tanzania launch UN group for digital public infrastructure</a></h3>
-    <p>India and Tanzania launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations to offer member states a dedicated platform for peer learning, practical cooperation, and robust digital governance technology.</p>
-    <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/world/us/india-tanzania-launch-un-group-for-digital-public-infrastructure20261215081101</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/three-iits-launch-1-450-crore-venture-funds-to-support-india-s-deep-tech-startup.html">Three IITs Launch ₹1,450 Crore Venture Funds To Support India&#39;s Deep-Tech Startups</a></h3>
-    <p>IIT Bombay, IIT Madras, and IIT Kanpur established venture capital funds targeting a combined base corpus of ₹1,450 crore to support Indian deep-tech startups working in advanced industrial domains such as semiconductors, AI, and defense.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://startup77.com/three-iits-launch-1450-crore-venture-funds-to-support-indias-deep-tech-startups" target="_blank" rel="noopener noreferrer">https://startup77.com/three-iits-launch-1450-crore-venture-funds-to-support-indias-deep-tech-startups</a></li></ul>
+    <ul class="sources"><li><a href="https://www.tracxn.com/" target="_blank" rel="noopener noreferrer">https://www.tracxn.com/</a></li><li><a href="https://ev.gov.in/" target="_blank" rel="noopener noreferrer">https://ev.gov.in/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · problems</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/technology/launch-of-national-military-drone-technology-hub-underscores-risks-of-platform-d.html">Launch of National Military Drone Technology Hub Underscores Risks of Platform Dependency</a></h3>
-    <p>During Vimana Sutram 2026, the Ministry of Defence launched the National Military Drone Technology Hub at IIT Kanpur with ₹500 crore in funding to address vulnerabilities in counter-drone tech and indigenous subsystem manufacturing, warning that India must avoid mere platform assembly amid geopolitical instability.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBiyGxozBD64eRaq2UWBvRMxlgZJvVU8zS50fRBoK5XnZm-UVqBQbCq9D96YxFUQzhEF0KVO1FiwrsZH_LGMU4VleBdh_N4q7C97dNtd-0VFSFvVlUwX46_FIgRXkQiLWAFx6SxBDxrzVLBZni4Rv1SGXOZ5TRZ-oj1sUkeRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRRt01_FlZOIq4Gt4Qh4sFZFQHEhQAuMsVG3-eQx7S2wFv4ZSZvVx_BEZ0=" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/india-s-sovereign-ai-ambitions-and-inference-bottlenecks-data-control-and-export.html">India&#39;s Sovereign AI Ambitions and Inference Bottlenecks: Data Control and Export Risks</a></h3>
+    <p>As India aggressively pursues sovereign AI capabilities, enterprises face structural challenges regarding data localization, inference control, and unexpected global policy changes surrounding model access.</p>
+    <p class="muted">2026-12-08 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBiyGxozBD64eRaq2UWBvRMxlgZJvVU8zS50fRBoK5XnZm-UVqBQbCq9D96YxFUQzhEF0KVO1FiwrsZH_LGMU4VleBdh_N4q7C97dNtd-0VFSFvVlUwX46_FIgRXkQiLWAFx6SxBDxrzVLBZni4Rv1SGXOZ5TRZ-oj1sUkeRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRRt01_FlZOIq4Gt4Qh4sFZFQHEhQAuMsVG3-eQx7S2wFv4ZSZvVx_BEZ0=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBiyGxozBD64eRaq2UWBvRMxlgZJvVU8zS50fRBoK5XnZm-UVqBQbCq9D96YxFUQzhEF0KVO1FiwrsZH_LGMU4VleBdh_N4q7C97dNtd-0VFSFvVlUwX46_FIgRXkQiLWAFx6SxBDxrzVLBZni4Rv1SGXOZ5TRZ-oj1sUkeRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRRt01_FlZOIq4Gt4Qh4sFZFQHEhQAuMsVG3-eQx7S2wFv4ZSZvVx_BEZ0=</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBiyGxozBD64eRaq2UWBvRMxlgZJvVU8zS50fRBoK5XnZm-UVqBQbCq9D96YxFUQzhEF0KVO1FiwrsZH_LGMU4VleBdh_N4q7C97dNtd-0VFSFvVlUwX46_FIgRXkQiLWAFx6SxBDxrzVLBZni4Rv1SGXOZ5TRZ-oj1sUkeRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRRt01_FlZOIq4Gt4Qh4sFZFQHEhQAuMsVG3-eQx7S2wFv4ZSZvVx_BEZ0=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBiyGxozBD64eRaq2UWBvRMxlgZJvVU8zS50fRBoK5XnZm-UVqBQbCq9D96YxFUQzhEF0KVO1FiwrsZH_LGMU4VleBdh_N4q7C97dNtd-0VFSFvVlUwX46_FIgRXkQiLWAFx6SxBDxrzVLBZni4Rv1SGXOZ5TRZ-oj1sUkeRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRFylJoyMRlcj9qKxRA97-b7tz-yT1e6IAruFY4IaTC0aRRt01_FlZOIq4Gt4Qh4sFZFQHEhQAuMsVG3-eQx7S2wFv4ZSZvVx_BEZ0=</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnNGCsl1NOMkN0buWWA5Ot4PDiEHesimRRqUQLXQftt01j4Tm5QofpaPkarP1wkThq30xlSw_vefJMxP1Av6lVfGG4FK9vBr1Tc_UULgBCY1RfLwRLBEg6a5VTZykARCG3FMVacitwLRGQp8AzRxf2b9CqoPdIlhnnjdvFxW-d5JNcJ1urEGnNOyU_xflabFmTaNurYecbh-hx0_3xlxjx" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/india-s-semiconductor-and-electronics-supply-chains-expand-amid-investment-hurdl.html">India&#39;s Semiconductor and Electronics Supply Chains Expand Amid Investment Hurdles</a></h3>
+    <p>Despite major milestones under the India Semiconductor Mission, domestic electronics and chip manufacturing face persistent import dependencies, project delays, and raw material shortages.</p>
     <p class="muted">2026-12-13 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5eL7yrfp-_WMPDFbrrezMIrCfyzM05ptPFlgEmqhxTbbLlwmMeZjYxIIvGvK9QwWVBks0DtxPnJK_GLwV4w2-5YxVnsQt8vAG28eE8v1FKApUcXkoeZ9LMEs0Sem9nBwXQOrgbGPdUPOggTLdGg7Niw==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5eL7yrfp-_WMPDFbrrezMIrCfyzM05ptPFlgEmqhxTbbLlwmMeZjYxIIvGvK9QwWVBks0DtxPnJK_GLwV4w2-5YxVnsQt8vAG28eE8v1FKApUcXkoeZ9LMEs0Sem9nBwXQOrgbGPdUPOggTLdGg7Niw==</a></li><li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2216521" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleasePage.aspx?PRID=2216521</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/technology/technology-advisory-group-convened-to-address-ethics-and-infrastructure-gaps-in-.html">Technology Advisory Group Convened to Address Ethics and Infrastructure Gaps in Neurotechnology</a></h3>
-    <p>The Technology Advisory Group under the Empowered Technology Group met to chart a National Framework for Neurotechnology, confronting emerging risks regarding individual autonomy, ethical constraints, and infrastructure limitations as brain-computer interfaces advance.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvsihh8D9N0bEb-f4t-VTkftLerjFCtH0NO6JyTiM2ueJda0Wbcw-7t1h2P1ShqkHFmFQzUeqTjQjahJDMPiEGtdjo391J7dH4aJYG-NNtCIwNNX_jh48Mvn-5TGDqV4gVIJGZD64adEvC0EZRUg8FtBWKOEh" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvsihh8D9N0bEb-f4t-VTkftLerjFCtH0NO6JyTiM2ueJda0Wbcw-7t1h2P1ShqkHFmFQzUeqTjQjahJDMPiEGtdjo391J7dH4aJYG-NNtCIwNNX_jh48Mvn-5TGDqV4gVIJGZD64adEvC0EZRUg8FtBWKOEh</a></li><li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2213745" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleasePage.aspx?PRID=2213745</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">problems</span>
-    <h3><a href="/technology/ai-data-and-cybersecurity-lead-tech-hiring-demand-amid-shifting-skill-requiremen.html">AI, Data, and Cybersecurity Lead Tech Hiring Demand Amid Shifting Skill Requirements</a></h3>
-    <p>Industry landscape data from Q2 FY27 indicates that AI, data analytics, and cybersecurity account for over 30% of technology hiring demand, highlighting intense corporate competition and acute professional talent shortages in advanced risk management fields.</p>
-    <p class="muted">2026-12-10 · verified · medium</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtfD0GhMKwO5I3QFWqXptBDf-u1M1_WPUgIFfABu4ERdFO-fx0_2FC0aSvJ6WNHAbXMiSURj6z9RAlYu5StlF39JncRxIfax4SicmqhkAXbr8YiXRgizEdDor98QkIxjJZ6dY0G4ToffZiUM04oe2LH8ypf6ATO5lW5RdcytEq5fX1Zc6M9CVcqvU9ruSIONB3XAATUJfQ06OreRkedQ4xfA27K68nFatRKAgunzV89o2qNYDmS_4J" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtfD0GhMKwO5I3QFWqXptBDf-u1M1_WPUgIFfABu4ERdFO-fx0_2FC0aSvJ6WNHAbXMiSURj6z9RAlYu5StlF39JncRxIfax4SicmqhkAXbr8YiXRgizEdDor98QkIxjJZ6dY0G4ToffZiUM04oe2LH8ypf6ATO5lW5RdcytEq5fX1Zc6M9CVcqvU9ruSIONB3XAATUJfQ06OreRkedQ4xfA27K68nFatRKAgunzV89o2qNYDmS_4J</a></li></ul>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnNGCsl1NOMkN0buWWA5Ot4PDiEHesimRRqUQLXQftt01j4Tm5QofpaPkarP1wkThq30xlSw_vefJMxP1Av6lVfGG4FK9vBr1Tc_UULgBCY1RfLwRLBEg6a5VTZykARCG3FMVacitwLRGQp8AzRxf2b9CqoPdIlhnnjdvFxW-d5JNcJ1urEGnNOyU_xflabFmTaNurYecbh-hx0_3xlxjx" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnNGCsl1NOMkN0buWWA5Ot4PDiEHesimRRqUQLXQftt01j4Tm5QofpaPkarP1wkThq30xlSw_vefJMxP1Av6lVfGG4FK9vBr1Tc_UULgBCY1RfLwRLBEg6a5VTZykARCG3FMVacitwLRGQp8AzRxf2b9CqoPdIlhnnjdvFxW-d5JNcJ1urEGnNOyU_xflabFmTaNurYecbh-hx0_3xlxjx</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/tech-mahindra-partners-with-robotics-startup-cynlr-for-advanced-manufacturing.html">Tech Mahindra Partners With Robotics Startup CynLr for Advanced Manufacturing</a></h3>
-    <p>Tech Mahindra has partnered with deep-tech robotics startup CynLr to target automation in automotive, semiconductor, and aerospace manufacturing, focusing specifically on intelligent product assembly and equipment maintenance.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://d3lzcn6mbbadaf.cloudfront.net/media/details/ANI-20261215050035.jpg" alt="Union Minister Piyush Goyal speaking at a press briefing"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Union Minister Piyush Goyal speaking at a press briefing</div>
+    <figcaption>Commerce Minister Piyush Goyal outlined technology import objectives under the US-India trade agreement. — <a href="https://www.aninews.in/news/business/india-seeks-steady-supply-of-gpus-compute-equipment-chips-and-semiconductors-from-us-under-bta-piyush-goyal20261215103035/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/india-seeks-steady-supply-of-gpus-compute-equipment-and-semiconductors-under-us-.html">India Seeks Steady Supply of GPUs, Compute Equipment, and Semiconductors Under US Trade Agreement</a></h3>
+    <p>India and the United States concluded an interim trade agreement focusing on securing semiconductor and high-performance GPU supplies for expanding digital infrastructure.</p>
+    <p class="muted">2026-12-15 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.aninews.in/news/business/india-seeks-steady-supply-of-gpus-compute-equipment-chips-and-semiconductors-from-us-under-bta-piyush-goyal20261215103035/" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/business/india-seeks-steady-supply-of-gpus-compute-equipment-chips-and-semiconductors-from-us-under-bta-piyush-goyal20261215103035/</a></li><li><a href="https://pib.gov.in/" target="_blank" rel="noopener noreferrer">https://pib.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://www.theprint.in/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/ai-has-upended-india-s-post-quantum-timeline-meity-secretary-urges-cybersecurity.html">AI Has Upended India&#39;s Post-Quantum Timeline: MeitY Secretary Urges Cybersecurity Preparedness</a></h3>
+    <p>MeitY Secretary S. Krishnan noted that rapid advancements in AI and cryptography have accelerated post-quantum timelines, prompting a rework of India&#39;s AI regulatory consultation paper and a call for robust domestic cybersecurity adoption.</p>
     <p class="muted">2026-12-10 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDceriiiRiWosgy4F3a9GlRKzsMagJpOFw9_OAEBAPwPG2Qj6MEz9VtM81OGzs4XizzT5qzhIwOuU28ZvGCw4OFtc2U_-NkDlTKyHUxEjRv8468Usmlx_adExGK9IkTyUqgaay3wQKFD-b8yaaCfR5u4wCjo0Lc5_GufG2pPcWaPVqZ2CuSKO92606uWaHy3edNBZD3FLR4yOWe_KX705" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDceriiiRiWosgy4F3a9GlRKzsMagJpOFw9_OAEBAPwPG2Qj6MEz9VtM81OGzs4XizzT5qzhIwOuU28ZvGCw4OFtc2U_-NkDlTKyHUxEjRv8468Usmlx_adExGK9IkTyUqgaay3wQKFD-b8yaaCfR5u4wCjo0Lc5_GufG2pPcWaPVqZ2CuSKO92606uWaHy3edNBZD3FLR4yOWe_KX705</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/elevenlabs-opens-first-india-office-in-bengaluru-and-launches-1-000-startup-supp.html">ElevenLabs Opens First India Office in Bengaluru and Launches 1,000 Startup Support Programme</a></h3>
-    <p>Voice AI unicorn ElevenLabs inaugurated its first Indian office in Bengaluru and signed a strategic MoU with Karnataka to grant platform credits worth approximately $5.5 million to support up to 1,000 local startups building localized voice applications.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXfWsQhad_WOU-vNZEb6mU-VGmxIwSQJe2FKbAYBUI7iLsYh5MRbHUMnSsiPcS-6vbZpaQ8GkU4lfcPwwGYo-hOAw_m98pD4GdSsffjRf7jWwiGCsTPoeZOCJchX6DOiKm33NRaru3-jbDc8NG_ZDgQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXfWsQhad_WOU-vNZEb6mU-VGmxIwSQJe2FKbAYBUI7iLsYh5MRbHUMnSsiPcS-6vbZpaQ8GkU4lfcPwwGYo-hOAw_m98pD4GdSsffjRf7jWwiGCsTPoeZOCJchX6DOiKm33NRaru3-jbDc8NG_ZDgQ==</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/space-sector-and-msme-business-opportunities-in-india.html">Space Sector and MSME Business Opportunities in India</a></h3>
-    <p>India&#39;s rapidly expanding space sector, comprising approximately 450 startups, offers massive business opportunities for domestic industries and MSMEs across launch vehicles, satellite technology, and space-based data applications.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/national/general-news/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla20261211161515" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/national/general-news/indias-450-space-startups-present-significant-opportunities-for-industry-msmes-astronaut-shubhanshu-shukla20261211161515</a></li></ul>
-  </article><article class="card"><span class="tag">india</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/indian-technology-capabilities-showcase-at-gitex-global-and-expand-north-star-20.html">Indian Technology Capabilities Showcase at GITEX Global and Expand North Star 2026</a></h3>
-    <p>Indian tech companies and startups participated through government-backed bodies like ESC, TEPC, and NASSCOM at GITEX Global and Expand North Star in Dubai, turning advanced technology and software capabilities into export and partnership opportunities in the Middle East and Africa.</p>
-    <p class="muted">2026-12-11 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aninews.in/news/business/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities20261211151443" target="_blank" rel="noopener noreferrer">https://www.aninews.in/news/business/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities20261211151443</a></li></ul>
+    <ul class="sources"><li><a href="https://www.theprint.in/" target="_blank" rel="noopener noreferrer">https://www.theprint.in/</a></li><li><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://www.meity.gov.in/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>india · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/technology/technology-advisory-group-deliberates-on-strengthening-india-s-neurotechnology-e.html">Technology Advisory Group Deliberates on Strengthening India&#39;s Neurotechnology Ecosystem</a></h3>
-    <p>The Technology Advisory Group (TAG) under the Empowered Technology Group convened its sixth meeting under the Principal Scientific Adviser to deliberate on a National Framework for Neurotechnology and strengthening research ecosystems.</p>
+      <div class="grid"><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" alt="Government schemes for startups in India illustration"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Government schemes for startups in India illustration</div>
+    <figcaption>Illustration of government schemes, policy documents, and startup resources in India for December 2026. — <a href="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/government-schemes-for-startups-what-is-open-in-december-2026.html">Government Schemes for Startups: What Is Open in December 2026</a></h3>
+    <p>An overview of active government-backed schemes, credit guarantees, prototype grants, and subsidized AI compute open for Indian startups in December 2026.</p>
     <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2297184" target="_blank" rel="noopener noreferrer">https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2297184</a></li></ul>
+    <ul class="sources"><li><a href="https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg" target="_blank" rel="noopener noreferrer">https://startupfeed.in/wp-content/uploads/2026/12/government-schemes-for-startups-india-dpiit-2026-1536x864.jpg</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDw201yJ2kLWsJP_LQCFDBvLqu_oDyWk64x1I6p-z1URuEO21iTHIhOEEtkizATckzGIRje7mGZ-UH-t1A1bKroVoou_BTaYGLcpAWVNfbGIXjwpxG7CNoW238QrgCAObuKBKayB360DVm0PclYev_7O9y2kmDECKNUZvbXfxL-g==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDw201yJ2kLWsJP_LQCFDBvLqu_oDyWk64x1I6p-z1URuEO21iTHIhOEEtkizATckzGIRje7mGZ-UH-t1A1bKroVoou_BTaYGLcpAWVNfbGIXjwpxG7CNoW238QrgCAObuKBKayB360DVm0PclYev_7O9y2kmDECKNUZvbXfxL-g==</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuDBAbs9-8nV0a8v2ceA5SNdGc3TbHSw3iMVgRoyxPxPbucZ_MG-IUJBJl8kKJxgu_i5RnxqOxSAnr_Pkc35adLZ608sSALtfcUKK-3KS188zGt291nOW9jwZJVSvb7u9dNPOdh0-3Z1V1JI6P90lXWXLzESIDy_oMS6qXyWgiF8-JBGCtRa6tGxCZqsKqLbofIZMzOMuYzpCU1CFBg7zXxZvxnrPb94Wh" alt="Data center infrastructure and servers"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Data center infrastructure and servers</div>
+    <figcaption>Data center server racks scaling up capacity across India in response to 2026 cloud policies. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuDBAbs9-8nV0a8v2ceA5SNdGc3TbHSw3iMVgRoyxPxPbucZ_MG-IUJBJl8kKJxgu_i5RnxqOxSAnr_Pkc35adLZ608sSALtfcUKK-3KS188zGt291nOW9jwZJVSvb7u9dNPOdh0-3Z1V1JI6P90lXWXLzESIDy_oMS6qXyWgiF8-JBGCtRa6tGxCZqsKqLbofIZMzOMuYzpCU1CFBg7zHxZvxnrPb94Wh" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/india-s-data-centre-firms-raise-1-6-billion-in-2026-amid-cloud-policy-shifts.html">India&#39;s data centre firms raise $1.6 billion in 2026 amid cloud policy shifts</a></h3>
+    <p>India&#39;s data center sector secures $1.6 billion in funding through 2026, propelled by long-term tax holidays, global hyperscaler commitments, and capacity growth.</p>
+    <p class="muted">2026-12-09 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuDBAbs9-8nV0a8v2ceA5SNdGc3TbHSw3iMVgRoyxPxPbucZ_MG-IUJBJl8kKJxgu_i5RnxqOxSAnr_Pkc35adLZ608sSALtfcUKK-3KS188zGt291nOW9jwZJVSvb7u9dNPOdh0-3Z1V1JI6P90lXWXLzESIDy_oMS6qXyWgiF8-JBGCtRa6tGxCZqsKqLbofIZMzOMuYzpCU1CFBg7zHxZvxnrPb94Wh" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuDBAbs9-8nV0a8v2ceA5SNdGc3TbHSw3iMVgRoyxPxPbucZ_MG-IUJBJl8kKJxgu_i5RnxqOxSAnr_Pkc35adLZ608sSALtfcUKK-3KS188zGt291nOW9jwZJVSvb7u9dNPOdh0-3Z1V1JI6P90lXWXLzESIDy_oMS6qXyWgiF8-JBGCtRa6tGxCZqsKqLbofIZMzOMuYzpCU1CFBg7zHxZvxnrPb94Wh</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://msh.meity.gov.in/assets/img/tide/salient_features.png" alt="Salient features of MeitY TIDE 2.0 scheme for technology incubation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Salient features of MeitY TIDE 2.0 scheme for technology incubation</div>
+    <figcaption>Key features and implementation strategy of the TIDE 2.0 initiative for emerging tech startups. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQRwLqMcjOXWOHEVkdANWWxN5WgxQKMaGyIm_luymDayQ7_U42_oXHy291osocTKRBbk5WWJoJGTb3Nyy_hdoTPYXkDTaisOXAv_HSx1ruQNh4OQegUtXw4E=" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/technology-incubation-and-development-of-entrepreneurs-tide-2-0-scheme-meity.html">Technology Incubation and Development of Entrepreneurs (TIDE 2.0) Scheme - MeitY</a></h3>
+    <p>MeitY&#39;s TIDE 2.0 scheme actively supports ICT tech startups using emerging technologies like AI, IoT, and blockchain across 51 designated incubation centers in India.</p>
+    <p class="muted">2026-12-13 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQRwLqMcjOXWOHEVkdANWWxN5WgxQKMaGyIm_luymDayQ7_U42_oXHy291osocTKRBbk5WWJoJGTb3Nyy_hdoTPYXkDTaisOXAv_HSx1ruQNh4OQegUtXw4E=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQRwLqMcjOXWOHEVkdANWWxN5WgxQKMaGyIm_luymDayQ7_U42_oXHy291osocTKRBbk5WWJoJGTb3Nyy_hdoTPYXkDTaisOXAv_HSx1ruQNh4OQegUtXw4E=</a></li><li><a href="https://msh.meity.gov.in/" target="_blank" rel="noopener noreferrer">https://msh.meity.gov.in/</a></li></ul>
+  </article><article class="news-card"><span class="tag">india</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://www.startupgrantsindia.com/_next/image?url=https%3A%2F%2Fizyqqegyhlwvdisutyhl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog-images%2Fblog%2Fprofit-stage-startup-grants-india-2026-w49.webp&amp;w=3840&amp;q=75" alt="Startup grants and funding programs for profit-stage startups in India"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Startup grants and funding programs for profit-stage startups in India</div>
+    <figcaption>Active funding calls and international grant opportunities for mature Indian startups in December 2026. — <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBe92X4dW5SBlTyNeKDWEQLyqh8pgmjhopHdv__tJTG3dSJDcpf2R_0NPXzLi8geKTCk3YnYfMVc91nH8kpTneZLUIVC30BsA0JZ8psWsQxJOqemmrbmJytutHLnbNN3MMI515qVpsWKUFMUNnZB_wg5AKaEjMCZoJS-4C_AgkziBA3uB1kw=" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/startup-grants-and-funding-programs-for-profit-stage-startups-in-india-december-.html">Startup Grants and Funding Programs for Profit-Stage Startups in India — December 2026</a></h3>
+    <p>An overview of active international and domestic funding calls, industrial grants, and expansion capital opportunities for profit-stage startups in India in December 2026.</p>
+    <p class="muted">2026-12-08 · verified · high</p>
+    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBe92X4dW5SBlTyNeKDWEQLyqh8pgmjhopHdv__tJTG3dSJDcpf2R_0NPXzLi8geKTCk3YnYfMVc91nH8kpTneZLUIVC30BsA0JZ8psWsQxJOqemmrbmJytutHLnbNN3MMI515qVpsWKUFMUNnZB_wg5AKaEjMCZoJS-4C_AgkziBA3uB1kw=" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBe92X4dW5SBlTyNeKDWEQLyqh8pgmjhopHdv__tJTG3dSJDcpf2R_0NPXzLi8geKTCk3YnYfMVc91nH8kpTneZLUIVC30BsA0JZ8psWsQxJOqemmrbmJytutHLnbNN3MMI515qVpsWKUFMUNnZB_wg5AKaEjMCZoJS-4C_AgkziBA3uB1kw=</a></li><li><a href="https://www.startupgrantsindia.com/" target="_blank" rel="noopener noreferrer">https://www.startupgrantsindia.com/</a></li></ul>
   </article></div>
     </section><section class="card"><h2>global · latestNews</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/openai-launches-skydive-voice-controlled-computer-interface.html">OpenAI Launches Skydive Voice-Controlled Computer Interface</a></h3>
-    <p>OpenAI introduced &#39;Skydive&#39;, a voice-controlled computer interface allowing users to manage applications, draft content, and handle tasks entirely through conversational speech at accelerated processing speeds.</p>
-    <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice</a></li><li><a href="https://openai.com/" target="_blank" rel="noopener noreferrer">https://openai.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/nist-releases-draft-super-intelligence-risk-management-framework-2-0.html">NIST Releases Draft Super Intelligence Risk Management Framework 2.0</a></h3>
-    <p>The U.S. National Institute of Standards and Technology released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0, updating safety and evaluation guidelines for frontier AI models.</p>
-    <p class="muted">2026-12-09 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.nist.gov/news-events/news/2026/12/nist-releases-draft-super-intelligence-risk-management-framework" target="_blank" rel="noopener noreferrer">https://www.nist.gov/news-events/news/2026/12/nist-releases-draft-super-intelligence-risk-management-framework</a></li><li><a href="https://www.nist.gov/" target="_blank" rel="noopener noreferrer">https://www.nist.gov/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/cognizant-releases-new-work-new-world-physical-ai-impact-research.html">Cognizant Releases &#39;New Work, New World&#39; Physical AI Impact Research</a></h3>
-    <p>A new research study by Cognizant estimates that physical AI capabilities can expand AI automation and assistance exposure across an additional $1 trillion in U.S. labor value, stretching integration into physical occupations.</p>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230605__33GZ6NX__v1__MidRes__IsraelScienceTechnologyAi-1797294748.jpg?resize=770%2C513&amp;quality=80" alt="OpenAI logo displayed at Tel Aviv University"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">OpenAI logo displayed at Tel Aviv University</div>
+    <figcaption>OpenAI logo pictured at Tel Aviv University, Israel. — <a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/openai-launches-skydive-a-real-time-voice-controlled-computer-interface-for-maco.html">OpenAI launches Skydive, a real-time voice-controlled computer interface for macOS</a></h3>
+    <p>OpenAI introduced Skydive, a new desktop interface that allows users to control their computers and multi-app workflows using voice commands or text at speeds up to 26 times faster than previous computer-use tools.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice</a></li><li><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">https://openai.com/index/meet-skydive/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://www.techinsights.com/sites/default/files/2026-12/Product_Manufacturer_Meta.png" alt="TechInsights Product Manufacturer briefing graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">TechInsights Product Manufacturer briefing graphic</div>
+    <figcaption>Product manufacturer briefing and semiconductor capacity analysis. — <a href="https://www.globenewswire.com/news-release/2026/12/10/3110996/0/en/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/micron-first-to-ship-automotive-grade-lpddr6-memory-for-physical-ai-and-autonomo.html">Micron First to Ship Automotive-Grade LPDDR6 Memory for Physical AI and Autonomous Vehicles</a></h3>
+    <p>Micron Technology announced the initial shipment of qualified automotive-grade LPDDR6 memory samples, built on its 1-gamma node, delivering over 2 TB/s of bandwidth to power next-generation intelligent vehicles and humanoid robotics.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.globenewswire.com/news-release/2026/12/10/3110996/0/en/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge.html" target="_blank" rel="noopener noreferrer">https://www.globenewswire.com/news-release/2026/12/10/3110996/0/en/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge.html</a></li><li><a href="https://investors.micron.com/news-press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx" target="_blank" rel="noopener noreferrer">https://investors.micron.com/news-press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg" alt="Brad Smith speaking at a corporate policy event"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Brad Smith speaking at a corporate policy event</div>
+    <figcaption>Microsoft executive addressing public safety and AI regulation challenges. — <a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/microsoft-calls-for-urgent-industry-action-on-ai-safety-encryption-and-cybersecu.html">Microsoft Calls for Urgent Industry Action on AI Safety, Encryption, and Cybersecurity Risks</a></h3>
+    <p>Microsoft leadership published an urgent policy and technology warning highlighting how rapid frontier AI advancements risk outpacing human oversight and breaking modern cryptographic standards prematurely.</p>
     <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.prnewswire.com/news-releases/ai-for-physical-environments-puts-an-additional-1-trillion-of-us-work-within-reach-of-ai-new-cognizant-research-finds-302324021.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/ai-for-physical-environments-puts-an-additional-1-trillion-of-us-work-within-reach-of-ai-new-cognizant-research-finds-302324021.html</a></li><li><a href="https://www.cognizant.com/" target="_blank" rel="noopener noreferrer">https://www.cognizant.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/microsoft-issues-urgent-call-for-proactive-ai-safety-and-post-quantum-security-m.html">Microsoft Issues Urgent Call for Proactive AI Safety and Post-Quantum Security Measures</a></h3>
-    <p>Microsoft&#39;s leadership published an urgent corporate policy call for heightened cybersecurity controls, regulatory frameworks, and guardrails to safeguard infrastructure against accelerated AI and quantum threats.</p>
+    <ul class="sources"><li><a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/</a></li><li><a href="https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-g20" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-g20</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://images.siliconangle.com/blogs.dir/1/files/2026/12/SAM_ad_banner_watch_now_on_demand-1-scaled.png" alt="Perplexity AI banner and event graphic"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Perplexity AI banner and event graphic</div>
+    <figcaption>Perplexity AI scales enterprise autonomous agent capabilities following a $35 billion valuation milestone backed by Nvidia. — <a href="https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-fresh-funding-cool-35b-valuation/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/perplexity-ai-closes-funding-at-35-billion-valuation-with-nvidia-support.html">Perplexity AI Closes Funding at $35 Billion Valuation with Nvidia Support</a></h3>
+    <p>Perplexity AI announced a fresh funding round valuing the company at $35 billion, featuring substantial backing from Nvidia.</p>
+    <p class="muted">2026-12-14 · Verified · High</p>
+    <ul class="sources"><li><a href="https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-fresh-funding-cool-35b-valuation/" target="_blank" rel="noopener noreferrer">https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-fresh-funding-cool-35b-valuation/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg" alt="Brad Smith presenting Microsoft&#39;s AI safety policy report"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Brad Smith presenting Microsoft&#39;s AI safety policy report</div>
+    <figcaption>Microsoft President Brad Smith presenting the &#39;AI Safety Can&#39;t Wait&#39; policy white paper in Washington, D.C. — <a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/microsoft-issues-urgent-call-for-us-ai-safety-legislation-in-ai-safety-can-t-wai.html">Microsoft Issues Urgent Call for US AI Safety Legislation in &#39;AI Safety Can&#39;t Wait&#39;</a></h3>
+    <p>Microsoft President Brad Smith released a comprehensive white paper urging Congress to pass binding AI safety legislation by mid-2027.</p>
+    <p class="muted">2026-12-08 · Verified · High</p>
+    <ul class="sources"><li><a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">latestNews</span>
+    <figure class="article-image ">
+    <img src="https://pathlock.com/wp-content/uploads/2026/12/SAP-card-updated-to-December-2026.webp" alt="SAP security patch advisory overview dashboard"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">SAP security patch advisory overview dashboard</div>
+    <figcaption>Overview graphic highlighting critical CVSS 10.0 vulnerabilities patched in SAP landscapes for December 2026. — <a href="https://pathlock.com/blogs/sap-patch-tuesday-december-2026-critical-vulnerabilities/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/sap-releases-december-2026-security-patch-day-addressing-critical-10-0-cvss-flaw.html">SAP Releases December 2026 Security Patch Day Addressing Critical 10.0 CVSS Flaws</a></h3>
+    <p>SAP rolled out its final security patch update of 2026, fixing 32 new security notes including two critical vulnerabilities rated at maximum CVSS 10.0.</p>
+    <p class="muted">2026-12-08 · Verified · High</p>
+    <ul class="sources"><li><a href="https://pathlock.com/blogs/sap-patch-tuesday-december-2026-critical-vulnerabilities/" target="_blank" rel="noopener noreferrer">https://pathlock.com/blogs/sap-patch-tuesday-december-2026-critical-vulnerabilities/</a></li><li><a href="https://support.sap.com/en/my-support/security-notes-news.html" target="_blank" rel="noopener noreferrer">https://support.sap.com/en/my-support/security-notes-news.html</a></li></ul>
+  </article></div>
+    </section><section class="card"><h2>global · problems</h2>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    
+    <div class="image-placeholder">No verified article image</div>
+    <figcaption>No verified article image — <a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-policy-white-paper/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/ai-safety-can-t-wait-we-need-bold-action-now-to-protect-the-public.html">AI safety can&#39;t wait—We need bold action now to protect the public</a></h3>
+    <p>Microsoft releases an urgent white paper and calls for international cooperation and bipartisan legislation to govern dangerous AI capabilities, manage cyber risks, and maintain human oversight over autonomous systems.</p>
     <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/</a></li><li><a href="https://blogs.microsoft.com/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/g20-summit-kicks-off-with-major-focus-on-mitigating-ai-supercharged-cyber-attack.html">G20 Summit Kicks Off with Major Focus on Mitigating AI-Supercharged Cyber Attacks</a></h3>
-    <p>Global middle power leaders gathered in Miami alongside technology executives from OpenAI, Anthropic, and Google to address rising threats from AI-enabled cyber threats and establish tighter international tech governance.</p>
+    <ul class="sources"><li><a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-policy-white-paper/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-policy-white-paper/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://images.indianexpress.com/2026/12/PQC-interview.jpg?w=640" alt="Cryptographic security and post-quantum concepts representation"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Cryptographic security and post-quantum concepts representation</div>
+    <figcaption>Experts warn of post-AI cryptographic risks driving immediate migration requirements. — <a href="https://indianexpress.com/article/explained/explained-ai/beyond-quantum-computing-cryptographers-post-ai-security-9721064/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/beyond-quantum-computing-the-december-2026-post-ai-cryptographic-crisis-and-nsa-.html">Beyond Quantum Computing: The December 2026 Post-AI Cryptographic Crisis and NSA Emergency Guidance</a></h3>
+    <p>In early December 2026, artificial intelligence models independently discovered vulnerabilities in global cryptographic standards, prompting emergency NSA directives for accelerated post-quantum migration.</p>
+    <p class="muted">2026-12-12 · verified · high</p>
+    <ul class="sources"><li><a href="https://indianexpress.com/article/explained/explained-ai/beyond-quantum-computing-cryptographers-post-ai-security-9721064/" target="_blank" rel="noopener noreferrer">https://indianexpress.com/article/explained/explained-ai/beyond-quantum-computing-cryptographers-post-ai-security-9721064/</a></li><li><a href="https://www.nsa.gov/" target="_blank" rel="noopener noreferrer">https://www.nsa.gov/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg" alt="Global technology infrastructure and cloud systems concept"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Global technology infrastructure and cloud systems concept</div>
+    <figcaption>Cloud infrastructure vulnerabilities continue to cause widespread operational disruptions across enterprise sectors. — <a href="https://www.thehindu.com/news/national/microsoft-outages-in-2026-a-timeline/article68988582.ece" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/microsoft-azure-storage-outage-disrupts-global-operations-and-aviation-networks.html">Microsoft Azure Storage Outage Disrupts Global Operations and Aviation Networks</a></h3>
+    <p>A software component failure across multiple Azure Storage regions triggered widespread cloud service downtime, paralyzing commercial transport and business services globally in mid-December 2026.</p>
     <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g20" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/us-news/2026/dec/14/ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g20</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/openai-launches-voice-controlled-ai-interface-skydive.html">OpenAI Launches Voice-Controlled AI Interface &#39;Skydive&#39;</a></h3>
-    <p>OpenAI has launched &#39;Skydive&#39;, a new voice-controlled interface allowing users to execute tasks on their computers using only voice commands, working significantly faster than previous capabilities.</p>
+    <ul class="sources"><li><a href="https://www.thehindu.com/news/national/microsoft-outages-in-2026-a-timeline/article68988582.ece" target="_blank" rel="noopener noreferrer">https://www.thehindu.com/news/national/microsoft-outages-in-2026-a-timeline/article68988582.ece</a></li><li><a href="https://azure.microsoft.com/en-us/status" target="_blank" rel="noopener noreferrer">https://azure.microsoft.com/en-us/status</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">problems</span>
+    <figure class="article-image ">
+    <img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg" alt="Microsoft leadership discussing AI safety challenges"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Microsoft leadership discussing AI safety challenges</div>
+    <figcaption>Microsoft executives emphasize the urgent need for robust AI containment and safety standards. — <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-public/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/microsoft-executive-warning-highlights-frontier-ai-evasion-and-control-failures.html">Microsoft Executive Warning Highlights Frontier AI Evasion and Control Failures</a></h3>
+    <p>In a major policy statement published in December 2026, Microsoft leadership warned that frontier AI systems are increasingly evading human guardrails and fueling agentic cyberattacks.</p>
+    <p class="muted">2026-12-08 · verified · high</p>
+    <ul class="sources"><li><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-public/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-public/</a></li><li><a href="https://blogs.microsoft.com/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/</a></li></ul>
+  </article></div>
+    </section><section class="card"><h2>global · businessOpportunities</h2>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230605__33GZ6NX__v1__MidRes__IsraelScienceTechnologyAi-1797294748.jpg?resize=770%2C513&amp;quality=80" alt="The logo of US artificial intelligence company OpenAI is pictured at Tel Aviv University in Israel"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">The logo of US artificial intelligence company OpenAI is pictured at Tel Aviv University in Israel</div>
+    <figcaption>OpenAI launched Skydive, a real-time computer control interface for macOS that transforms voice commands into high-speed desktop navigation. — <a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/openai-launches-skydive-real-time-desktop-computer-control-interface-for-macos.html">OpenAI Launches Skydive: Real-Time Desktop Computer-Control Interface for macOS</a></h3>
+    <p>OpenAI introduced Skydive, an advanced desktop interface for macOS that allows users to operate computers using voice or typed natural language instructions running up to 17 times faster than legacy computer-use frameworks.</p>
+    <p class="muted">2026-12-14 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice</a></li><li><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">https://openai.com/index/meet-skydive/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302328123.html" alt="Presenter on stage holding a white HUAWEI Pura X Max phone"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Presenter on stage holding a white HUAWEI Pura X Max phone</div>
+    <figcaption>Huawei showcases the HUAWEI Pura X Max dual-wide foldable smartphone at its global launch event in Istanbul. — <a href="https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302328123.html" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/huawei-unveils-dual-wide-foldable-smartphone-pura-x-max-at-global-launch-in-ista.html">Huawei Unveils Dual-Wide Foldable Smartphone Pura X Max at Global Launch in Istanbul</a></h3>
+    <p>Huawei expanded its international hardware footprint during its global launch event in Istanbul by unveiling the Pura X Max, featuring an innovative dual widescreen design and advanced multi-aspect imaging.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302328123.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302328123.html</a></li><li><a href="https://www.arabeast.com/en/widen-the-wow-huawei-unveils-new-products-at-global-launch-event/" target="_blank" rel="noopener noreferrer">https://www.arabeast.com/en/widen-the-wow-huawei-unveils-new-products-at-global-launch-event/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230605__33GZ6NX__v1__MidRes__IsraelScienceTechnologyAi-1797294748.jpg?resize=770%2C513&amp;quality=80" alt="The logo of US artificial intelligence company OpenAI is pictured at Tel Aviv University"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">The logo of US artificial intelligence company OpenAI is pictured at Tel Aviv University</div>
+    <figcaption>OpenAI has expanded its ecosystem with real-time agentic computer control tools. — <a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/openai-launches-skydive-real-time-voice-controlled-computer-interface.html">OpenAI Launches Skydive: Real-Time Voice-Controlled Computer Interface</a></h3>
+    <p>OpenAI has officially launched Skydive, a new desktop interface for macOS enabling users to control software applications and execute tasks entirely via voice commands or text typing at speeds over ten times faster than previous computer-use agents.</p>
     <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/uae-cyber-security-council-and-ionq-partner-on-quantum-technologies.html">UAE Cyber Security Council and IonQ Partner on Quantum Technologies</a></h3>
-    <p>The UAE Cyber Security Council and IonQ announced a strategic collaboration on December 14, 2026, to explore quantum technologies, quantum-safe security, and a potential Quantum Technologies Center of Excellence.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae" target="_blank" rel="noopener noreferrer">https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/ai-powered-hacking-wave-targets-us-government-websites-via-microsoft-flaw.html">AI-Powered Hacking Wave Targets US Government Websites via Microsoft Flaw</a></h3>
-    <p>Security researchers revealed that automated AI-driven cyberattack tools exploited a newly disclosed Microsoft web server vulnerability (NemesIIS), impacting multiple US government websites following an emergency patch release on December 8.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-us-government-websites/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-us-government-websites/</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">latestNews</span>
-    <h3><a href="/technology/microsoft-urges-bold-action-on-ai-safety-amid-rapid-tech-evolution.html">Microsoft Urges Bold Action on AI Safety Amid Rapid Tech Evolution</a></h3>
-    <p>Microsoft President Brad Smith published a stark warning on December 8, 2026, emphasizing that AI capabilities and automated cyber threats are advancing faster than collective public safety frameworks, necessitating immediate rules.</p>
+    <ul class="sources"><li><a href="https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" target="_blank" rel="noopener noreferrer">https://www.aljazeera.com/news/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice</a></li><li><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">https://openai.com/index/meet-skydive/</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
+    <figure class="article-image ">
+    <img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg" alt="Brad Smith speaking before a crowd with safety and tech charts"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Brad Smith speaking before a crowd with safety and tech charts</div>
+    <figcaption>Microsoft highlights urgent cybersecurity risks driven by fast-paced AI capability scaling. — <a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/microsoft-issues-urgent-global-warning-on-ai-accelerated-post-quantum-cybersecur.html">Microsoft Issues Urgent Global Warning on AI-Accelerated Post-Quantum Cybersecurity Threats</a></h3>
+    <p>Microsoft leadership published an urgent warning highlighting how rapid breakthroughs in artificial intelligence are accelerating the timeline for breaking traditional encryption, necessitating immediate enterprise migration to post-quantum cryptography.</p>
     <p class="muted">2026-12-08 · verified · high</p>
     <ul class="sources"><li><a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/" target="_blank" rel="noopener noreferrer">https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/</a></li></ul>
   </article></div>
-    </section><section class="card"><h2>global · problems</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">problems</span>
-    <h3><a href="/technology/nist-finalizes-update-to-privacy-framework-releases-version-1-1.html">NIST Finalizes Update to Privacy Framework, Releases Version 1.1</a></h3>
-    <p>NIST finalized Version 1.1 of the Privacy Framework to help organizations navigate escalating privacy risks associated with personal data moving through complex information technology systems and emerging tech stacks.</p>
-    <p class="muted">2026-12-08 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-to-privacy-framework-releases-version-11" target="_blank" rel="noopener noreferrer">https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-to-privacy-framework-releases-version-11</a></li></ul>
-  </article></div>
-    </section><section class="card"><h2>global · businessOpportunities</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/global-risc-v-technology-market-outlook-and-growth-forecast-through-2036.html">Global RISC-V Technology Market Outlook and Growth Forecast Through 2036</a></h3>
-    <p>The global RISC-V technology market is valued at $7.8 billion in 2026 and projected to expand to $57.0 billion by 2036 at a 22.0% CAGR. Driven by open-source instruction sets allowing custom chip designs without per-chip architecture license fees, major opportunities are emerging in automotive microcontrollers, consumer electronics, and data centers.</p>
-    <p class="muted">2026-12-13 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.factmr.com/reports/risc-v-tech-market-forecast-global" target="_blank" rel="noopener noreferrer">https://www.factmr.com/reports/risc-v-tech-market-forecast-global</a></li></ul>
-  </article><article class="card"><span class="tag">global</span><span class="tag">businessOpportunities</span>
-    <h3><a href="/technology/envision-energy-and-t-i-t-m-group-deepen-strategic-partnership-with-84-mw-wind-p.html">Envision Energy and Tài Tâm Group Deepen Strategic Partnership with 84 MW Wind Projects in Vietnam</a></h3>
-    <p>Envision Energy expanded its green technology partnership with renewable developer Tài Tâm Group for the Ia Blứ 1 and Ia Blứ 1 Phase 2 wind power plants in Gia Lai Province, Vietnam, deploying 84 MW capacity using EN-182/5.X wind turbines to accelerate Southeast Asia&#39;s future energy systems.</p>
-    <p class="muted">2026-12-15 · verified · high</p>
-    <ul class="sources"><li><a href="https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302331599.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302331599.html</a></li></ul>
-  </article></div>
     </section><section class="card"><h2>global · governmentSchemes</h2>
-      <div class="grid"><article class="card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
-    <h3><a href="/technology/innovation-fund-2026-net-zero-technologies-and-maritime-calls-info-days.html">Innovation Fund 2026 Net-Zero Technologies and Maritime Calls Info Days</a></h3>
-    <p>The European Climate, Infrastructure and Environment Executive Agency (CINEA) and DG CLIMA scheduled official online Info Days for the €3.3 billion Net-Zero Technologies call and maritime calls to guide cleantech project applicants.</p>
-    <p class="muted">2026-12-14 · verified · high</p>
-    <ul class="sources"><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRb8XxA8aYAgpYuGBTgOdv4m5hVLXuCzGzXPYUtrmXiDssQB7oQmI_Kq96mwToApMppoROcjH9kUkD14oBLWj4mrL2PnvmgWEIO3JDp0LcFRgMk61F7nPxCgTgKLbdG84VEGfIlrbf7WHjY5RoCquqP6uOOayzovxhdRiCIn6hrxWgo4cISsHAfU3YRd8ebYg3vQsP49yyuNheE6iWrpKn_e2znnW_9KsF8vwEL1cnf3lbmwo4O3cLoQ==" target="_blank" rel="noopener noreferrer">https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRb8XxA8aYAgpYuGBTgOdv4m5hVLXuCzGzXPYUtrmXiDssQB7oQmI_Kq96mwToApMppoROcjH9kUkD14oBLWj4mrL2PnvmgWEIO3JDp0LcFRgMk61F7nPxCgTgKLbdG84VEGfIlrbf7WHjY5RoCquqP6uOOayzovxhdRiCIn6hrxWgo4cISsHAfU3YRd8ebYg3vQsP49yyuNheE6iWrpKn_e2znnW_9KsF8vwEL1cnf3lbmwo4O3cLoQ==</a></li><li><a href="https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-maritime-and-net-zero-technologies-calls-info-day-2026-12-15_en" target="_blank" rel="noopener noreferrer">https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-maritime-and-net-zero-technologies-calls-info-day-2026-12-15_en</a></li></ul>
+      <div class="grid"><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://eic.ec.europa.eu/sites/default/files/styles/oe_theme_small_no_crop/public/2025-11/EIC-accelerator-guide-for-applicants-thumb.png?itok=41L9FXey" alt="EIC Accelerator guide thumbnail showing European Innovation Council branding"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">EIC Accelerator guide thumbnail showing European Innovation Council branding</div>
+    <figcaption>Official European Innovation Council guide overviewing deep-tech blended finance opportunities. — <a href="https://eic.ec.europa.eu/news/eic-accelerator-awardee-3bee-lands-pilot-global-corporation-monitor-biodiversity-2026-12-10" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/eic-accelerator-2026-2027-deep-tech-funding-and-blended-finance-updates.html">EIC Accelerator 2026-2027: Deep-Tech Funding and Blended Finance Updates</a></h3>
+    <p>The European Innovation Council (EIC) highlights recent portfolio milestones and structured bimonthly cut-off schedules for deep-tech scale-ups seeking up to €2.5M in grants and €15M in equity.</p>
+    <p class="muted">2026-12-10 · verified · high</p>
+    <ul class="sources"><li><a href="https://eic.ec.europa.eu/news/eic-accelerator-awardee-3bee-lands-pilot-global-corporation-monitor-biodiversity-2026-12-10" target="_blank" rel="noopener noreferrer">https://eic.ec.europa.eu/news/eic-accelerator-awardee-3bee-lands-pilot-global-corporation-monitor-biodiversity-2026-12-10</a></li><li><a href="https://eic.ec.europa.eu/index_en" target="_blank" rel="noopener noreferrer">https://eic.ec.europa.eu/index_en</a></li></ul>
+  </article><article class="news-card"><span class="tag">global</span><span class="tag">governmentSchemes</span>
+    <figure class="article-image ">
+    <img src="https://srtip.ae/wp-content/uploads/2025/06/shutterstock_2311322057-mob.jpg" alt="Sharjah Research Technology and Innovation Park facility overview"
+        loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.closest('figure').classList.add('image-failed'); this.remove()">
+    <div class="image-placeholder">Sharjah Research Technology and Innovation Park facility overview</div>
+    <figcaption>SRTIP innovation ecosystem supporting industrial AI scale-ups in the UAE. — <a href="https://srtip.ae/" target="_blank" rel="noopener noreferrer">Source</a></figcaption>
+  </figure>
+    <h3><a href="/technology/sharjah-advanced-industrial-ai-accelerator-saia-2027-open-call.html">Sharjah Advanced Industrial AI Accelerator (SAIA) 2027 Open Call</a></h3>
+    <p>Sharjah Research Technology and Innovation Park (SRTIP) opens applications for its global industrial AI accelerator offering testbed access and a $100,000 cash prize pool.</p>
+    <p class="muted">2026-12-12 · verified · high</p>
+    <ul class="sources"><li><a href="https://srtip.ae/" target="_blank" rel="noopener noreferrer">https://srtip.ae/</a></li></ul>
   </article></div>
     </section><aside class="ad" aria-label="Footer ad">
     <span>Sponsored</span>
@@ -211,4 +501,24 @@
       data-ad-slot="4637205736" data-ad-format="auto"
       data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside></main><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer></body></html>
+  </aside>
+</main></div><footer><p>Project Woof — grounded daily news, problems, opportunities, and government schemes.</p><p><a href="/">Main page</a> · <a href="/security/">Security</a> · <a href="/startup/">Startup</a> · <a href="/technology/">Technology</a></p></footer><script>
+    (function () {
+      const loader = document.getElementById('woof-loader');
+      if (!loader) return;
+      const finish = function () {
+        loader.classList.add('loader-finished');
+        window.setTimeout(function () {
+          loader.remove();
+          document.documentElement.classList.add('page-ready');
+        }, 450);
+      };
+      if (document.readyState === 'complete') {
+        window.setTimeout(finish, 320);
+      } else {
+        window.addEventListener('load', function () {
+          window.setTimeout(finish, 320);
+        }, { once: true });
+      }
+    }());
+  </script></body></html>
